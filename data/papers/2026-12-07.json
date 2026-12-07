@@ -1,0 +1,636 @@
+[
+  {
+    "id": "2612.07868v1",
+    "title": "BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion",
+    "abstract": "We propose a belief-augmented two-timescale learning (BATTLE) algorithm for general-sum multi-agent reinforcement learning. Rather than solving a Nash equilibrium each episode as in the traditional Nash Q-learning, our approach combines a perturbed best-response rule, a fictitious-play belief estimator that requires observing only rivals' actions, and a two-timescale schedule that updates Q-values faster than policies and beliefs to tame non-stationarity. We prove that, from any initialization in the basin of a Lyapunov-stable rest point, the process converges with high probability to an $ε$-Nash equilibrium, without the global-optimum or saddle-point conditions the literature typically imposes. Applying BATTLE to the numerical examples of Bertrand oligopoly and algorithmic market making, we find that collusion is contingent, not universal. We isolate several decisive factors behind collusion formation. Initial policies and agents' patience determine which equilibrium the market reaches. Explicit belief modeling separates robust reward-punishment collusion from fragile pseudo-collusion. In market making, we identify adverse selection as a novel disciplining force-as informed trading intensifies, learned quotes retreat toward the competitive benchmark, so tacit collusion is likeliest in markets dominated by uninformed liquidity traders.",
+    "authors": [
+      "Nan Chen",
+      "Yumin Xu",
+      "Ruixun Zhang",
+      "Mingyue Zhong"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07868v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07868v1",
+    "fetched_at": "2026-12-07T21:18:32.168666"
+  },
+  {
+    "id": "2612.07863v1",
+    "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+    "abstract": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance while generating a natural-language explanation. Across ten system configurations, acoustic features are incorporated into prompts and the temperature parameter is varied to characterize the trade-off between model determinism and output diversity. Annotations are characterized by reliability, measured as internal consistency across repeated responses, together with explanation consistency and grounding, treating model-generated explanations as observable diagnostic signals. Findings indicate that low-temperature systems yield stable, grounded outputs and that, within fixed configurations, explanation consistency co-varies weakly but consistently with label agreement. In a crowdsourced preference study, graduate students with domain expertise showed a small, order-confounded preference for the low-temperature system and no reliable preference between prompts with and without acoustic features. Directional patterns are examined in two additional models, Llama 3.3 and Claude Sonnet 4.6, at a low temperature and the highest supported under the deployments used. These results characterize how prompt design and temperature shape the reliability and explanation consistency of LLM annotations in a subjective, domain-specific task, offering an evaluation protocol for settings without a gold standard.",
+    "authors": [
+      "Jamshed Kaikaus",
+      "Robert J. Brunner"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.CL",
+      "q-fin.GN"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07863v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07863v1",
+    "fetched_at": "2026-12-07T21:18:32.168707"
+  },
+  {
+    "id": "2612.07824v1",
+    "title": "(Convex) order restored: Gatheral conjecture in uncorrelated models",
+    "abstract": "In this work we consider the Gatheral conjecture for uncorrelated stochastic volatility models, namely the models in which the variance process is independent of the spot Brownian motion. For these models the implied volatility is U-shaped in log-forward moneyness. Somewhat surprisingly, this is not necessarily the case for the corresponding local volatility. Under mild regularity conditions, the Gatheral conjecture holds if, at almost every maturity, the local volatility slice is U-shaped for every rescaling \\(αV\\), \\(α>0\\). This shape condition is equivalent to \\(\\E[V_t\\mid I_t=i]\\) being nondecreasing in integrated variance \\(i\\) at those maturities. We illustrate the result with the Heston model under the Feller condition and shed more light on the counterexample of Beiglböck, Friz and Sturm.",
+    "authors": [
+      "Vladimir Lucic"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "q-fin.MF",
+      "math.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07824v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07824v1",
+    "fetched_at": "2026-12-07T21:18:32.168732"
+  },
+  {
+    "id": "2612.07739v1",
+    "title": "Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model",
+    "abstract": "This paper develops a closed-form structural credit model for perpetual preferred equity issued against a Bitcoin reserve. The instrument is perpetual equity. It has no maturity and is not debt. Its only payment is the preferred dividend. No redemption of the notional is scheduled, and no coverage level requires it. Solvency therefore turns on coverage of the dividend payments, not redemption of the notional. The model inherits the Black and Cox (1976) perpetual-claim closed form. Two reinterpretations adapt it to the instrument. First, both structural inputs are read off the market: the reserve value observed directly, and its volatility estimable from market data. Second, breach occurs at first passage of the reserve to an exogenous coverage barrier rather than an endogenous default boundary. The model produces two outputs. The first is a closed-form price equation for the instrument across the coverage domain: the present value of the dividend payments until the reserve first reaches the barrier. Recovery is zero because the contract provides for none. The second is the Distance-to-Coverage-Breach (DCB): the vol-scaled log-distance of the current reserve from the barrier, a single scalar invariant to the discount rate and the recovery assumption. The model extends to a multi-tranche preferred stack, where seniority is priced through ordered survival rather than recovery. The coverage barrier modeled in this paper sits by convention at one year of forward coverage, well above the level at which the reserve is exhausted. Neither output estimates where distress begins. They serve as a structural reference for market pricing, coverage monitoring, and future calibration.",
+    "authors": [
+      "Jackson Fairbanks"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "q-fin.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07739v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07739v1",
+    "fetched_at": "2026-12-07T21:18:32.168752"
+  },
+  {
+    "id": "2612.07502v1",
+    "title": "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?",
+    "abstract": "Accurate long-term option pricing is crucial for the reliable valuation and risk management of options with extended times to expiration spanning several months or years. It is commonly assumed that option prices can be modeled using classical Gaussian dynamics for the temporal evolution of the underlying asset price. In a detailed data analysis, we explore whether discrete-time quantum walks can improve the modeling of option pricing curves. To this end, the quantum walk model is fitted to 612 option pricing curves across 49 assets, with times to expiration ranging from 1 to 920 days. For times to expiration exceeding 200 days, the quantum walk model outperforms its classical counterpart in 67.72% of the analyzed cases. At shorter times to expiration, quantum walks do not provide a substantially improved framework over their classical counterpart. The increasing entropy of entanglement at longer times to expiration further suggests that the improved performance may be associated with stronger correlations between the modeled price dynamics and the internal coin dynamics. These results indicate that discrete-time quantum walks provide a promising framework for long-term option pricing and motivate further investigation of their use in financial modeling.",
+    "authors": [
+      "Stijn De Backer",
+      "Jan Ryckebusch",
+      "Koen Schoors"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "q-fin.ST",
+      "q-fin.GN",
+      "quant-ph"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07502v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07502v1",
+    "fetched_at": "2026-12-07T21:18:32.168774"
+  },
+  {
+    "id": "2612.06837v1",
+    "title": "Nonlinear range accruals under time-dependent local volatility",
+    "abstract": "We develop a spectral method for pricing nonlinear range accruals under local volatility that is piecewise constant in price and time. The method computes the Fourier transform of accrued time using eigenfunctions of the diffusion operator, supplemented by functions that account for derivative discontinuities at the corridor edges. Matrix exponentials propagate the solution within each time interval, while changes of basis connect successive intervals. Fourier inversion gives prices for contracts whose accrued payments are either forfeited or retained after a barrier hit. Probability masses at zero and full accrual are evaluated separately. At matched accuracy, the method is faster than the two finite-difference solvers considered in our tests.",
+    "authors": [
+      "Andrey Itkin"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "q-fin.PR",
+      "q-fin.CP",
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06837v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.06837v1",
+    "fetched_at": "2026-12-07T21:18:32.168793"
+  },
+  {
+    "id": "2612.06476v1",
+    "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+    "abstract": "Every card payment processed by a payment service provider must be screened for fraud before it is authorized. Many fraud patterns, such as card-testing bursts and identities reused across unrelated cardholders, only emerge from the stream of payments received by a merchant, and are difficult to capture with per-payment engineered features. In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection. Chopper alternates attention within and across payments through a small set of summary tokens per payment, and it introduces two components tailored to payment data: 1) a within-sequence rank tokenization that exposes the repetition of high-cardinality identity attributes, such as card numbers, exactly and with a vocabulary independent of their cardinality; and 2) a leakage-free sequence construction that pairs the merchant's recent payments with a fraud-enriched historical context. On an out-of-time month of approximately 5M payments, Chopper improves over a gradient-boosted tree baseline, whose engineered features include more than 300 context features computed over the same sequences, by 105% in PR-AUC, and by 27% in recall and 12% in partial ROC-AUC at 1% false positive rate.",
+    "authors": [
+      "Claudio Salvatore Arcidiacono",
+      "Ryan C. G. Chaves",
+      "Roman Y. Enzmann",
+      "Georgios Kolovos"
+    ],
+    "published": "2026-12-03",
+    "categories": [
+      "cs.LG",
+      "cs.CE",
+      "cs.CL",
+      "cs.IR",
+      "q-fin.CP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06476v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.06476v1",
+    "fetched_at": "2026-12-07T21:18:32.168820"
+  },
+  {
+    "id": "2612.02999v2",
+    "title": "Modeling and Forecasting Financial Tail Risk with Scale-Mixture Skew-t Innovations",
+    "abstract": "This study proposes a generalized skewed distribution based on a scale mixture of normals, combined with exponential GARCH dynamics, to capture volatility persistence, skewness, and heavy tails within a coherent framework for joint Value-at-Risk (VaR) and Expected Shortfall (ES) forecasting. By estimating the skewness parameter separately from the target quantile, while retaining the asymmetric Laplace distribution as a special case, the proposed framework provides greater flexibility in capturing tail asymmetry and improves tail-risk characterization. We adopt a Bayesian approach for parameter estimation and forecasting, which accounts for parameter uncertainty. In addition, we introduce a penalized quantile score with a data-driven calibration of the penalty weight, improving tail-risk evaluation by jointly accounting for loss magnitude and violation-rate accuracy. A simulation study is conducted to examine the performance of the proposed Bayesian estimation procedure and forecasting framework. In the empirical application, Brent crude oil futures provide a challenging testbed for assessing the robustness of VaR and ES models under heavy-tailed, skewed, and highly volatile market conditions.",
+    "authors": [
+      "Cathy W. S. Chen",
+      "Edward M. H. Lin",
+      "Yasuhiro Omori"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "stat.ME",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02999v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.02999v2",
+    "fetched_at": "2026-12-07T21:18:32.169280"
+  },
+  {
+    "id": "2612.07373v1",
+    "title": "Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs",
+    "abstract": "This demo presents an end-to-end root cause analysis (RCA) framework combining multimodal analysis with an intent-driven conversational interface for Kubernetes environments. The system integrates real-time log ingestion, root cause ranking based on graph correlations and anomaly signals, and LLM-assisted reasoning to support human-in-the-loop diagnosis and operational control. Through a unified dashboard, users can inspect logs, visualise environment topology, and perform pod-level RCA without requiring Kubernetes expertise or command-line knowledge. The demonstration showcases the framework on a containerised testbed featuring OWASP Juice Shop and PostgreSQL, highlighting practical RCA workflows enabled by conversational interaction and graph-based exploration.",
+    "authors": [
+      "Pedro R. Tomas",
+      "Tomás Dias",
+      "Marco Neto",
+      "Luis Rosa",
+      "Jorge Proença",
+      "Tiago Cruz"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07373v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07373v1",
+    "fetched_at": "2026-12-07T21:18:45.595070"
+  },
+  {
+    "id": "2612.07368v1",
+    "title": "ONE-MS-1: A Micro-Services Based Network Traffic Dataset",
+    "abstract": "The shift towards cloud-native applications has been accelerating in recent years, constituting a paradigm shift that is heavily distributed by nature, taking advantage of features such as scalability, flexibility, and high availability. However, this evolution also introduces various security challenges. From a networking perspective, the large number of interconnected components and their intricate communication patterns make detecting and mitigating traffic anomalies a complex task. Beyond identifying network traffic anomalies, it is also important to identify their source, as well as to be able to trust the outputs of the selected AI/ML techniques and models, which should also be resilient to attacks coming from other AI/ML models (which is common in adversarial scenarios). Nevertheless, to be able to develop such models, suitable cloud-native datasets are required, ideally accompanied by a known and comparable feature vector, which is often insufficient or nonexistent at all. To tackle this issue, this paper presents the ONE-MS-1 dataset.",
+    "authors": [
+      "Pedro R. Tomas",
+      "Jorge Proença",
+      "Tomás Dias",
+      "Luis Rosa",
+      "Luis Cordeiro",
+      "Tarik Taleb",
+      "Tiago Cruz"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07368v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07368v1",
+    "fetched_at": "2026-12-07T21:18:45.595121"
+  },
+  {
+    "id": "2612.07216v1",
+    "title": "Harness-AD: A Plug-and-Play Evidence Verification Framework for Frozen Anomaly Detectors under Continual Appearance Drift",
+    "abstract": "Industrial anomaly detection on production lines faces continual appearance drift: illumination, imaging conditions, and material batches change, while genuine defects remain rare and often subtle. A frozen detector may mistake benign changes for defects or miss local faults, and additional observations do not necessarily resolve the ambiguity. We introduce Harness-AD, a plug-and-play framework that verifies and selectively corrects predictions from frozen industrial anomaly detectors. It calibrates heterogeneous detector outputs and screens their reliability under mild appearance perturbations. Claims requiring further examination are supported by local visual cues that undergo review before being admitted as evidence. For unresolved defect and benign explanations, Harness-AD prespecifies a repair intervention and a matched control, validates both edits, and compares their responses from the same detector. A bounded verification policy then accepts a supported label, requests targeted evidence, or abstains. Across 30 tasks in the MTD continuous-drift benchmark, Harness-AD improves image-level accuracy by 12.13--27.46 percentage points and recall by 20.27--58.07 points over four corresponding frozen detectors, while maintaining 97.99--99.70% decision coverage. The code will be made public once the work has been accepted.",
+    "authors": [
+      "Chengcheng Xing",
+      "Zhenwen Ji",
+      "Yibowen Zhao",
+      "Yonghui Xu",
+      "Lizhen Cui",
+      "Yanyu Xu"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07216v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07216v1",
+    "fetched_at": "2026-12-07T21:18:45.595155"
+  },
+  {
+    "id": "2612.06883v1",
+    "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+    "abstract": "A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it once, which is cheap but commits to a plan before the runtime is observed. We study this trade-off in a deployed assistant for programmatic advertising, whose specialist agents retrieve campaign data, answer from documentation, and propose changes to live campaigns. Over identical agents, we compare continuous reasoning, upfront planning, and Reasoning on Demand (RoD), which executes an upfront plan and invokes an LLM only when rules flag a runtime anomaly or before a consequential hand-off. On 400 queries executed live and scored by domain experts, RoD matches the cost of upfront planning and the quality of continuous reasoning, at about 40% lower cost and half the median latency of ReAct. Our analysis reveals that static plans rarely suffer from execution failures; instead, they suffer from overcompletion, executing actions no longer justified by retrieved context. RoD excels at preventing these unwarranted actions, though it remains vulnerable to semantically flawed plans that execute without runtime anomalies.",
+    "authors": [
+      "Rohit Kumar",
+      "Eeshan Dhawan",
+      "Prateek Kulkarni"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.MA"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06883v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.06883v1",
+    "fetched_at": "2026-12-07T21:18:45.595182"
+  },
+  {
+    "id": "2612.06755v1",
+    "title": "AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables",
+    "abstract": "Internet-of-Things (IoT) wearable human activity recognition (HAR) can suffer from identity swaps and coordinated manipulation of sensor streams even when individual inertial waveforms remain plausible. We study the narrower, testable question of whether authenticated torso-worn sensors can anchor the integrity of wrist streams from multiple users. We introduce AT-Match, a lightweight approach combining clean-trained cross-body reconstruction, a user-to-sensor assignment cost graph, validation-calibrated anomaly scoring, and selective wrist reconstruction. We characterize an observability boundary: coherently replacing all available sensors without an independent trusted reference cannot, in general, be distinguished from legitimate observations. Experiments use an archived synthetic multi-user inertial dataset comprising 200 sessions, two to four users per session, and three body locations. With 30 held-out sessions, AT-Match detects digitally simulated two-user wrist shifts, replay, identity swap, and 50% cross-user blending at 97.8%, 100%, 100%, and 84.4% recall, respectively, at 4.4% clean false-positive rate. A recovered TransformerHAR baseline falls from 81.7% clean accuracy to 55.8% under coordinated shifts; conditional repair raises its accuracy to 80.9%. Full-body replay remains essentially undetectable. These findings support conditional sensor-stream integrity, not hardware-level or population-level security: the source data are synthetic, the interventions are software attacks, and the complete previously proposed graph-neuro-symbolic HAR architecture was not recovered as executable software.",
+    "authors": [
+      "Halil Dursunoglu"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06755v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.06755v1",
+    "fetched_at": "2026-12-07T21:18:45.595232"
+  },
+  {
+    "id": "2612.06583v1",
+    "title": "CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving",
+    "abstract": "Anomaly detection is essential for safe autonomous driving, yet existing benchmarks provide limited support for evaluating rare, diverse, and temporally evolving edge cases. We introduce CarlAnomaly, a large-scale synthetic benchmark for multimodal anomaly detection in autonomous driving. Generated in CARLA, CarlAnomaly provides synchronized RGB, depth, segmentation, LiDAR, GNSS, IMU, weather, collision, and driver-control data for human-verified normal and anomalous scenarios. It enables controlled and reproducible evaluation of unknown objects, contextual anomalies, temporal anomalies, and covariate shifts at sample, sensor, timestep, and scenario levels. Experiments with representative baselines show that the evaluated methods struggle to generalize across anomaly types and evaluation tiers, motivating methods that integrate visual appearance, 3D geometry, temporal dynamics, and semantic scene understanding. The dataset and other resources are available at https://www.carlanomaly.de.",
+    "authors": [
+      "Konstantin Kirchheim",
+      "Theo Langer",
+      "Max Peter Ronecker",
+      "Benjamin Noack",
+      "Daniel Watzenig",
+      "Frank Ortmeier"
+    ],
+    "published": "2026-12-03",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06583v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.06583v1",
+    "fetched_at": "2026-12-07T21:18:45.595272"
+  },
+  {
+    "id": "2612.06478v1",
+    "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+    "abstract": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for strongest capability, and reasoning-action-observation joint agentic training leads to unprecedentedly good performance in complex domains. We introduce O-JAT, an agentic system of a light-weight orchestration model and an object-centric operation space of visual grounding tools for fine-grained and fast system coordination, with a subsequent three-stage agentic training strategy that enhances orchestrator's reasoning-action and tracking tool observation for domain expertise. Our method achieves frontier performance on two complex video understanding tasks with much more efficient Qwen3-VL-8B centralized model, including physics-based anomaly detection Phys-AD and human-object interaction HandyVQA, surpassing expensive frontier models including GPT-4o and latest agentic systems.",
+    "authors": [
+      "Qi Long",
+      "Ziyi Rong",
+      "Mei Yuan",
+      "Yizhou Zhao",
+      "Lei Wang",
+      "Yang Liu",
+      "Min Xu"
+    ],
+    "published": "2026-12-03",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL",
+      "cs.LG",
+      "cs.MA"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06478v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.06478v1",
+    "fetched_at": "2026-12-07T21:18:45.595308"
+  },
+  {
+    "id": "2612.06438v1",
+    "title": "The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems",
+    "abstract": "It is an established practice in cyber-physical systems such as satellites to couple AI-based classifiers with error codes on communication links. The naive conjecture is that the code's integrity check, which can identify modifications that push a message outside the codespace, helps protect the ML models from adversarial attacks. We show that this is not only false, but that the algebraic structure of the codes can in fact guide an adversary. We introduce the NullSpace attack, a class of adversarial perturbations generated from a modified Projected Gradient Descent (PGD) algorithm that preserves mathematical properties, such as lying in the null space of a parity-check matrix. This allows attackers to perform adversarial attacks while passing syndrome verification. We prove that any combination of static linear integrity functions, public or hidden, is vulnerable. To address this, we propose a defense which we call Adversarial-ML-Resistant Channel Coding (AMRCC), a keyed cryptographic interleaver leveraging a Fisher-Yates shuffle that sits between quantization and encoding. Security of the detector's decision reduces to its robustness to random bit flips and to pseudorandom function (PRF) indistinguishability. We empirically demonstrate the attack, defense, and key-randomized certified robustness on simulated satellite downlinks and low-Earth-orbit (LEO) federated learning constellations with experiments using NASA's SMAP/MSL models and datasets and ETSI standardized DVB-S2 LDPC codes. Against attackers who do not see the frame, results show that AMRCC reduces success at equal information weight from 100% to less than 5% on 46 of 50 evaluated anomaly-configuration cells with zero link-budget overhead.",
+    "authors": [
+      "Jude Ramanan"
+    ],
+    "published": "2026-12-03",
+    "categories": [
+      "cs.CR",
+      "cs.IT",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06438v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.06438v1",
+    "fetched_at": "2026-12-07T21:18:45.595330"
+  },
+  {
+    "id": "2612.07826v1",
+    "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series",
+    "abstract": "This study presents a comprehensive comparison of econometric, machine learning and deep learning models for multivariate time series forecasting. A unified evaluation framework is developed, combining five controlled simulation scenarios, including stationary dynamics, seasonal components, outlier contamination, higher-order dependence and heteroskedastic volatility, with an empirical application to seven monthly Italian macroeconomic indicators. The benchmark Vector Autoregression (VAR) is compared with ensemble tree methods (Bagging, Random Forest, XGBoost, LightGBM, CatBoost), Support Vector Regression with linear, polynomial and radial kernels, and Long Short-Term Memory (LSTM) networks. Forecast accuracy is assessed using the Mean Squared Error (MSE) and the Symmetric Mean Absolute Percentage Error (SMAPE). The results reveal a consistent hierarchy across environments. VAR performs strongly in linear and stationary settings, while boosting methods and Support Vector Regression show competitive performance in series dominated by sharp fluctuations or irregular behaviour. LSTM networks achieve the highest accuracy in scenarios characterised by nonlinear patterns, persistent cycles and time-varying volatility. In the empirical application, the LSTM provides the most accurate forecasts for the Business Production Balance, Composite Leading Indicator and Order Books series, successfully capturing both the COVID-19 contraction and the subsequent rebound. Overall, the study offers a structured framework for contrasting classical and modern forecasting tools and highlights the contexts in which deep recurrent architectures offer substantial advantages over econometric and machine learning benchmarks.",
+    "authors": [
+      "Matteo Vezzoli",
+      "Matteo Farnè"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "stat.ML"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07826v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07826v1",
+    "fetched_at": "2026-12-07T21:19:12.747480"
+  },
+  {
+    "id": "2612.07980v1",
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
+    "authors": [
+      "Jaden Park",
+      "Yiqun Mei",
+      "Yong Jae Lee",
+      "Shraman Pramanick"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07980v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07980v1",
+    "fetched_at": "2026-12-07T21:19:16.347910"
+  },
+  {
+    "id": "2612.07943v1",
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "abstract": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
+    "authors": [
+      "Raphaël Couronné",
+      "Nicolas Berkouk",
+      "Benoît Marion",
+      "Javier Rojas Balderrama",
+      "Aurélien Bellet",
+      "Antoine Boutet",
+      "Patrick Bordes",
+      "Tudor Cebere",
+      "Nicolas Charbonnier",
+      "Mathieu Dagréou",
+      "Thomas Darricau",
+      "Gohar Dashyan",
+      "Romain Darous",
+      "Gaspard Defréville",
+      "Cédric Eichler",
+      "Micha Gorelick",
+      "Corentin Larroche",
+      "Lucas Magnana",
+      "Hugo Mania",
+      "Mohamed Maouche",
+      "Hanene Brachemi Meftah",
+      "César Pichon",
+      "Tom Seimandi",
+      "Lucas Serrano"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07943v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07943v1",
+    "fetched_at": "2026-12-07T21:19:16.347979"
+  },
+  {
+    "id": "2612.07877v1",
+    "title": "EIDORA: The Embedding Space Explorer for Collection Data",
+    "abstract": "EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual encodings, allow researchers to investigate patterns and relationships, examine changes across time or other ordered dimensions, and compare alternative representations of the same material. Embedding computation, clustering, and dimensionality reduction can be performed locally or imported as existing vector data and analytical results, allowing the workflow to be entered at different stages of a research project. A hosted Model Zoo provides a growing selection of text, image, video, audio, and multimodal embedding models for download and local execution, while flexible import options support a wide range of vector data formats. EIDORA records model information, computational methods, and parameters to support documentation and reproducibility, while integrated tools produce publication-ready figures and animations from saved analytical views.",
+    "authors": [
+      "Tillmann Ohm"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.HC",
+      "cs.DL",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07877v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07877v1",
+    "fetched_at": "2026-12-07T21:19:16.347999"
+  },
+  {
+    "id": "2612.07780v1",
+    "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+    "abstract": "Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually complex applications. We present a human-centered evaluation grounded in real-world interaction data from a three-week diary study with 8 blind screen-reader users. Using OLLA, a screen-reader-accessible CUA prototype, participants issued 1,258 commands across 12 desktop applications. We evaluated five CUAs on these participant-generated commands using task outcomes, step-level progress, and execution traces, complemented by interviews. The best-performing agent completed 52.5% of commands, while its partially completed attempts achieved 68.3% of required steps on average. Failures involved interface grounding, constraint tracking, and task termination; participants also emphasized contextual explanations, situated assistance, and control over agent actions. These findings motivate human-centered, accessibility-aware evaluations that assess not only task completion but also the reliability and usefulness of agents in blind users' everyday computer interaction.",
+    "authors": [
+      "Satwik Ram Kodandaram",
+      "Monalika Padma Reddy",
+      "Xiaojun Bi",
+      "Jiawei Zhou",
+      "IV Ramakrishnan",
+      "Vikas Ashok"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.HC"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07780v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07780v1",
+    "fetched_at": "2026-12-07T21:19:16.348026"
+  },
+  {
+    "id": "2612.07676v1",
+    "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+    "abstract": "Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over 22 generations but slows as entropy contracts sharply. Removing external scaffolds yields MinRSI, which learns directly from the base model via binary answer verification, rank-32 LoRA, and Dr. GRPO, without supervised warm-up, distillation, or learned reward models. Across three seeds, MinRSI matches ScafRSI's mean terminal accuracy in roughly one-tenth of its reported native accelerator-hours and surpasses it after 15 generations in under 30 A100-hours per text-only lineage. Uniform sampling sustains learning. Without length rewards, MinRSI more than doubles internal token efficiency. Under a shared 3,000-token inference budget, it outperforms long-reasoning baselines and rivals official Instruct performance, surpassing it on several benchmarks. Gains across 24 external mathematical views accompany generally modest non-mathematical degradation, with domain-specific losses. Programmatic reasoning emerges as a transient behavioral scaffold: Python code generation and simulated execution follow inverted-U trajectories across three dynamic Text seeds and Uniform, as do global and conditional execution benefits across three dynamic seeds, while accuracy rises. Forking matched R5 checkpoints into live Python training sustains tool invocation and improves tool-enabled accuracy at a cost to tool-free performance. Extending one online lineage to R17 reveals a mirrored failure mode: tool invocation rises while accuracy falls in both inference modes. These findings show that sustained self-improvement can accompany reductions in complexity and that strategy utilization is not a monotonic proxy for reasoning capability.",
+    "authors": [
+      "Yuxiang Lu",
+      "Dongjie Wang",
+      "Yanjie Fu",
+      "Yanyong Huang",
+      "Dong Han",
+      "Wei Fan"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07676v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07676v1",
+    "fetched_at": "2026-12-07T21:19:16.348053"
+  },
+  {
+    "id": "2612.07583v1",
+    "title": "Self-Adaptive Online Continual Learning with Certified Timeliness on Embedded GPUs",
+    "abstract": "Online continual learning (OCL) lets safety-critical autonomous embedded systems adapt to environments that shift faster than fleet-trained models or cloud round-trips can follow. Perception must meet hard sub-second deadlines on one embedded GPU shared with training, yet existing runtimes serialize or coarsely alternate the two, underusing the GPU with no inference-timing guarantee. We present AOCL, a self-adaptive runtime co-running OCL training and inference that is timing-scoped, practical, and generalizable. Its Unified Adaptation Metric (UAM) couples streaming-accuracy drift to training-batch granularity; a lightweight feedback controller co-schedules both. Analysis bounds state recurrence, constant-sign sweeps, and per-window execution demand. Arrival-curve analysis gives inference-delay certificates under an explicit service contract; board measurements assess that contract under bursts and deadline changes. On Jetson Orin Nano and AGX Orin, AOCL achieves up to 11.6$\\times$ and on average 5.15$\\times$ higher training throughput than the strongest serialized and alternating baselines, with the lowest or tied-lowest deadline-miss rate in 13 of 15 measurements. Case studies on a high-fidelity driving simulator and a physical soft robot confirm practicality.",
+    "authors": [
+      "Zexin Li",
+      "Nikil Dutt",
+      "Jun Sheng",
+      "Arvind Easwaran",
+      "Cong Liu"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07583v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07583v1",
+    "fetched_at": "2026-12-07T21:19:16.348078"
+  },
+  {
+    "id": "2612.07580v1",
+    "title": "Detection Is Free, Diagnosis Is Not:Externally Validated Failure Characterization for Latent World Models",
+    "abstract": "A world model that plans in a learned latent space relies on two representations: the latent its encoder produces from a frame (encoded) and the latent its predictor produces for a candidate plan (predicted). When the world changes and planning fails, task success alone does not say which of the two stopped serving the planner. We propose a five-step procedure for JEPA world models that take images as input and learn a dynamics: (1)~apply a controlled shift of appearance, of dynamics or of both; (2)~execute a fixed set of plans in the simulator and ask how well the planner's cost ranks them on encoded and on predicted latents, compared with the same test on the model in its training world; (3)~describe what changed with a frozen state probe; (4)~test whether that change causes the failure by intervening on what the planner sees, without retraining; (5)~adapt one module at a time, as a check that could refute the verdict. We test it on one LeWM-style model that we train, under three controlled shifts of a pushing task. Under a recolor of the agent, the cost on encoded latents ranks plans at Spearman 0.27, against 0.45 in the training world, and adapting the encoder alone recovers no less than full fine-tuning at any number of target episodes, and more at 100. Under a larger, slower agent (appearance and dynamics together), it ranks them at 0.77 on encoded latents and -0.09 on predicted ones; the predictor moves the agent about four times too far, and scaling the actions it sees by one quarter, the designed speed ratio, raises success from 0.00 to 0.28. Adapting the encoder alone still recovers about half of full fine-tuning there, so repair alone does not locate a failure. Under a displaced center of mass, which lowers success mildly (0.44 against 0.57, overlapping intervals), step 2 flags neither representation.",
+    "authors": [
+      "Pablo Wasinger",
+      "Belén Götz",
+      "Gastón Castro"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07580v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07580v1",
+    "fetched_at": "2026-12-07T21:19:16.348099"
+  },
+  {
+    "id": "2612.07578v1",
+    "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+    "abstract": "Full-duplex spoken dialogue models must continuously coordinate speaking and listening, yet current systems suffer contradictory turn-taking failures across architectures and conversational phases. Probing frozen hidden states across four paradigms (MiniCPM-o~4.5, Freeze-Omni, Moshi, and 13B Lychee-FD), we uncover a universal Representation--Execution Gap: internal activations already cleanly separate genuine turn transitions from distractions during both model and user speech, yet native decoders project this awareness into opposite execution errors. To close this gap, we introduce BRIDGE (Bidirectional Readout Interface for Duplex Gated Execution), which reads each step's frozen hidden state and temporal change via two learnable lightweight gates---a speaking gate that yields on real interruptions and shields floor-holding speech, and a listening gate that blocks bystander distractors while waking speech on turn-ends and urgent cues, passing neutral frames untouched---mapped directly to native Speak<->Listen actions. Evaluated across the full DuplexAct benchmark on all four backbones, BRIDGE consistently improves turn-taking execution, joint task accuracy, and timing alignment across both conversational halves and generalizes zero-shot to unseen pragmatic conditions.",
+    "authors": [
+      "Haoyu Zhang",
+      "Jiajun Deng",
+      "Zongxian Yang",
+      "Yulong Chen",
+      "Zinco J",
+      "Yifan Zhang"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07578v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07578v1",
+    "fetched_at": "2026-12-07T21:19:16.348127"
+  },
+  {
+    "id": "2612.07530v1",
+    "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+    "abstract": "Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. This leaves dynamic urban sensing, which requires jointly reasoning over locations, temporal evolution, visual perspectives, and socioeconomic signals, largely underexplored. We introduce \\textbf{UrbanAtlas}, an 8B agentic vision-language model for spatio-temporal reasoning in dynamic urban sensing. We first construct a large-scale Spatio-Temporal Sensing Dataset spanning satellite, street-view, and cross-view observations, with five task families covering socioeconomic reasoning, temporal evolution, spatial localization and correspondence, spatial ordering, and auxiliary visual reasoning. We then formulate these heterogeneous tasks as an agentic reasoning process with virtual tools, enabling the model to select and execute task-relevant reasoning operations and produce structured intermediate trajectories before reaching the final answer. To optimize such reasoning behaviors, we propose a Dynamic Process-Aware reward that jointly evaluates tool use, intermediate reasoning, output structure, and answer accuracy, while dynamically allocating credit across reward components and reasoning steps. Experiments show that UrbanAtlas achieves the strongest overall performance among all evaluated models, with an accuracy of 0.608 across the 12 evaluation settings, outperforming its Qwen3-VL-8B base model by 35.9\\%. UrbanAtlas further exhibits strong transfer to unseen cities and zero-shot generalization to external urban benchmarks, demonstrating the effectiveness of agentic, structured, and process-aware reasoning for dynamic urban sensing.",
+    "authors": [
+      "Tianhui Liu",
+      "Hetian Pang",
+      "Xin Zhang",
+      "Hongyuan Su",
+      "Jie Feng",
+      "Yong Li",
+      "Pan Hui"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07530v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07530v1",
+    "fetched_at": "2026-12-07T21:19:16.348156"
+  },
+  {
+    "id": "2612.07510v1",
+    "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
+    "abstract": "Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level workspace $W=(G,Z)$. A dependency graph binds variable identity and computation order, each node stores an explicit value, and an edit re-executes only the descendants of the edited node. Values come from canonicalized text via a calibrated digit readout; operators are fitted on node truth from 300 graphs. The arithmetic layer is representation-agnostic: Qwen features, raw token embeddings, one-hot digits, and a fixed random vector all answer all 10,800 edits exactly, so the model is not required for arithmetic. On 5,400 branch graphs the edits are exact for three seeds, both edit orders, and 500 twenty-edit trajectories. Local execution pays off after the second cached edit and the fifth uncached GPU edit; private-edit speedup grows from 3.74$\\times$ at 20 branches to 8.19$\\times$ at 100. On Belief-R a neural instantiation reaches BREU 0.362 (copying: 0.314; rule solver: 0.506); fusion reaches 0.514 without a significant gain. On hotel bills from independent MultiWOZ utterances, with a rule front-end, learned and symbolic workspaces return identical bills and 34/48 trajectories are exact; pairing a Qwen3-1.7B field-extraction front-end with the workspace raises full-trajectory accuracy from 16/48 to 29/48 (McNemar p=0.007) and matches an 8B chain-of-thought baseline (28/48), although single-step accuracy is 158/192 versus 164/192. The symbolic executor is an oracle; the contribution is a representation-agnostic workspace with exact, width-scaling local re-execution.",
+    "authors": [
+      "Qun Xu",
+      "Wenhao Liu"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07510v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07510v1",
+    "fetched_at": "2026-12-07T21:19:16.348175"
+  },
+  {
+    "id": "2612.07467v1",
+    "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+    "abstract": "As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the economics of software certification, then enabling agentic coding as an optimisation under a constraint: agents may change the code in any way that keeps one theorem equating it with the specification. Two challenges remain: production code is not written in Lean, and certifying every optimised version of a growing system with evolving specifications is costly. We propose Lean-Blockchain Agentic Coding: each version is a block that the Lean kernel accepts with the proofs of what it changes: Re-certification stays local. We showcase it on Python 3.13 with an executable Lean specification, PySem, built iteratively on a curriculum of programs and compared to CPython. Each step derives a chain of interpreters proved semantically equivalent to PySem and benchmarked against CPython. Each correction of PySem is translated into a correction of the interpreters in a certified manner. In 41 rounds, the certified interpreter became 29.0 times faster on a fixed core of sorting and graph programs",
+    "authors": [
+      "Leo Brunswic",
+      "Jinhua Wang",
+      "Prajakt Tagalpallewar",
+      "Biswa Sengupta"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07467v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07467v1",
+    "fetched_at": "2026-12-07T21:19:16.348197"
+  },
+  {
+    "id": "2612.07459v1",
+    "title": "SKS: Speculative Kernel Search with Budget-Aware Backup Valuation",
+    "abstract": "LLM-driven GPU kernel optimization must explore interacting transformations under a finite budget. Individual edits provide intermediate feedback, but strictly improving search may miss joint benefits. Composite edits explore these interactions directly, yet failed proposals may discard useful partial implementations. We propose Speculative Kernel Search (SKS), which combines fine-grained optimization with composite exploration and executable backup preservation. From a single generation response, SKS constructs a primary implementation (Main) and at most one independently testable Backup from generator-designated core edits. Its budget-aware scoring combines immediate utility with the Backup's incremental continuation value, taking into account the chance that Main misses its target and the remaining budget. We derive a Backup's incremental value in the final slot and identify when the proposal score captures it. On 59 KernelBench tasks with at most 20 slots each, SKS achieves a $2.196\\times$ geometric mean speedup over PyTorch eager and reaches at least $1.05\\times$ on 37 tasks. SKS outperforms six baselines on both metrics. Of 133 tested backups, 11 improve the incumbent, and four tasks first reach the target through a backup. In decision replay, continuation-aware scoring changes proposal rankings.",
+    "authors": [
+      "Yifan Wu",
+      "Yufeng Zhang",
+      "Kenli Li"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.PF",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07459v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07459v1",
+    "fetched_at": "2026-12-07T21:19:16.348233"
+  },
+  {
+    "id": "2612.07445v1",
+    "title": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+    "abstract": "Reproducing a published machine-learning result requires reconstructing a scientific protocol from evidence scattered across a paper, its appendices and associated code repository, then keeping that protocol intact while adapting the software to available hardware. While developing an automated workflow with general-purpose software coding agents, we observed three recurring failures: unconstrained agents skipped or reordered reproduction stages, selected convenient repository defaults instead of the settings authors reported, and finally if there is a need to rewrite kernels and libraries for reproducing results onto a different hardware platform, the performance could remain far from the paper target even if the agent produces a functionally correct port. In this paper, we describe the design and evaluation of Repo2Reproduce, a working agentic reproduction system built at AMD and being piloted with internal AI research and engineering teams, along with the lessons we learned building it. It empowers LLM calls with purpose-built skills for scientific configuration recovery, execution repair, and result verification, together with tools for repository analysis, controlled experiment execution, and porting repositories that may have CUDA-specific kernels to ROCm, using GEAK as a specialized tool. We also created Repo2ReproduceBench, a 25-task benchmark of research papers from top AI conferences to evaluate the performance of our agent. As compared against a general-purpose coding agent, Repo2Reproduce improves the overall claimed results match rate from 52% to 84%. Additionally, we also discuss detailed case studies on selected repositories from the benchmark. We release our codebase here Repo2Reproduce",
+    "authors": [
+      "Chaitanya Manem",
+      "Pretam Ray",
+      "Gaurav Sarkar",
+      "Umang Pandey",
+      "Pratik Prabhanjan Brahma",
+      "Emad Barsoum"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.SE"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07445v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07445v1",
+    "fetched_at": "2026-12-07T21:19:16.348261"
+  },
+  {
+    "id": "2612.07398v1",
+    "title": "Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?",
+    "abstract": "As agent skills become widely adopted, the prevailing practice is to retrieve relevant skills for each task and orchestrate them on the fly. When an agent repeatedly solves tasks of the same type, however, recompilng skills for every instance incurs extra LLM calls and latency, and discards the memory accumulated in earlier executions. Prior work compiles skills into dependency graphs or induces reusable skills from trajectories offline, yet still leaves orchestration to test time, performed anew for each task. We observe that successful executions of the same task type follow a highly consistent composition, so composition can be done once, at induction time. Building on this observation, we propose SkillRSI, which compiles an agent's skill-guided trajectories into one prefab per task type, pairing a slotted, task-level procedure with rules verified against the trajectories. At test time, the agent only selects the matching prefab and fills in its slots. Recompiling prefab-guided trajectories forms a feedback loop for skill-level recursive self-improvement without updating the backbone model. On ALFWorld, ScienceWorld, WebShop and MedCalc-Bench, SkillRSI outperforms existing methods in all evaluation settings with DeepSeek-V3.2, while taking fewer interaction steps than the strongest baseline. Prefabs compiled by a stronger model can also be reused directly by a smaller one, demonstrating cross-model distillation and the benefit of amortizing skill composition across executions.",
+    "authors": [
+      "Jiayang Yu",
+      "Jialun Zhong",
+      "Lei Zou"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07398v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07398v1",
+    "fetched_at": "2026-12-07T21:19:16.348282"
+  },
+  {
+    "id": "2612.07372v1",
+    "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
+    "abstract": "Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearch, FunSearch, and AlphaEvolve illustrate the potential of this iterative approach. Forecasting presents a distinct challenge: its evaluation depends on empirical error over a held-out future window, rather than an exact verifier, and can therefore be affected by leakage or overfitting. We study whether an LLM-driven propose execute and evaluate loop can be adapted to this setting. The agent modifies a single dataset-agnostic predict function and retains a change only when it improves a frozen, held-out evaluation harness. On the M5 competition benchmark, the resulting sequence of experiments reduces the seasonal-naive WRMSSE from 0.807 to 0.542 under the official 12-level dollar-weighted metric. During the run, the agent selects a global gradient-boosted model, short autoregressive lags, Tweedie loss, and zero-masking for inactive items. Its largest individual improvement comes from reconstructing the deterministic SNAP calendar signal from information available at the forecast origin, without reading the prohibited calendar table. The experiment journal also records ideas that were tested and rejected, including item-level categorical features, yearly-seasonality lags, and Poisson loss. We describe the system, its experimental trajectory, and the limits of interpreting improvements against a single empirical holdout. The results suggest that autonomous, measurement-gated iteration can be useful for forecasting model discovery, while also highlighting the need for stronger validation across windows and datasets. We release the system as an open-source package",
+    "authors": [
+      "Kumar Saurabh",
+      "Debapriya Das",
+      "Rahul Kumar Singh",
+      "Shanti Swarup Nayak",
+      "Kumarjit Pathak"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07372v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.07372v1",
+    "fetched_at": "2026-12-07T21:19:16.348306"
+  }
+]
