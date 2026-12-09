@@ -1,0 +1,828 @@
+[
+  {
+    "id": "2612.13479v1",
+    "title": "The Fundamental Matrix: Diversification, the Square-Root Formula, and Manifolds of Constant Risk",
+    "abstract": "Aggregating risk capital with the square-root formula and a matrix of tail correlations is standard in insurance regulation and banking, but the formula is exact only in special cases such as elliptical risks. We describe the diversification structure of a portfolio by its manifold of constant risk, the set of all portfolios that require one unit of capital. Its shape is governed by a single matrix-valued function of the portfolio mix, which we call the fundamental matrix after the fundamental tensor of Finsler geometry. Through the fundamental matrix, geometric notions acquire economic meaning: the normal of the manifold is the vector of marginal capital rates, its tangent vectors are capital-neutral reallocations, and its curvature is the second-order capital cost of such reallocations. A risk function never penalises diversification exactly when its fundamental matrix is positive semi-definite everywhere, and without hedges no unit-capital portfolio holds more than one unit of stand-alone capital in any line. In elliptical models the fundamental matrix is the correlation matrix, whatever the risk measure. How fast it changes with the portfolio mix measures the departure from ellipticity; this yields error bounds for the square-root formula and a third-order correction. Finally, the fundamental matrix characterises the RORAC-optimal portfolio. The sensitivity of the optimum to estimation errors, in expected returns and in the fundamental matrix itself, is governed by the curvature of the manifold of constant risk. Markowitz optimisation with a recalibrated fundamental matrix converges quadratically to the true optimum, and the return forgone by steering with a mis-calibrated correlation matrix depends only on the error in the marginal capital rates it implies.",
+    "authors": [
+      "Christiane Scholl",
+      "Joachim Paulusch"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "math.SG",
+      "math.DG",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13479v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13479v1",
+    "fetched_at": "2026-12-09T22:59:55.826218",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Risk Management"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722080"
+  },
+  {
+    "id": "2612.13072v1",
+    "title": "Performance as a Path: Function-on-Scalar and Scalar-on-Function Regression for Comparing Trading-Strategy Backtest Paths",
+    "abstract": "Standard - or more modern, probabilistic - strategy evaluation compresses an entire backtest into a handful of scalar statistics (performance measures), or random variables built around them, discarding information about a strategy's own performance trajectory, and about how two strategies' performance paths co-evolve conditionally on a scalar- or path-valued regressor. This paper introduces a path-based framework for comparing trading-strategy performance using functional data analysis (FDA), implemented through function-on-scalar regression (FoSR) and scalar-on-function regression (SoFR). We demonstrate it on the reference-relative performance paths of three illustrative long/flat strategies - a model-driven entry rule, an uninformed random baseline, and a buy-and-hold reference - simulated over a five-year S&P 500/SPY holdout and cut into 62 non-overlapping windows. FoSR regresses each window's whole reference-relative performance curve on the reference's own within-window maximum drawdown; SoFR regresses each window's end-of-window performance on the reference's own within-window cumulative-return curve. Across both regressions and two complementary path-summary statistics (signed mean and root-mean-square), the uninformed single-seed random strategy is consistently 2.4-3.0x more reactive to reference-path conditions than the model-driven strategy - a contrast invisible to endpoint statistics alone. The exercise is offered as a demonstration of a novel path-based strategy-assessment methodology, not as a claim of validated trading skill.",
+    "authors": [
+      "Krzysztof Ozimek"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13072v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13072v1",
+    "fetched_at": "2026-12-09T22:59:55.826250",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722095"
+  },
+  {
+    "id": "2612.13003v1",
+    "title": "Look-Ahead Bias and Point-in-Time Modeling in LLM-Based Financial Forecasting: A Survey",
+    "abstract": "Large language models (LLMs) are increasingly used for financial forecasting and investment analysis, yet historical evaluations are vulnerable to look-ahead bias: information unavailable at the decision time may already be encoded in model parameters. Existing studies investigate this problem across diverse tasks and experimental designs, but their evidence and proposed remedies remain fragmented. To the best of our knowledge, this is the first survey dedicated to systematically organizing the detection and mitigation of look-ahead bias in financial LLM applications. In this survey, we review three lines of research on look-ahead bias: point-in-time (PIT) language models, mitigation for existing non-PIT models, and methods for detecting and measuring look-ahead effects. We further distinguish evidence of information availability, forecasting use, and performance impact. Through this framework, we synthesize task-dependent findings and examine trade-offs among temporal validity, model capability, information preservation, and computational cost. Finally, we highlight open questions on task-specific look-ahead bias, trade-offs under point-in-time constraints, and bias measurement and mitigation in non-point-in-time models, providing a structured foundation for more credible financial LLM research.",
+    "authors": [
+      "Yuetong Wu",
+      "Yi Yang"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "q-fin.GN"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13003v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13003v1",
+    "fetched_at": "2026-12-09T22:59:55.826265",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "LLM"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722103"
+  },
+  {
+    "id": "2612.12578v1",
+    "title": "Learning tilt intensity and direction in end-to-end portfolio optimization with dual-space governance",
+    "abstract": "End-to-end portfolio optimization trains on a decision loss, so training should decide a portfolio's tilt intensity and direction. The former is how far it tilts from reference weights; the latter, which stocks it overweights. However, if the network outputs only a return signal, which the allocation layer standardizes across stocks with fixed scaling, training cannot set either directly. We show that, before weight capping, tilt intensity is then nearly constant and the direction fixed by the signal. Freeing both requires adjusting weights beyond the signal, raising two problems. First, such adjustments can offset signal changes, letting the signal scale drift from that of realized returns. Second, the portfolio can take larger style exposures, partly by chasing styles rewarded in training. We propose GovE2E (governed end-to-end), a dual-space governance framework that frees both choices while addressing both problems. A direction gate and allocation residual adjust each stock's tilt, an error budget constrains the signal's prediction error, and penalties constrain style exposure and active risk relative to equal weight. On the CSI 300 and S&P 500, GovE2E's out-of-sample Sharpe ratios significantly exceed those of equal weight and four existing methods across seeds. At a common intensity, learned directions outperform those predicted by a two-stage model in all four market-periods, significantly in three. The error budget brings the signal scale from several times that of realized returns to a comparable level; the penalties weaken style chasing and significantly raise the Sharpe ratio when added style exposure loses money.",
+    "authors": [
+      "Huijia Wang",
+      "Angelos Stefanidis",
+      "Zhengyong Jiang",
+      "Jionglong Su"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "q-fin.PM",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.12578v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.12578v1",
+    "fetched_at": "2026-12-09T22:59:55.826281",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Portfolio Optimization",
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722112"
+  },
+  {
+    "id": "2612.12276v1",
+    "title": "Invisible Hand Theorem at Walras's Bourse",
+    "abstract": "We present and study a model that gives a purely frequentist formulation of groping by Walras's auctioneer and applies to every aggregate economy of Debreu~(1959, §§~5.6--5.7). The sole primitive is Walras's bourse, a stochastic process of prices and reported imbalances satisfying Walras's law in expectation. The auctioneer's distribution-free groping rule determines which prices and reports the statistician observes. The statistician fits an economy to these observations using a single frequentist estimator that averages reported imbalances at nearby prices.   We prove in the \\emph{Invisible Hand} theorem of the paper that, for every groping rule and every bourse with sufficient variation in prices (a \\emph{study}), the observed prices and the predictions have, almost surely, the same nonempty connected set of limit prices. Each limit price is a free-disposal equilibrium price of every aggregate economy consistent in expectation with either the original or the observed bourse. We also establish \\emph{frequentist invisibility}. Every price outside the common equilibrium set has a neighbourhood which, almost surely, the observed prices visit only finitely often.   Every aggregate economy is consistent in expectation with some study, and every bourse admits infinitely many consistent aggregate economies.",
+    "authors": [
+      "Rabee Tourky",
+      "Nicholas Yannelis"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "math.ST",
+      "econ.TH",
+      "math.PR",
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.12276v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.12276v1",
+    "fetched_at": "2026-12-09T22:59:55.826295",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722125"
+  },
+  {
+    "id": "2612.12087v1",
+    "title": "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework",
+    "abstract": "Passive limit order execution exposes traders to adverse selection: informed counterparties fill orders just before unfavorable price moves. Prior work models fill timing or toxicity separately, and dominant Transformer-based approaches incur $O(L^{2})$ re-evaluation cost prohibitive for live order management. We present a dynamic competing-risks survival framework that jointly models when an order fills and whether the fill will be adversely selected, re-evaluating both as the limit order book updates. Within this framework, we compare four sequence encoders: GRU, Transformer, GRU-Transformer, and Mamba. All improve fill-timing discrimination substantially over an uninformed baseline, while toxicity detection proves horizon-dependent: gains are large at short markout horizons and vanish where a long horizon coincides with a scarce toxic class. No encoder leads on both objectives. The linear-time Mamba encoder is the strongest operational candidate: it is fastest at the small batch sizes characteristic of live order management, and in a passive-order backtest it delivers the largest reduction in toxic cost.",
+    "authors": [
+      "Chun Hin Cheung",
+      "Guanqiao Feng",
+      "Shravanth Srinivas",
+      "Bhiksha Ramakrishnan"
+    ],
+    "published": "2026-12-07",
+    "categories": [
+      "q-fin.TR",
+      "cs.LG",
+      "q-fin.CP",
+      "stat.ML"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.12087v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.12087v1",
+    "fetched_at": "2026-12-09T22:59:55.826310",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Market Microstructure",
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722133"
+  },
+  {
+    "id": "2612.12082v1",
+    "title": "Fractional distributions and polynomially tilted stable law",
+    "abstract": "Fractional distribution families can be organized around the polynomially tilted positive stable variable. We give an explicit parameter mapping for fractional gamma and fractional chi variables, relating degrees of freedom to the polynomial tilt exponent. A reciprocal transformation yields the characteristic branch with negative degrees of freedom. Under a joint parameter limit in which the magnitude of the degrees of freedom tends to infinity and the logarithmic variance converges to a positive finite limit, the centered logarithm of fractional chi converges to a normal variable. Its infinitely divisible representation also yields a classical tempered-stable approximation of index one. A Gaussian scale mixture with fractional-chi precision produces the generalized symmetric $α$-stable law (GSaS), with stability index $α$ and degrees-of-freedom parameter $k$. It includes symmetric $α$-stable (SaS), Student's $t$, and exponential-power laws. In the continuous domain of finite excess kurtosis $γ_2$ and central density, we describe the GSaS shape using the density-moment coordinates $v_1 = \\tfrac14\\log(1+γ_2/3)$ and $v_2 = \\tfrac23\\log(\\sqrt{2π}\\,\\operatorname{SPD})$, where $\\operatorname{SPD}$ is the peak density multiplied by the standard deviation. Both $\\pm k$ branches lie in the first quadrant of this diagram and share a lognormal-normal limiting boundary on the diagonal $v_1=v_2$. We use this diagram to fit symmetric approximations to return distributions for several financial assets and the bull and bear regimes of the the S\\&P 500 index (SPX). These examples illustrate GSaS calibration for synthetic return generation across assets and regimes with high excess kurtosis, pronounced central peaks, or large fitted $|k|$.",
+    "authors": [
+      "Stephen H. Lihn"
+    ],
+    "published": "2026-12-07",
+    "categories": [
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.12082v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.12082v1",
+    "fetched_at": "2026-12-09T22:59:55.826322",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722146"
+  },
+  {
+    "id": "2612.11941v1",
+    "title": "Optimal Minting and Redemption of the Ethena Yield-Bearing Stablecoin",
+    "abstract": "We extend the stochastic control framework of arXiv:2605.11263 for the Ethena delta-neutral yield-generating strategy along two directions. First, we introduce a \\textit{crowding effect}: as the protocol's position size $N_t^γ$ grows, its own order flow compresses the perpetual-spot basis $D_t^γ$, reducing the equilibrium funding rate toward which the basis mean-reverts. This is modeled by replacing the constant long-run basis level $m$ with the endogenous level $m - βN_t^γ$, where $β> 0$ is a crowding parameter. Second, we incorporate the protocol's operational obligation to remain \\textit{fully invested} in response to continuous investor minting and redemption of its stablecoin USDe. The target position $Z_t^γ$ --- the number of stETH units needed to fully deploy investor collateral --- evolves as a diffusion driven by the current basis level, $\\mathrm{d} Z_t^γ= (ν+ δD_t^γ) \\mathrm{d} t + σ\\mathrm{d} B_t$, capturing a constant organic inflow $ν\\geq 0$ together with the empirical tendency for investors to mint (redeem) USDe when funding rates are high (low). The three-dimensional state $(D_t^γ, N_t^γ, Z_t^γ)$ yields a linear-quadratic control problem whose value function is solved explicitly via a ten-coefficient quadratic ansatz for the Hamilton--Jacobi--Bellman equation. The optimal trading rate $γ_t^*$ is linear in the state, decomposing into four additive terms: a baseline term, a basis-chasing term, an inventory brake, and a target-tracking term. The crowding parameter $β$ enters all four feedback coefficients and induces a natural capacity limit on the protocol's equilibrium position size.",
+    "authors": [
+      "Matthew Lorig"
+    ],
+    "published": "2026-12-07",
+    "categories": [
+      "q-fin.MF",
+      "math.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.11941v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.11941v1",
+    "fetched_at": "2026-12-09T22:59:55.826334",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722164"
+  },
+  {
+    "id": "2612.11937v1",
+    "title": "SAVIN: Scalable, Auditable, Valued Impacts on Nature",
+    "abstract": "We introduce SAVINs: Scalable, Auditable, Valued Impacts on Nature. SAVINs describe a mechanism developed for converting the contractually verified performance embedded in sustainability-linked debt instruments into tradeable nature credits. The concept rests on a simple observation: sustainability-linked loans (SLLs) and sustainability-linked bonds (SLBs) already produce audited, priced nature impacts as a by-product of their contractual structure. SAVINs generate additional value by recognising these achieved impacts as tradeable nature credits.",
+    "authors": [
+      "Andreas G. F. Hoepner",
+      "Fabiola I. Schneider"
+    ],
+    "published": "2026-12-07",
+    "categories": [
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.11937v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.11937v1",
+    "fetched_at": "2026-12-09T22:59:55.826345",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Risk Management"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722170"
+  },
+  {
+    "id": "2612.13444v1",
+    "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+    "abstract": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views: a mean-pooled single vector for classification, clustering and similarity, and 128-dimensional per-token vectors scored with MaxSim (late interaction) for search. Training has two stages. The first distills Qwen3-Embedding-8B into the single vector on 800k decontaminated Portuguese texts. The second trains both views jointly on up to 690k synthetic query-passage pairs written by an LLM and filtered by a teacher round trip, with mined hard negatives and knowledge distillation from a ColBERT teacher. On MTEB-BR, a benchmark of native Brazilian-Portuguese tasks, the 1.5M and 7.5M models reach 48.6 and 50.0 macro when the eight search tasks are routed to the MaxSim view (46.0 and 48.7 with the single vector alone). No model below 97M parameters on the MTEB-BR leaderboard scores higher. On four CPU cores the two models encode 390 and 80 passages per second, 18 and 3.7 times as many as multilingual-e5-small. In our ablations, a pretrained initialization brought no gain for the single vector, more synthetic data mattered more than the choice among ColBERT teachers, and a much larger teacher hurt a very small student. Scaling the student to 37.5M parameters adds only +1.1 macro. A comparison with the teachers suggests why: in search the students reach 91-97% of their ColBERT teachers, but they recover only 67-78% of the large teacher's pair-classification and STS quality, which points to the supervision signal rather than model capacity as the limiting factor. Models, code, training data and teacher vectors are released under permissive licenses.",
+    "authors": [
+      "Tardelli Ronan Coelho Stekel"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.CL",
+      "cs.IR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13444v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13444v1",
+    "fetched_at": "2026-12-09T23:00:03.856423",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722176"
+  },
+  {
+    "id": "2612.11970v1",
+    "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
+    "abstract": "A contact world model can predict each action's outcomes and still give a touch too much weight when forecasting an untried action. SWAP (Shared World, Alternate Patch) tests that update using one observed touch and two replays of the same target action. Sharing or redrawing the local friction field at fixed bulk mechanics isolates local evidence while preserving action marginals. The paired score measures squared update error relative to its oracle. Lean verifies the population target and relates the score gap to fit variance and commitment regret. On registered ManiSkill holdouts, state and frozen V-JEPA~2.1 readouts detected local evidence and overstated its size. On fresh groups the factorized model still overshot, and adding the paired loss gave no clear improvement. Fitting the observation likelihood and gating the update by geometry each reduced update size and improved matched scores against their respective controls on all fresh splits. Recovery on the short-field shift remained poor. In live control, using the touch improved reward at fixed probe cost. Carrying beliefs helped with a simulator-supervised mechanics prior, while the joint model's learned bulk belief barely changed across contacts. These results show why contact world models need separate tests of update calibration and persistent beliefs.",
+    "authors": [
+      "Biswa Sengupta",
+      "Jinhua Wang"
+    ],
+    "published": "2026-12-07",
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.11970v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.11970v1",
+    "fetched_at": "2026-12-09T23:00:03.856447",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Reinforcement Learning",
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722183"
+  },
+  {
+    "id": "2612.13350v1",
+    "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
+    "abstract": "Science neither discards refuted theories to keep only the latest winner nor replays raw laboratory logs before every calculation. When an anomaly breaks a law, scientists narrow its domain of validity, keep the older equation where it still holds, and lift shared structure into a broader concept. Continual LLM agents instead sit at two brittle extremes: appending raw history inflates compute and degrades under drift, while flat memory archives lose the causal lineage needed to tell parameter drift from structural failure, upgrade shared abstractions safely, or keep old laws active as fast limiting cases.",
+    "authors": [
+      "Yifan Zhang"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13350v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13350v1",
+    "fetched_at": "2026-12-09T23:00:13.020378",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722188"
+  },
+  {
+    "id": "2612.12986v1",
+    "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+    "abstract": "Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Automatic Identification System (AIS), the position stream that large vessels broadcast. However, benign reporting artifacts in this stream, such as a gap while a vessel sits idle, routinely resemble genuine anomalies. Mistaking one for the other raises false alarms until real anomalies go unnoticed. Existing maritime language models answer questions over cleaned or prepared data, and general agent benchmarks score task completion. Whether an agent can tell the two apart over raw AIS has not been tested. We introduce MariBench, the first interactive agent benchmark for maritime operational judgment over raw AIS. Its 380 cases are drawn from one year of real vessel traffic, with each case spanning up to several days. The records stay hidden behind callable tools, scoring covers the tool-use process as well as the answer, and three levels separate perception, judgment, and action on the same evidence. Evaluating 17 models from nine providers, we find the failure lies in judgment, not grounding: grounding accuracy reaches 79% to 100% for most models, yet judgment accuracy stays at 45% to 62%. The dominant failure is over-escalation. Of the 17 models, the 16 that use the tools all label benign cases as anomalies, on a median of 87% of the benign controls, including the two most accurate. Given no evidence, all 17 abstain, yet given benign evidence the tool-using models escalate, treating the presence of a gap as the presence of an anomaly. Finally, two domain experts on the same cases make this mistake far less often. Our findings provide an empirical baseline for understanding and mitigating over-escalation, and we release MariBench for the development of agents with calibrated judgment.",
+    "authors": [
+      "He Lu",
+      "Zhiren Gong",
+      "Fuyao Zhang",
+      "Tianbing Xia",
+      "Yufan Huang",
+      "Wei Yang Bryan Lim",
+      "Ran Yan"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.12986v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.12986v1",
+    "fetched_at": "2026-12-09T23:00:13.020409",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP",
+      "LLM",
+      "Financial Agent",
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722195"
+  },
+  {
+    "id": "2612.12423v1",
+    "title": "Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection",
+    "abstract": "Multivariate time series are central to cloud monitoring and industrial telemetry, where anomalies signal service degradation or equipment faults while target-domain labels remain scarce at deployment. Label-free statistical detectors scan long streams quickly, yet their raw anomaly scores cannot be calibrated reliably across unknown fault types and leave event boundaries and affected channels unresolved. Recent LLM detectors offer a zero-shot alternative, yet prompting over long, mostly normal streams forces global search for rare events; scanning channels independently also misses correlation breaks and causes LLM calls to scale with channel count. We present Vista (Verifiable Inspection of Statistical TimeSeries Anomalies), a training-free detect-then-verify framework that separates high-recall statistical screening from LLM verification grounded in local and cross-channel evidence. Stage 1 runs a fixed statistical detector bank to propose structured anomaly claims and merges related triggers by type and channel set. Stage 2 verifies compatible claim batches using bounded local context and cross-channel summaries compared against the rest of the stream, rejecting false alarms while refining accepted event boundaries and supporting channels. We introduce a diagnostic SNR analysis that separates Stage 1 background filtering from Stage 2 verification gain. Across synthetic and real monitoring streams, Vista consistently outperforms zero-shot LLM and VLM detectors in event localization and cross-channel fault detection, ranks first in both mean and median accuracy across all evaluated streams against individual and fused label-free statistical baselines, cuts billed API cost on real monitoring streams by 80.2%, and reduces end-to-end wall-clock latency on long streams.",
+    "authors": [
+      "Yichun Wang",
+      "Minghua Ma",
+      "Hang Dong",
+      "Qingwei Lin",
+      "Yingnong Dang",
+      "Dongmei Zhang",
+      "Saravan Rajmohan",
+      "Kaibo Wang",
+      "Qi Zhang"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.12423v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.12423v1",
+    "fetched_at": "2026-12-09T23:00:13.020429",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722202"
+  },
+  {
+    "id": "2612.08434v2",
+    "title": "Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry Pi 5: Measured Costs and an Audit of Claims Against Code",
+    "abstract": "Smart-Lite Insight is an open-source system that trains an Isolation Forest on 42 features engineered from minute-level household electricity readings, serves it through an authenticated REST API on a Raspberry Pi 5, and exports a 48-slot half-hourly base-load profile for downstream schedulers. We report three kinds of evidence. First, on-device cost: scoring a 24-hour batch of 1,440 one-minute readings, of which 721 receive scores after feature warm-up, took 60 ms at the median and 65 ms at the 95th percentile over 50 runs, with peak resident memory of 238 MB. Second, a labelled check on synthetic data from the project's replayer: out of sample, at default settings and over five seeds, Isolation Forest reached a mean average precision of 0.54 against a base rate of 0.9%, and Local Outlier Factor in novelty mode reached 0.05 while flagging 6.6% of test readings against a nominal 1%. A one-line rolling z-score of active power reached 0.91, so these synthetic anomalies do not justify a learned detector. Third, an audit of the project's own claims against its code, which found eight security issues and eight discrepancies between documentation and code or evidence. Among them, the API served a different model from the documented one, a reported LOF flag rate came from in-sample scoring, and lag and rolling features are computed across gaps in the data; the last of these was found while preparing this paper and is not yet fixed. We state what the evidence does not support: the device measurements used synthetic data, the training data come from one French household recorded in 2006-2010, and there is no detection result on labelled anomalies in real data.",
+    "authors": [
+      "Abiola Tolulope Babatunde"
+    ],
+    "published": "2026-12-04",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.08434v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.08434v2",
+    "fetched_at": "2026-12-09T23:00:13.020564",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722209"
+  },
+  {
+    "id": "2612.13678v1",
+    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+    "abstract": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at https://program2video.github.io/",
+    "authors": [
+      "Niladri Shekhar Dutt",
+      "Hyeonho Jeong",
+      "Niloy J. Mitra",
+      "Jakub Fiser"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13678v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13678v1",
+    "fetched_at": "2026-12-09T23:01:01.856831",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722216"
+  },
+  {
+    "id": "2612.13645v1",
+    "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+    "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
+    "authors": [
+      "Sweta Jena",
+      "Shruthi Muthukumar",
+      "Adithya Casichetty Addepalli",
+      "Likhit Bhogadi",
+      "Ronit Jalihal",
+      "Hemang Jain",
+      "Ponnurangam Kumaraguru"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13645v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13645v1",
+    "fetched_at": "2026-12-09T23:01:01.856865",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722222"
+  },
+  {
+    "id": "2612.13627v1",
+    "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+    "abstract": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordinated edits across pointer math, shared-memory swizzles, and barriers, leaving memory safety and backward passes unverified and locked to a single vendor.   We present Blaze, a typed loop language (.blz), declarative schedule language (Lum, .lum), and MLIR compiler targeting six native backends: NVIDIA CUDA/PTX, AMD ROCm/HSACO, Apple Metal, Arm SME, x86-64/NEON CPUs, and the Apple Neural Engine (ANE). Blaze lowers plain scalar loops over typed views and a 23-format quantization registry into one hardware-neutral tile program (blaze_tile.program), differentiating loops ahead of fusion (--autodiff) and scheduling execution pipelines (blaze_tile.pipeline) from probed hardware tables. Four verification stages guard compilation and execution (checkpoint header checks via verify-spec, 22 hash-anchored Lean 4 compiler theorems, per-compile Z3 and IR checks via --verify, and dual-emitted float64 shadow runs), producing standalone C-ABI shared libraries with @graph capture and replay.   Across NVIDIA Blackwell and Ada GPUs, AMD Instinct MI350X, Apple Silicon, and x86-64 CPUs with zero vendor math libraries linked, Blaze matches or outperforms specialized inference engines, torch.compile (TorchInductor), and on-device training frameworks, while enabling live C++17 online speculative draft training and compact, safe schedule search for coding agents.",
+    "authors": [
+      "Manjeet Singh"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.PL",
+      "cs.AR",
+      "cs.DC",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13627v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13627v1",
+    "fetched_at": "2026-12-09T23:01:01.856879",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722228"
+  },
+  {
+    "id": "2612.13552v1",
+    "title": "Training Language Models to Orchestrate Their Own Exploration",
+    "abstract": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring new directions. We call this phenomenon exploration contraction. Multi-agent orchestration offers a promising way to sustain further exploration: an orchestrator explicitly reasons about which directions to explore, while separate agents execute these directions in parallel. However, we find that existing LLMs struggle to orchestrate exploration effectively. They often spend substantial compute solving problems themselves, propose redundant directions, and terminate exploration prematurely, and these pathologies do not reduce as we scale model size. Consequently, multi-agent orchestration with existing LLMs yields only minor improvements over simple CoTs. To address this, we introduce LOrE (Learning to Orchestrate Exploration), a two-stage procedure for training an orchestrator LLM to coordinate multi-agent exploration. We first midtrain the model on synthetic rollouts designed to instill effective orchestration behaviors. We then optimize the orchestrator via multi-turn RL, combining downstream task rewards with an exploration bonus. Our 9B and 27B orchestrators trained with LOrE sustain broader exploration and continue improving performance as test-time compute scales beyond 1M tokens on research-level benchmarks in computer science, mathematics, and the natural sciences.",
+    "authors": [
+      "Ian Wu",
+      "Yuxiao Qu",
+      "Amrith Setlur",
+      "Shilun Li",
+      "Xuandi Ren",
+      "Satyaki Chakraborty",
+      "Venkatesan Guruswami",
+      "Aviral Kumar"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13552v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13552v1",
+    "fetched_at": "2026-12-09T23:01:01.856897",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "NLP"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722235"
+  },
+  {
+    "id": "2612.13448v1",
+    "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+    "abstract": "Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing spreadsheet calculations. How to systematically train agents through reinforcement learning (RL) to make precise, user-specified edit actions across applications remains underexplored. A central challenge is to translate the intended effects of diverse Office operations into conditions that can be verified reliably in the saved file. We present OfficeRL, to our knowledge the first open RL environment for training Office-editing agents with verifiable rewards across Word, Excel, and PowerPoint. We unify editing tasks across the three applications by encoding the expected effects of Office operations as 675 executable rules over Office Open XML (OOXML) files. Then we use a synthesis pipeline that combines rules to create multi-goal editing tasks for documents retrieved from Common Crawl or generated by LLMs. A deterministic scorer applies the relevant rules and whole-file integrity checks to each submitted document. We train Qwen3.5-9B on these tasks in OfficeRL using group-relative RL (DPPO-TV). The resulting model, OfficeRL-9B, outperforms its base model on four external professional benchmarks (SpreadsheetBench Verified, PPT-Eval, WordEval, and OmegaUse-OfficeVal) and surpasses the larger Qwen3.5-35B-A3B on each benchmark's primary metric. Relative to Qwen3.5-9B, it improves the success rate on PPT-Eval by 20.0 percentage points and the pass rate on SpreadsheetBench Verified by 18.8 points. We openly release all assets at https://github.com/baidu-frontier-research/OfficeRL.",
+    "authors": [
+      "Mingxuan Li",
+      "Jingbo Zhou",
+      "Le Zhang",
+      "Dejing Dou",
+      "Hua Wu"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.HC"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13448v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13448v1",
+    "fetched_at": "2026-12-09T23:01:01.856912",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP",
+      "Reinforcement Learning",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722241"
+  },
+  {
+    "id": "2612.13437v1",
+    "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+    "abstract": "Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses failures, proposes executable repairs, and evaluates them through verified replay from appropriate restart conditions. These branches train a Counterfactual Agent World Model (CAWM) to predict outcomes and post-repair trajectories. Its primary ranking score is read before trajectory decoding. On 2WikiMultiHopQA, DBBench, and OSBench, CAWM achieves threshold-grouped average precision of .73298/.57350/.55484 and mixed-group Top-1 accuracies of .923/.796/.873. With one repair trial, CAWM recovers 84.3-92.4% of failures with a successful candidate. Across all retained failures, the corresponding rates are 15.49%, 12.16%, and 12.92%. At the same budget on 2WikiMultiHopQA, CAWM recovers 32 more failures than always applying the final-answer check.",
+    "authors": [
+      "Guoshenghui Zhao",
+      "Jinting Liu",
+      "Tan Yu",
+      "Weijie Zhao"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13437v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13437v1",
+    "fetched_at": "2026-12-09T23:01:01.856927",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP",
+      "Reinforcement Learning",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722246"
+  },
+  {
+    "id": "2612.13404v1",
+    "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
+    "abstract": "Reliable real-world benchmarking of vision-language-action (VLA) policies requires not only standardized task scenes, but also reproducible physical transitions and validated process assessment. We present PrototypeBench (PBench), a manipulation benchmarking platform integrating modular 3D-printed task fixtures, an automated tray-based scene-switching mechanism verified at 100% reliability over 180 consecutive exchanges, and rule-grounded process assessment of execution videos. PBench-VLA spans nine tasks across four scene families, scoring weighted partial credit, procedural rule compliance, and multi-stage prerequisites. Evaluating five VLA policies over 135 real-world trials reveals pronounced task-dependent variation, with normalized credit ranging from 19.91% to 64.44%, alongside recurring violations of non-target constraints and subtask boundaries. Across 675 multi-seed trials in corresponding MuJoCo scenes, simulation scores correlate positively with physical performance at r = 0.81 and preserve coarse capability tiers, yet exhibit fine-grained rank inversions, underscoring the necessity of physical testing. PBench-VLM evaluates whether vision-language models (VLMs) can reliably judge robot execution across supplied clips, endpoint prerequisites, and unsegmented videos. On fixed-evidence benchmarks, one-shot Qwen3.8-27B achieves 72.68% joint action-attribute accuracy and 77.34% prerequisite accuracy, whereas full-video retrieval across 215 episodes yields only 25.09% localization recall and 17.31% joint recall at temporal IoU 0.5, with zero dangerous-event recovery. Together, these findings underscore current gaps in policy compliance and automated video judging, and offer a practical, reproducible testbed for advancing real-world robot evaluation.",
+    "authors": [
+      "Guoyang Xia",
+      "Kun Peng",
+      "Zeyu Liao",
+      "Chenbo Lü",
+      "Haofu Yu",
+      "Shuwen Zhang",
+      "Yueyan Li",
+      "Haibo Wang",
+      "Dapeng Li",
+      "Zundi Ke",
+      "Mengke Cui",
+      "Guanlin Li",
+      "Hongjin Ji",
+      "Luoyang Sun",
+      "Fengfa Li",
+      "Lei Ren",
+      "Xiaojie Wang",
+      "Caixia Yuan",
+      "Fangxiang Feng"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13404v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13404v1",
+    "fetched_at": "2026-12-09T23:01:01.856956",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Reinforcement Learning",
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722253"
+  },
+  {
+    "id": "2612.13403v1",
+    "title": "Identifiability of counterfactual physical responses under partial observation",
+    "abstract": "When an intervention alters a physical system's governing law, nature follows only one trajectory, leaving the alternative unseen. Predicting the difference between those two futures from sparse, noisy pre-intervention measurements depends first on what the observations themselves make identifiable. We formalize observational equivalence and response ambiguity, prove a model-independent minimax error floor, and establish a linear noiseless identifiability criterion. To separate observation limits from numerical propagation and learned correction, we introduce PhysCast, a dual-path framework pairing an executable physical solver with a graph-coupled Physical-Exchange Diffusion Transformer (PX-DiT). Across six canonical partial differential equations, honouring the sensor operator during initialization reverses a frozen corrector's unanimous sweep from 576/576 wins to 0/576, and matched five-seed retraining attributes 89% of the initial margin to repairing interpolation artefacts. Further stress tests pinpoint where learned sub-grid closure outperforms classical assimilation as unresolved physics grows, expose a false self-consistency trap under misspecified equations, and demonstrate that moving sensors or changing the measured physical quantity shrinks response ambiguity before any neural weight is trained. Audited engineering archives serve strictly as independent passive checks rather than randomized physical intervention trials. Observation-limited identifiability thus sets the primary physical ceiling on counterfactual prediction.",
+    "authors": [
+      "Tianyi Yu",
+      "Lilin Wang"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.LG",
+      "cs.CE"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13403v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13403v1",
+    "fetched_at": "2026-12-09T23:01:01.856969",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722259"
+  },
+  {
+    "id": "2612.13402v1",
+    "title": "What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
+    "abstract": "Voting, multi-agent discussion, and cheap-first cascades trade API cost for accuracy in large language model (LLM) applications. Prior comparisons count calls or tokens, or price errors only for model and cascade choice, yet a deployment pays both for API calls and for fixing remaining errors. We price both in US dollars on financial numerical question answering. Five LLMs answer 1,047 FinQA and 695 TAT-QA questions with single calls, three-sample voting, and two-round discussion, and we test agreement-gated cascades frozen on FinQA dev. Extra calls mainly help break ties: tie-fallback voting stays within about 1.0 point of its first draw, and discussion fixes wrong majorities on at most 1.6% of questions. Among questions with at least two valid wrong draws, 63.5-100% yield a majority for the same wrong answer. On FinQA, all three prespecified cascades capped at 30% of baseline cost fail the non-inferiority test with a 3-point margin under the primary and post-hoc scorers. Two pass a sensitivity check based on FinQA's execution metric. At $0.56 per error, one percentage point of accuracy is worth about five times the API savings of each cascade. For GLM plurality and discussion, FinQA break-even gains (0.14-0.65 points) are smaller than the estimated minimum detectable effects across both datasets (2.1-2.8 points).",
+    "authors": [
+      "Haoxuan Zhu",
+      "Guofeng He",
+      "Ruolin Peng",
+      "Ziyue Tang",
+      "Xuan Zhang",
+      "Yi Chang",
+      "Zhenkun Zhou"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13402v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13402v1",
+    "fetched_at": "2026-12-09T23:01:01.856985",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP",
+      "LLM"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722265"
+  },
+  {
+    "id": "2612.13385v1",
+    "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+    "abstract": "Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We scale looping to a 700B-parameter mixture-of-experts (MoE) language model built on the HySparse2 architecture: we add a second pass over a 22-layer block of its self-decoder, fine-tune on agentic trajectories, and compare three loops with the unlooped model and depth upcycling, which gives the second pass its own copy of the block. The best of the three, the expert-tied loop, shares only the experts between its two passes; we call HySparse2 with this loop MiMiMo. At this scale, looping is parameter-efficient: this loop adds 0.74% to the parameter count, yet ends with the lowest validation and held-out losses of all models and matches depth upcycling, which adds 38%, on three agentic benchmarks. It is self-regularizing: on trajectories seen up to eight times, the looped model ends with a higher training loss than the unlooped model but an 11% lower validation loss, a gain that grows with repetition; under heavier training of a smaller model, where depth without shared weights overfits, the loop overtakes depth upcycling. And it is token-efficient: the looped model's pass rates are 8.5 to 20.9 points higher than the unlooped model's with 11% to 36% fewer generated tokens per rollout.",
+    "authors": [
+      "Boyi Zeng",
+      "Jianyu Wei",
+      "Bo Yang",
+      "Zekang Li",
+      "Shijie Cao",
+      "Zhouhan Lin",
+      "Fuli Luo"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13385v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13385v1",
+    "fetched_at": "2026-12-09T23:01:01.857002",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722271"
+  },
+  {
+    "id": "2612.13340v1",
+    "title": "FPGAI: Executable Tensor Contracts for Architecture-Aware FPGA Compilation, Separating Source Conformance from Hardware Realization",
+    "abstract": "Mapping neural networks to field-programmable gate arrays (FPGAs) changes not only where computations execute, but also when intermediate values become available and how long they must be stored. This matters most when a tensor is shared by operators with different hardware mappings. We present FPGAI, an architecture-aware compiler that attaches executable contracts for tensor production, consumer access, and source memory lifetime to each operator's spatial and temporal mapping. Architectural choices are refined into generated C++ with observable memory operations, while the functional operator graph is preserved. We evaluate the contracts with an independent finite event interpreter, exact storage allocation references, and faults injected into generated programs. The source checks detected all 216 injected memory and arithmetic faults, and contract-preserving reuse reduced scratch allocation by a median of 50\\% across 54 executed fanout configurations. High-level synthesis reveals a less direct relation: 47 of 57 eligible one-factor memory contrasts left the estimated block memory unchanged, and in two timing-eligible network pairs, independently selected operator mappings increased estimated worst-case cycles by factors of 1.46 and 2.30. A policy-independent interface certifies architecture edits conservatively, but certifying complete candidate catalogs cost more than demand-driven caching. These results separate architecture intent, source conformance, and hardware realization.",
+    "authors": [
+      "Umut Can Altin",
+      "Marcel van Gerven"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.AR",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13340v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13340v1",
+    "fetched_at": "2026-12-09T23:01:01.857014",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722277"
+  },
+  {
+    "id": "2612.13330v1",
+    "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
+    "abstract": "Natural language visualization (NL2Vis) systems increasingly answer a request by generating chart code, yet generated code does not always run, and code that runs can still draw the wrong chart. We present a multiagent NL2Vis framework that treats execution as a delivery contract: we return code only after it runs and produces a chart. The framework routes each request, infers its intent, grounds it in the data, plans and styles the chart, and generates code with an orchestrator and workers. Each worker's code passes a four-gate harness with typed repair, wrapped in a reliability loop that ends in a minimal verified scaffold. To evaluate the framework, we compare it with a stock minimal coding agent on the same model, inputs, sandbox, image blocking, and delivery check, with fixed, logged limits on executions, calls, time, and output length. On VisEval, the framework delivers its first executed program on 135/150 items against 14/150 for the baseline, with mean executions of 1.16 against 3.06, and legality is tied (82/150 against 81/150; McNemar p = 1.00). On an unpaired 54-file Vega corpus, it is non-shippable on 1/54 against 11/54, and on 0/54 with a second model; the reliability loop recovers 22 of 24 corpus runs that needed a later round. These gains do not come from the fallback: the scaffold shipped on 0/150 VisEval items and on one run in each corpus batch. Execution verification guarantees delivery, not correctness, which positions rendered-chart verification as the next stage.",
+    "authors": [
+      "Arian Yavari",
+      "Christian Gagné",
+      "Jiayi Hong"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.SE",
+      "cs.AI",
+      "cs.CL",
+      "cs.HC"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13330v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13330v1",
+    "fetched_at": "2026-12-09T23:01:01.857027",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722283"
+  },
+  {
+    "id": "2612.13258v1",
+    "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+    "abstract": "World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hinders systematic comparison across these paradigms. To address this challenge, we introduce World Artificial Analysis (WorldAA), a unified evaluation framework that characterizes world modeling capabilities across four task categories and eight capability dimensions. WorldAA is implemented through WorldAAKit, a modular and extensible toolkit that automates model-benchmark matching while preserving native evaluation protocols and result traceability. We evaluate 20 models across 24 benchmarks and propose the WorldAA Index to disentangle performance on supported tasks from coverage-aware overall performance. Our results reveal growing overlap in task capabilities across model paradigms, yet their relative strengths remain task-dependent. Foundation models rival specialized policies on selected manipulation tasks, while strong world understanding and planning do not necessarily translate into reliable physical execution. Similarly, high visual generation quality and strong single-task performance do not imply accurate physical dynamics or robust long-horizon execution. These findings highlight the importance of evaluating both world modeling capabilities and their utility for interaction and downstream task execution.",
+    "authors": [
+      "Junshu Pan",
+      "Zhixiang Zhou",
+      "Xingyu Hu",
+      "Wenhan Wang",
+      "Kejia Bian",
+      "Xiaoyang Yuan",
+      "Ji Zhao",
+      "Yuanshi Wang",
+      "Zongkai Liu",
+      "Ningxin Hu",
+      "Tiancheng Yu",
+      "Tiancheng Han",
+      "Jiayin Chen",
+      "Kaipeng Zhang",
+      "Bin Fu",
+      "Tianxing Chen",
+      "Yu Qiao",
+      "Qiaosheng Zhang",
+      "Wenqi Shao"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13258v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13258v1",
+    "fetched_at": "2026-12-09T23:01:01.857057",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Reinforcement Learning",
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722289"
+  },
+  {
+    "id": "2612.13253v1",
+    "title": "Learning to Act from Unified Visual Experience",
+    "abstract": "While natural language provides a compact interface for task specification, it depends on aligned text annotations and leaves scene-specific geometry and interaction dynamics implicit. Visual inputs, by contrast, naturally capture these cues across execution histories, demonstrations, and future frames; yet existing methods often restrict visual context to a fixed semantic role (e.g., demonstration, execution history, or goal images) or require action-labeled trajectories, fragmenting how heterogeneous experience is accumulated for visuomotor control. Rather than engineering separate modules per visual role or source, we reframe task and state conditioning around a unified, purely image-based interface and hypothesize that supervising target action prediction over it induces interaction representations that transfer across information sources, conditioning roles, and embodiments. We serialize current views and task-relevant visual experience into a sequential visual experience stream and propose the Visual Experience Transformer (VET), which combines shared per-frame DINO encoding, causal temporal aggregation, and streaming key--value caching. Preliminary evaluations of our 0.5B VET-Policy across manipulation, perturbation, and memory-oriented benchmarks show promising multi-task competence and early-evidence memory retrieval. Pretraining on VITRA egocentric experience demonstrates representation transfer through both faster downstream adaptation and transfer across policy architectures, while feeding auxiliary depth images through the same visual pathway improves robustness without architectural changes.",
+    "authors": [
+      "Bo Yue",
+      "Wenlve Zhou",
+      "Hengyan Liu",
+      "Ruixiang Wang",
+      "Yongyi Su",
+      "Guanren Qiao",
+      "Shuliang He",
+      "Wei Gao",
+      "Xiaofen Xing",
+      "Guiliang Liu",
+      "Kui Jia"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13253v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13253v1",
+    "fetched_at": "2026-12-09T23:01:01.857080",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722295"
+  },
+  {
+    "id": "2612.13230v1",
+    "title": "Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis",
+    "abstract": "Planetary-gear fault diagnosis requires multiple signal-processing tools and physical interpretation to relate complex vibration features to gear kinematics and fault mechanisms. Such investigations typically depend on experts to select analyses and integrate their results into diagnostic judgments. This study develops an evidence-state-guided large language model (LLM) agent to coordinate this process. Following deterministic initialization, the LLM selects further examinations, interprets numerical results, and revises diagnostic hypotheses using accumulated evidence. The framework combines diagnostic context construction, controlled tool execution, and evidence-grounded hypothesis assessment. An evolving evidence state retains physical references, analytical observations, and their links to candidate hypotheses, guiding subsequent decisions and making diagnostic conclusions traceable. A recorded session demonstrates the workflow from initial signal examination to report generation. A process assessment of four LLM configurations across five diagnostic cases shows how the agents extend analyses, inspect frequency components, and adapt actions to tool feedback. Targeted inspections recover weak components omitted from broader summaries, whereas planning and adaptation to tool feedback prove more consistent than the interpretation of method boundaries and the use of counterevidence. These results demonstrate the feasibility of LLM-organized signal analysis and evidence synthesis for planetary-gear fault diagnosis, while highlighting the need for greater consistency between numerical evidence and diagnostic interpretation. Code and representative investigation reports are available at https://github.com/AnziiLuo/PlanetGearDiag-Agent.",
+    "authors": [
+      "Shunan Luo",
+      "Wanqiang Liu",
+      "Yinbo Wang",
+      "He Dai",
+      "Xinhua Long"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13230v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13230v1",
+    "fetched_at": "2026-12-09T23:01:01.857095",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "LLM",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-09T23:03:30.722301"
+  }
+]
