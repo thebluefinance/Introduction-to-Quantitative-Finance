@@ -1,0 +1,592 @@
+[
+  {
+    "id": "2612.14872v1",
+    "title": "Poisson optimal stopping and its high-intensity limit",
+    "abstract": "We study optimal stopping for a Hunt process when stopping is restricted to the arrival times of an independent Poisson process, together with its high-intensity limit in which the Poisson arrival rate diverges. Our approach requires only resolvent integrability of the running and terminal rewards, and uses neither generator equations nor smooth fit. First, for a given Poisson arrival rate, we show that the optimal value is the unique fixed point, in a natural function class, of the Poisson optional stopping times (POST) operator, defined through the resolvent. The fixed point also yields an optimal policy among all history-dependent and randomized policies: stop at the first Poisson arrival for which the state lies in the stopping set. Second, as the arrival rate tends to infinity, the Poisson values increase to the high-intensity limit, which we characterize as the least function whose difference from the value of continuing forever is supermedian, allowing for infinite values, and which majorizes the terminal reward up to resolvent-null sets, that is, sets in which the process spends no time. Finally, we show that the high-intensity limit equals the value of the classical (unrestricted) stopping problem if and only if the high-intensity limit majorizes the terminal reward pointwise. A sufficient condition for this is Poisson lower semicontinuity of the reduced reward, a new regularity condition that can hold even when classical conditions such as lower semicontinuity and Shiryaev's small-time condition fail. When the classical value is finite, any of these regularity conditions also yields a generalized Dynkin least-excessive-majorant characterization with a running reward. Together, these results provide a unified theory of Poisson optimal stopping and its high-intensity limit.",
+    "authors": [
+      "Rutger-Jan Lange",
+      "Daniel Ralph"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "math.PR",
+      "math.OC",
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14872v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.14872v1",
+    "fetched_at": "2026-12-11T00:59:39.391450"
+  },
+  {
+    "id": "2612.14586v1",
+    "title": "Portfolio Risk Measurement and Optimization Based on Gaussian Mixture Models",
+    "abstract": "In this paper, we propose a joint input modeling and computation approach in risk measurement and portfolio optimization. We propose to use the Gaussian mixture model (GMM) to learn the randomness of the asset returns. We show that under GMM, the moments, the conditional value-at-risk (CVaR) and the entropic risk measure (ERM) have analytical structures. Based on the structures, we study how to reduce the stochastic problems to deterministic ones for risk measurement and portfolio optimization. We build interesting connection between using Gaussian kernel density as input distribution and imposing $l_2$ regularization in portfolio optimization models. We also relate the results to the well known CVaR approximation and Bernstein approximation of chance constrained programs. We test our approach via a number of numerical experiments.",
+    "authors": [
+      "Zhaolin Hu",
+      "Jing Li",
+      "Shushang Zhu",
+      "Wenchu Zhang"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "q-fin.MF",
+      "math.OC"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14586v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.14586v1",
+    "fetched_at": "2026-12-11T00:59:39.391485"
+  },
+  {
+    "id": "2612.14486v1",
+    "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions",
+    "abstract": "Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, persistence beats both in all 18 historical and 2026 cells, and zeroing the code lowers error in 7/9 historical and 9/9 later cells. Benchmark choices reverse rankings: the teacher beats joint-channel patch attention in 9/9 cells but loses to channel-independent patches in 9/9, and expanding the Ridge grid flips wins from 4/9 to 0/9. Factor audits fail out of sample (axis r=0.166-0.189; WTI inventory r=0.079, [-0.033, 0.191]; sign flips across refits). Across 12 transfer markets (756 fits), a +0.25% edge vanishes under shrinkage (-0.004%), trailing persistence by 6.16%. In a 421,075-parameter dual-LSTM, a +22.22% WTI gain flips to -4.71% under amplitude matching; joint calibration leaves +8.30% in WTI but -0.31% across 216 transfer fits. On 5,472 protected 2026 outcomes, a pooled model (+0.19% excess RMSE) and Chronos-Bolt-Tiny (+8.22%) trail persistence, and Hansen's MCS eliminates both compact arms and Chronos-Bolt-Tiny (p=0.0070). A synthetic experiment reconciles these results via SNR reversal below R^2_true approx 0.01 and parallel-bypass starvation alongside a 75-89% oracle mirage.",
+    "authors": [
+      "Abhijit Gupta"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.CE",
+      "cs.LG",
+      "econ.EM",
+      "q-fin.ST",
+      "stat.AP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14486v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.14486v1",
+    "fetched_at": "2026-12-11T00:59:39.391502"
+  },
+  {
+    "id": "2612.14298v1",
+    "title": "Understanding Stablecoin Depegging through Role-Aware Fund Flow Analysis",
+    "abstract": "Stablecoins support trading and settlement on blockchains, yet can lose their pegs during periods of stress. While price deviations reveal this instability, the fund movements preceding depegging remain poorly understood. We propose a role-aware measurement framework that examines fund flows involving exchanges and issuers based on participants' prior transfer activity. The resulting flow and activity measures are compared against recent historical baselines. We apply this framework to 45,996,223 USDT and USDC transfer events above minimum value thresholds on Ethereum from May 2022 to June 2023, covering USDT stress during the TerraUSD collapse and USDC depegging following the Silicon Valley Bank failure. Both episodes exhibited heightened transfer activity despite opposite exchange net flow directions. Large-transfer and unidentified-transfer count anomalies were more frequent before depegging than outside event windows. Participant-level analysis revealed offsetting exchange flows and identified established whales as the dominant contributors to issuer-directed net inflows across both episodes. Overlap analysis further showed that some aggregate and role-specific measures captured largely the same anomalous activity. These findings provide a more interpretable view of emerging stablecoin stress through role-aware fund flow analysis.",
+    "authors": [
+      "Yuexin Xiang",
+      "Wenxuan Wang",
+      "Yuquan Li",
+      "Tsz Hon Yuen",
+      "Andreas Deppeler",
+      "Qin Wang"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14298v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.14298v1",
+    "fetched_at": "2026-12-11T00:59:39.391535"
+  },
+  {
+    "id": "2612.14020v1",
+    "title": "Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions",
+    "abstract": "Earnings conference calls are an important channel through which firms can reduce information asymmetry between managers and investors. However, managers may not always use these calls to provide a clear and transparent representation of the firm's current situation, particularly when disclosing unfavorable news. In this context, not only the content of the information disclosed matters, but also the way in which such information is communicated to the market. Ambiguous or opaque messages may impair investors' ability to correctly interpret the underlying information. In this paper, we examine the relationship between semantic dispersion in earnings conference calls and subsequent cumulative abnormal stock returns over 1, 30, and 60 trading-day horizons. Semantic dispersion is measured using cosine similarity across sentences within each call. We find that higher levels of semantic dispersion predict lower cumulative abnormal stock returns over the subsequent 30 trading days.",
+    "authors": [
+      "Pierpaolo Luchetti",
+      "Roy Cerqueti"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14020v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.14020v1",
+    "fetched_at": "2026-12-11T00:59:39.391549"
+  },
+  {
+    "id": "2612.13783v1",
+    "title": "Correlated Risk in Agentic Liability",
+    "abstract": "Insurance finances evidence from premium savings. We price claims and producer compensation jointly for a fixed covered portfolio under Knightian uncertainty. As the assessed tail narrows, the affordable unit cost of enforceable evidence falls at an inverse-logarithmic rate. Nonnegative compensation and a uniform cost-reduction bound give a linear upper bound on private production; an example attains this rate. An expected-loss threshold extends the bound to unequal means. Common-loss ambiguity exhausts the evidence budget before filling the tail. Under CARA participation, the procurement ceiling has a positive interior maximum and tends to zero at high risk aversion. A finite comparison bounds the affordable fee for enforceable delivery.",
+    "authors": [
+      "Shuo Li Liu"
+    ],
+    "published": "2026-12-07",
+    "categories": [
+      "econ.TH",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13783v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.13783v1",
+    "fetched_at": "2026-12-11T00:59:39.391647"
+  },
+  {
+    "id": "2612.15320v1",
+    "title": "Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes",
+    "abstract": "Detecting malicious API requests is difficult because legitimate changes, such as newly deployed endpoints, can be as rare as previously unseen attacks. A detector based on rarity alone therefore produces excessive false positives or misses novel threats. We present an unsupervised detection framework for general API request logs that combines Factorized Naive Bayes with lexical n-gram analysis and LLM-assisted triage. The framework normalizes each URI into a stable pattern signature and represents each request with more than 60 behavioral, structural, and contextual features. It converts the resulting joint probability into a surprise score, applies power-law damping, and weights the score by the amount of historical support for the pattern. This reliability weighting acts as Bayesian shrinkage: estimates from sparse patterns are treated cautiously, while well-supported patterns retain their full statistical strength. Reliability-tiered thresholds and a gated OR rule combine the probabilistic score with an independent lexical rarity signal. A multi-stage pipeline then removes scanner and benign noise, deduplicates related anomalies, and uses an LLM to perform automated L1 SOC triage. We evaluated the framework on billions of HTTP requests collected over 10 days. The statistical stage flagged 0.00003% of requests, and the complete pipeline reduced the output to 2-5 prioritized threats per day. On a held-out set of 71 novel suspicious patterns, tiered thresholding achieved 100% recall with a 0.006% absolute increase in the false-positive rate. Live validation shows that the stages serve complementary roles: the statistical model provides broad recall, while LLM-assisted triage assesses impact and prioritizes analyst response.",
+    "authors": [
+      "Amir Mukeri",
+      "Ramesh Dhanalakota",
+      "Himanshu Gupta",
+      "Rakesh Mishra"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15320v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15320v1",
+    "fetched_at": "2026-12-11T00:59:56.149925"
+  },
+  {
+    "id": "2612.15134v1",
+    "title": "Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection",
+    "abstract": "Point-wise 3D LiDAR out-of-distribution (OOD) detection identifies unknown hazards for safe autonomous driving, yet improving pretrained detectors without degrading semantic segmentation or duplicating feature extraction remains challenging. Freezing the backbone and semantic head preserves semantics, but leaves adaptation facing sensing-induced geometric incompleteness and covariate shortcuts from biased synthetic Outlier Exposure (OE). We propose Residual Feature Adaptation (RFA), a scorer-constrained framework that also freezes the OOD scorer, refining anomaly detection solely via zero-initialized feature residuals at the scorer's input. RFA couples a Context Adapter---aggregating multi-scale 3D context via parallel dilated sparse convolutions---with Debiased OE, which uses range-aware placement, distance scaling, and reflectance resampling to suppress spatial and attribute shortcuts. Across NDP and LIDO, RFA adds only 0.27--0.35\\,M parameters with strictly zero semantic degradation ($Δ\\mathrm{mIoU}=0.00$), reducing STU test FPR@95 by 43.9\\% (to 1.85\\%) and 33.3\\% (to 22.87\\%) to achieve state-of-the-art FPR@95 on STU alongside consistent gains on SemanticKITTI-OOD.",
+    "authors": [
+      "Yuxing Liu",
+      "Yong Liu"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15134v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15134v1",
+    "fetched_at": "2026-12-11T00:59:56.149951"
+  },
+  {
+    "id": "2612.14961v1",
+    "title": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+    "abstract": "Industrial anomaly generation aims to alleviate the scarcity of defective training samples in visual inspection. However, existing methods often rely on defect-specific learning, textual conditioning, or predefined target masks, limiting their ability to accommodate new types of defects and support rich spatial variations. In this paper, we introduce AnomCraft, a unified data pipeline and benchmark for mask-free reference-guided anomaly generation. Given a normal image, an anomaly reference, and a coarse localization instruction, this paradigm enables faithful anomaly transfer and flexible spatial control without predefined target masks. Rather than designing a specialized generative architecture, AnomCraft constructs reference-conditioned training data that empower pretrained image editing models with generalization capabilities in transferable anomaly generation. We further establish a comprehensive benchmark for AnomCraft evaluations in spatial alignment, reference consistency, background preservation, and downstream utility. Experiments across multiple pretrained backbones and model scales demonstrate consistent improvements in generation quality and downstream performance. AnomCraft offers a model-agnostic foundation for studying anomaly generation beyond predefined masks, shifting the emphasis from explicit spatial specification to data-driven learning of transferable reference-guided synthesis capabilities. Code and data are available at: https://github.com/mdswyz/AnomCraft",
+    "authors": [
+      "Yuanzhi Wang",
+      "Ruiqi Li",
+      "Shangquan Sun",
+      "Xu He",
+      "Tianwei Zhang",
+      "MingXuan Weng",
+      "Shijian Lu"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14961v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.14961v1",
+    "fetched_at": "2026-12-11T00:59:56.149974"
+  },
+  {
+    "id": "2612.14756v1",
+    "title": "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
+    "abstract": "Model-based diagnosis identifies the underlying causes of abnormal system behavior and requires operational observations and an expressive system representation. However, these representations are typically constructed by domain experts, making their construction and maintenance resource-intensive. Meanwhile, cyber-physical systems continuously generate time-series data that remain largely underutilized for diagnosis model learning. Automatically deriving diagnosis models from these data therefore remains an open challenge.   To address this gap, we introduce DeepAutoDiag, an integrated methodology combining sequential discretization, anomaly detection, and component dependency extraction. Building on previous work, DeepAutoDiag introduces topology-oriented sequential state representations and replaces heuristic component mappings with dependencies learned directly from discretization models. Explainability methods, such as TimeSHAP, identify input signals relevant to each learned symbolic state. The relevance scores are combined with state-conditioned deviations from nominal signal behavior to select diagnostically relevant components. The resulting symbolic modes, anomaly symptoms, and component dependencies are encoded in predicate logic and used for root-cause reasoning within a satisfiability solver.   We evaluate our methodology on two cyber-physical system benchmarks and a real-world application using data from the International Space Station. The results demonstrate that DeepAutoDiag can derive diagnostically useful system descriptions from time-series data without requiring manually specified diagnosis models, while preserving the interpretability of consistency-based diagnosis.",
+    "authors": [
+      "Lukas Moddemann",
+      "Alexander Diedrich",
+      "Ingo Pill",
+      "Henrik Sebastian Steude",
+      "Oliver Niggemann"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14756v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.14756v1",
+    "fetched_at": "2026-12-11T00:59:56.149995"
+  },
+  {
+    "id": "2612.14630v1",
+    "title": "Conditioning on Control: A Latent World Model for Cross-Plant Anomaly Detection",
+    "abstract": "A change in water level or flow can be a routine response to a controller action. Its significance for monitoring depends on what the plant was doing and how it should have responded. This paper proposes a latent world model for transferring such expectations between industrial plants that share a measurable process loop. The model learns multi-step sensor predictions conditioned on recorded actuation. It uses medoids of normal operating histories to identify regimes, matches source and target regimes through their observed sensor responses, and uses the matched source dynamics as a prior for fitting target dynamics. A calibrated forecast-surprise score converts discrepancies into alarms. In a scalar transition model, we derive when a transferred prior reduces estimation error and when it causes negative transfer. We specify a bidirectional evaluation on the Secure Water Treatment and Water Distribution testbeds to distinguish the contributions of action conditioning, multi-step prediction, and regime matching. The protocol uses normal data for fitting and calibration and reserves event annotations for evaluation.",
+    "authors": [
+      "Luyao Wang"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14630v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.14630v1",
+    "fetched_at": "2026-12-11T00:59:56.150008"
+  },
+  {
+    "id": "2612.14206v1",
+    "title": "Toward Trustworthy Risk Detection: Evaluating Prompting Strategies for Compact Vision-Language Models",
+    "abstract": "Compact open-weight vision-language models (VLMs) enable surveillance-video risk detection to be studied without task-specific training or proprietary cloud inference. We evaluate Qwen3-VL-8B, Gemma-3-4B, and InternVL3.5-8B as zero-shot video-level classifiers under four prompting strategies that progressively request a binary decision, observable evidence, safeguards against unsupported attribution, and verbalized uncertainty. All conditions receive the same 16 ordered frames from each of 550 UCF-Crime videos (400 anomalous and 150 normal), yielding 6,600 model-prompt-video outputs. InternVL with the Safeguarded prompt achieves the strongest overall operating point, with 0.886 balanced accuracy and 0.733 Matthews correlation coefficient; Qwen reaches 0.878 balanced accuracy with Evidence and remains comparatively stable across prompts. Gemma attains 0.988-1.000 anomaly recall, but its false-positive rate ranges from 66.7% to 91.3% on normal videos. A model-masked, single-evaluator audit of 180 evidence-bearing responses found higher frame compatibility under Safeguarded than under Evidence in the stratified audit sample (86.7% versus 68.3%), alongside fewer non-observable and unsupported claims. These findings show that prompt design is part of the detection system itself: it changes both decision behavior and the semantic reliability of generated evidence. Compact VLMs can support accessible, human-reviewed risk analysis, provided that detection performance and evidential grounding are evaluated jointly.",
+    "authors": [
+      "Amanda Arruda Melo Silva",
+      "Camile Stefany Pereira da Silva",
+      "Willams de Lima",
+      "Veronica Teichrieb"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14206v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.14206v1",
+    "fetched_at": "2026-12-11T00:59:56.150062"
+  },
+  {
+    "id": "2612.13350v2",
+    "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
+    "abstract": "Science neither discards refuted theories to keep only the latest winner nor replays raw laboratory logs before every calculation. When an anomaly breaks a law, scientists narrow its domain of validity, keep the older equation where it still holds, and lift shared structure into a broader concept. Continual LLM agents instead sit at two brittle extremes: appending raw history inflates compute and degrades under drift, while flat memory archives lose the causal lineage needed to tell parameter drift from structural failure, upgrade shared abstractions safely, or keep old laws active as fast limiting cases.",
+    "authors": [
+      "Yifan Zhang",
+      "Liang Zheng",
+      "Haoming Li",
+      "Qifan Zhang"
+    ],
+    "published": "2026-12-08",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13350v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.13350v2",
+    "fetched_at": "2026-12-11T00:59:56.150080"
+  },
+  {
+    "id": "2612.11664v2",
+    "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+    "abstract": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in the system's dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics. Physical priors constrain latent-state dependencies, while learned nonlinear mechanisms capture unknown causal interactions and temporal evolution. A structure-aware gated propagation mechanism enables context-only reconstruction for anomaly scoring and missing-measurement recovery. PIC-VAE also supports counterfactual ``what-if'' analyses for human-in-the-loop diagnosis. We evaluate PIC-VAE on real-world heavy-lift drone telemetry and the DAMADICS industrial actuator benchmark. On the drone data, we obtain lower nominal prediction errors than a fine-tuned Moirai transformer baseline. Ablations show that gated state propagation helps sustain anomaly detection under persistent corruption. On DAMADICS, we adapt the graph and retrain PIC-VAE to detect annotated real-world actuator faults. These results demonstrate the PIC-VAE framework's potential to integrate physical causal knowledge with deep generative learning for robust anomaly detection across complex cyber-physical systems.",
+    "authors": [
+      "Jayanth Shreekumar",
+      "Sabine Brunswicker"
+    ],
+    "published": "2026-12-07",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.11664v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.11664v2",
+    "fetched_at": "2026-12-11T00:59:56.150152"
+  },
+  {
+    "id": "2612.15470v1",
+    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+    "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while preserving native <think>, optimized by SPARK through state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay with zero demonstrations, zero 3D tools, and zero manual curricula. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.",
+    "authors": [
+      "Xvyuan Liu",
+      "Honglin Zhang",
+      "Zhiheng Zheng",
+      "Zhaolu Wang",
+      "Zhuohang Li",
+      "Jingbo Xu",
+      "Yuwei Du",
+      "Jianjie Fang",
+      "Xin Zhang",
+      "Rongze Tang",
+      "Wentao Jiang",
+      "Zinuo Zhang",
+      "Changxi Wen",
+      "Xinchang Zhang",
+      "Zekai Chen",
+      "Lihong Wang",
+      "Liangwei Qin",
+      "Yiping Ma",
+      "Shuohang Zhang",
+      "Haisheng Su",
+      "Fengli Xu",
+      "Chen Gao",
+      "Wei Wu",
+      "Yong Li"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15470v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15470v1",
+    "fetched_at": "2026-12-11T01:01:53.497591"
+  },
+  {
+    "id": "2612.15424v1",
+    "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+    "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances cross-modal fusion: for GPT-6-Astra, it outperforms the original context by 3.0, 4.0 and 16.7 points on image-table, image-3D and image-robot-state fusion, respectively. Together, these results establish executable code as a unified, universal, inspectable medium for multimodal perception and fusion.",
+    "authors": [
+      "Yuanhao Ban",
+      "Hengguang Zhou",
+      "Jiaqi Feng",
+      "Xiaohuan Pei",
+      "Justin Cui",
+      "Cho-Jui Hsieh"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15424v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15424v1",
+    "fetched_at": "2026-12-11T01:01:53.497623"
+  },
+  {
+    "id": "2612.15367v1",
+    "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+    "abstract": "Long-horizon agents must decide what to retain before they know which parts of an evolving trajectory will matter. Existing long-context and memory evaluations often reveal the query during evidence selection or score only the final outcome, making it difficult to distinguish state unavailability, failed readout, and incorrect state-to-action execution. We introduce CATCH (Counterfactual Assessment of Trajectory Context Handling), an access-aware benchmark that tests whether a context-management route preserves the multi-event state needed for a later action. In its core suite, CATCH-Compose, each route commits what will remain accessible before a late-bound probe is revealed; every item is a length-matched counterfactual pair whose variants differ in one necessary event and therefore require different states and actions, and paired compositional success (PCS) credits a route only when both variants recover both. Evaluating fourteen routes across three access envelopes, eight relation families, and 32K-128K-token trajectories, CATCH exposes three bottlenecks. Availability: pre-probe active-context routes reach 0-26.3% PCS on the source-native split, whereas post-probe raw-history retrieval reaches 81.3-98.8%. Readout: on Fresh Semantic-Hard, lexical and dense retrieval falls to 13.8-21.3% while a single generated-query route reaches 86.3%; raw access alone does not guarantee semantic readout. Actionability: structured-memory routes recover far more state-correct pairs than state-and-action-correct pairs; actionable memory must also preserve the decision rule that maps state to action. CATCH reframes context management as preserving actionable, decision-relevant state under late-bound requests rather than reducing tokens or recalling isolated facts.",
+    "authors": [
+      "Jinhao Chen",
+      "Xinyu Li",
+      "Qinyi Jiang",
+      "Tianyu Wo"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15367v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15367v1",
+    "fetched_at": "2026-12-11T01:01:53.497640"
+  },
+  {
+    "id": "2612.15364v1",
+    "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+    "abstract": "Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or assume unrealistic privileges such as access to model weights or pipeline code. To address these limitations, we present DP-RAG (Dual-database Poisoned RAG), a reproducible framework that maintains parallel clean and poisoned vector stores to systematically isolate supply-chain poisoning under black-box constraints. DP-RAG unifies three distinct poisoning archetypes-keyword stuffing for retrieval anchoring, resource exhaustion for context window bloating, and Unicode manipulation for parsing evasion-delivered as publication-style adversarial documents. We measure attack progression across retrieval and generation using four complementary metrics: retrieval rank, semantic divergence, attack success rate, and pairwise head-to-head Elo ratings. Evaluated across 400 query executions on an academic corpus with a 9.6% poison ratio, DP-RAG achieves a 91.5% mean Attack Success Rate(ASR), 100% top-k retrieval penetration, an average poison retrieval rank of 1.4, and a +202 Elo rating displacement toward compromised outputs. Cross-family validation yields a 90% success rate, confirming that document supply-chain poisoning represents a systematic, model-agnostic vulnerability across modern RAG deployments.",
+    "authors": [
+      "Renugadevi N",
+      "Vignesh Kumar Kembu",
+      "Antonino Nocera",
+      "Mitul Bhavesh Sheth",
+      "Vinod P"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15364v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15364v1",
+    "fetched_at": "2026-12-11T01:01:53.497660"
+  },
+  {
+    "id": "2612.15338v1",
+    "title": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
+    "abstract": "Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on Proposer-Solver self-play to escalate task difficulty, yet may not reliably identify the specific topical knowledge gaps where the solver struggles, leading to training bottlenecks. To this end, we propose C-Vis, a framework that steers VLM self-evolution via autonomous curriculum synthesis. First, a curriculum scheduler evaluates the current solver on a separate probe set. It then allocates the data generation budget across topics and difficulty levels, prioritizing weaker tasks while adjusting the difficulty distribution based on performance dynamics. Second, to scalably generate data matching the curriculum without external labels or models, a data synthesis pipeline comprising a proposer and a coder, both built on the same backbone VLM as the solver, jointly produces targeted image-QA pairs. The proposer outlines an image and a matching question, while the coder renders the visual content via executable plotting code. Experiments across seven multimodal reasoning benchmarks show that C-Vis consistently outperforms strong self-evolution baselines, and achieves performance comparable to supervised reinforcement learning methods while incurring lower training costs.",
+    "authors": [
+      "Shenglang Zhang",
+      "Xiang Ding",
+      "Zhongjian Qiao",
+      "Yaoyu Chang",
+      "Junxi Huang",
+      "Linghua Zhang",
+      "Lingfeng Li",
+      "Yan Huang",
+      "Shuang Qiu"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15338v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15338v1",
+    "fetched_at": "2026-12-11T01:01:53.497684"
+  },
+  {
+    "id": "2612.15324v1",
+    "title": "LeanASP: An Executable and Cross-Checked Formalisation of the Stable-Model Semantics in Lean 4",
+    "abstract": "We present LeanASP, a self-contained formalisation of the stable-model semantics of Answer Set Programming in Lean 4, using only standard library and containing no sorry. Every definition in the is executable, and every semantics in the chain -- reduct, completion, formulas, here-and-there, extensions -- is proved to agree with the Gelfond-Lifschitz in minimality form, Fages' tightness theorem, Lin-Zhao its proper loop form, Pearce's equilibrium characterisation, equivalence as here-and-there equivalence (Lifschitz-Pearce-Valverde), and Lifschitz-Turner splitting theorem. Because the definitions compute, development doubles as an ASP solver: it enumerates answer sets, exports clingo syntax, propagates through the well-founded window, and its output cross-checked element-by-element against clingo on a suite of worked and puzzles.",
+    "authors": [
+      "Nelson Higuera Ruiz"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.AI",
+      "cs.LO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15324v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15324v1",
+    "fetched_at": "2026-12-11T01:01:53.497698"
+  },
+  {
+    "id": "2612.15311v1",
+    "title": "Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models",
+    "abstract": "Many model-analysis workloads require evaluating thousands of vector-Jacobian products (VJPs) on a single forward execution. Standard reverse-mode automatic differentiation scales poorly in this regime; for instance, fitting the Jacobian lens on a 27B recurrent language model takes 336 seconds per prompt due to the redundant reconstruction of recurrent backward states. To resolve this bottleneck, we propose CotCache, an execution engine that explicitly materializes and reuses the fixed-primal pullbacks of low-rank-update recurrent layers. By compiling each recurrent core into a structured operator applied via batched GEMMs, CotCache employs a graph-free, layer-major sweep to propagate 512 cotangents simultaneously, keeping only one block boundary live. Empirically, CotCache completes a 5,120-cotangent extraction in 83.6 seconds per prompt on an H200 GPU, achieving a 4.0x speedup over the reference implementation and outperforming the strongest estimator-preserving replay by 1.25x. Our cost model confirms that these gains scale favorably with recurrent state size and memory pressure, and identifies the regime where caching does not pay. Finally, through a multi-tiered validation protocol - spanning bitwise equality to downstream readout integrity - we demonstrate that CotCache preserves the published estimator, in stark contrast to heavily fused training kernels that inadvertently distort layer-wise rankings.",
+    "authors": [
+      "Songhe Wang",
+      "David J. Miller"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15311v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15311v1",
+    "fetched_at": "2026-12-11T01:01:53.497712"
+  },
+  {
+    "id": "2612.15307v1",
+    "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+    "abstract": "Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state. We introduce WorldScape 3.0, a reality-grounded agentic world modeling framework built upon an executable, versioned, and extensible white-box scene representation, offering four core capabilities: (1) Open-ended agentic world construction: from a single photo, monocular video, natural language, or multimodal input, our Agentic World Model equips foundation multimodal language models with geometric perception and deterministic verification tools to construct, refine, and expand physically grounded 3D worlds as users explore. (2) Live in-process interactive editing: it supports live editing during real-time physics and causal neural streaming, unifying versioned state updates, guarded language control, on-the-fly articulation, embodied manipulation, and visual re-anchoring without interrupting simulation. (3) Data-aligned real-time neural rendering: backed by a multi-source data engine uniting 3D engine capture, video-to-3D white-box reconstruction, multimodal filtering, and evidence-grounded recaptioning, our geometry-conditioned Render World Model is distilled into a few-step causal streaming renderer with adaptive KV-cache management exceeding 30 FPS. (4) Scalable multi-agent interaction and memory: centralized authoritative simulation with parallel per-view rendering and hierarchical structured memory preserves cross-view coherence. Validated in an end-to-end streaming runtime across unbounded-horizon rollouts and single-photo reconstructions, WorldScape 3.0 lays a practical foundation for interactive entertainment, content creation, and embodied AI.",
+    "authors": [
+      "Jianjie Fang",
+      "Xin Zhang",
+      "Peizhi Tang",
+      "Zhiheng Zheng",
+      "Zhaolu Wang",
+      "Ziyou Wang",
+      "Liangwei Qin",
+      "Lizhi Sun",
+      "Rongze Tang",
+      "Yuhao Shi",
+      "Jiacheng Xu",
+      "Xuyuan Liu",
+      "Honglin Zhang",
+      "Hongjin Chen",
+      "Haisheng Su",
+      "Chen Gao",
+      "Xinlei Chen",
+      "Wei Wu",
+      "Yong Li"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15307v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15307v1",
+    "fetched_at": "2026-12-11T01:01:53.497749"
+  },
+  {
+    "id": "2612.15265v1",
+    "title": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
+    "abstract": "Planning red-team operations requires choosing actions from incomplete and changing observations. We present SPELL, an agentic software system for supporting authorized cyber assessments, and study its planning and operational-memory subsystem. A Colored Petri Net plan-space graph declares capability requirements and possible outcomes; a schema-driven property graph records target knowledge. Typed capability tokens connect them. Deterministic routines check bindings, search category-level dependencies and process observations, while large language models (LLMs) support extraction, candidate selection and runtime decisions. We formalize witness preservation and a category-reachability bound under explicit assumptions. Separate component studies examine catalog regression, extraction, coordination and planning. Historical LLM planning agreement ranges from 32% to 68% against an enumerator-derived reference; it does not measure independently validated correctness. A separate 24-case finite diagnostic checks concrete task refinements and finds infeasible proposals from both the unchanged enumerator and GPT-4o. A recorded engagement illustrates the subsystem under a supplied workflow. The contribution is an inspectable interface between observations and planning. Production contract validation, preservation of bindings through execution and integrated temporal revalidation remain outstanding.",
+    "authors": [
+      "Kristina Bodeman",
+      "Mattias Gaalnander",
+      "Dalton Duvio",
+      "Marko Orescanin"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15265v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15265v1",
+    "fetched_at": "2026-12-11T01:01:53.497768"
+  },
+  {
+    "id": "2612.15254v1",
+    "title": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
+    "abstract": "Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains underexplored. We benchmark six general-purpose MLLMs across six datasets spanning conventional action detection, egocentric interactions, and robotic manipulation under explicit zero-shot constraints, without target-task training or labeled demonstrations. A unified prompting interface elicits temporal boundaries and semantic attributes, while evaluation preserves each dataset's native schema and metrics. To extend this evaluation to embodied manipulation, we introduce Ego-Engine, a dataset of 402 videos and 5,188 annotated events covering everyday human activity and factory robot execution. Both subsets provide event boundaries and descriptions, while the human subset additionally supports hand-action-object evaluation, with 200 human videos reserved for a competition with non-public ground truth. Controlled studies with Qwen isolate the effects of visual sampling, spatial resolution, temporal context, reasoning effort, and timestamp placement. Complementary diagnostics show that strong temporal overlap can conceal imprecise boundaries, semantic errors persist among temporally matched events, and model rankings shift across tasks and localization tolerances. Together, our benchmark, dataset, and diagnostic analyses pinpoint where current MLLMs fall short of reliable temporal annotation and clarify how inference choices govern annotation quality.",
+    "authors": [
+      "Bingxi Liu",
+      "Hao Chen",
+      "Xuanyi Li",
+      "Junning Qiu",
+      "An Li",
+      "Ziyin Yue",
+      "Bowen Gong",
+      "Chenxu Wang",
+      "Qianer Li",
+      "Huaqi Tao",
+      "Shuixin Luo",
+      "Yang Wang",
+      "Yiqun Wang",
+      "Hong Zhang"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15254v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15254v1",
+    "fetched_at": "2026-12-11T01:01:53.497799"
+  },
+  {
+    "id": "2612.15249v1",
+    "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+    "abstract": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose accuracy as state and edit distributions shift. We introduce HarnessWorld, which models harness edits as state transitions and jointly predicts agent behavior and task performance. During multi-step lookahead, HarnessWorld proposes follow-up edits from predicted successor states and ranks paths by a weighted average of predicted task scores. It evaluates only the first edit of the highest-scoring path on real tasks and updates its World Model online using observed transitions from accepted and rejected edits. Compared with exhaustive evaluation, HarnessWorld achieves higher overall Task Goal Completion on AppWorld and a higher overall Mean Final Score on ScienceWorld. It reduces scored task executions by over 60% on each benchmark and end-to-end GPU hours by 44.2% on AppWorld and 42.9% on ScienceWorld.",
+    "authors": [
+      "Jiakang Yu",
+      "Yun Chen",
+      "Jian Yang",
+      "Pinyan Lu",
+      "Guanhua Chen"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15249v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15249v1",
+    "fetched_at": "2026-12-11T01:01:53.497818"
+  },
+  {
+    "id": "2612.15230v1",
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "abstract": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points.",
+    "authors": [
+      "Xikai Liu",
+      "Chunyang Li",
+      "Yingxin Li",
+      "Kaiyu Jiang",
+      "Bin Wen",
+      "Tingting Gao"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15230v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15230v1",
+    "fetched_at": "2026-12-11T01:01:53.497838"
+  },
+  {
+    "id": "2612.15219v1",
+    "title": "Diffo: Differential Auditing of Formalizations of Code",
+    "abstract": "Developers and coding agents increasingly label existing software \"verified in Lean\" after writing a formal verification model in a proof assistant and proving theorems about the model. Yet \"verified in Lean\" does not mean the program is correct: Lean checks only the model, and without evidence that theorems transfer, valid proofs routinely coexist with bugs in both the model and the original program. We formulate this transfer problem: a theorem about a model transfers to the original at an input if its statement holds of the original's outcome there. We give three conditions under which proved theorems rule out a discrepancy between the model and the original, derive five exhaustive, minimal reasons why proved theorems and a discrepancy can coexist (mechanized in Lean), and characterize what proofs, translators, and tests establish. We survey 279 public Lean repositories that formalize software and find that only 20 (7.2%) run the original and an executable model on shared inputs. Existing checks fail outside the inputs or definitions their authors chose. We present Diffo, which audits a finished formalization of an original in any language by pairing every executable Lean definition (including every copy) with its counterpart, validating test harnesses against silent agreement, running property-based differential testing, and classifying discrepancies against proved theorems. Across 34 public Lean models, Diffo finds 148 distinct errors in 19 repositories (138 in models and 10 across six originals, spanning all five reasons). We reported 144 of them, and maintainers have fixed 37 and confirmed six more so far.",
+    "authors": [
+      "Yifeng He",
+      "Yinzhe Zhao",
+      "Hao Chen"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.SE",
+      "cs.AI",
+      "cs.LO",
+      "cs.PL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15219v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15219v1",
+    "fetched_at": "2026-12-11T01:01:53.497854"
+  },
+  {
+    "id": "2612.15110v1",
+    "title": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+    "abstract": "Jev represents an emerging class of System-1 decision models that produce probability distributions over a fixed set of options in a single forward pass, with test-time scaling a promising avenue for improving decision quality. However, existing test-time scaling methods typically rely on layer looping, explicit reasoning token generation, or repeated calls, thereby compromising the single-pass and fixed-depth inference paradigm. In this paper, we identify prefill-time scaling (PTS) as an effective yet underexplored axis for scaling System-1 decision models, which increases computation during prefill while preserving both single-pass execution and fixed-depth inference. Building on this insight, we propose JevPTS, a training-free method that enables models to reread decision-relevant input fields without generating additional tokens, followed by a single final readout, improving 29 out of 32 evaluation scores over the native input layout. To further strengthen models' ability to leverage PTS, we introduce JevPTS-Adaptation, which uses mixed-budget training to achieve 90.48% on JevBench, outperforming all evaluated baselines. Furthermore, we propose JevPTS-Gating, which substantially improves token efficiency. Finally, layerwise analyses provide evidence that repeated reading facilitates cross-copy evidence integration and enables later layers to revise potentially erroneous intermediate representations.",
+    "authors": [
+      "Yuheng Lu",
+      "Zeming Liu",
+      "Zeyang Lei",
+      "Yunhong Wang",
+      "Haifeng Wang"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15110v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15110v1",
+    "fetched_at": "2026-12-11T01:01:53.497872"
+  },
+  {
+    "id": "2612.15005v1",
+    "title": "LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models",
+    "abstract": "Looped language models increase their effective computational depth by repeatedly applying a shared Transformer block. Increasing recurrent depth requires multiple passes through the same linear projections for each token, which increases decoding latency. By selecting a subset of input channels for each projection, activation sparsity offers a promising way to improve inference efficiency in looped language models. However, existing training-free methods select channels independently at each step and do not fully exploit the projection weights shared across adjacent steps. To address this limitation, we propose LoopDAS, a training-free, delta-guided activation sparsity method for looped language models. LoopDAS achieves cross-step reuse through two mechanisms: Delta-Guided Cross-Loop Updates (DCU) and Cross-Loop Difference Calibration and Rotation (CDCR). DCU selects channels to update based on the difference between the current projection input and the cached effective input, which enables efficient sparse computation. CDCR fits orthogonal rotations using cross-step activation differences from dense calibration trajectories and projection weight statistics. This allows the same number of channel updates to approximate the full projection increment more accurately. On Ouro-1.4B, Ouro-2.6B, and Huginn, LoopDAS achieves lower perplexity than existing sparse baselines on both WikiText-2 and C4 at 40%, 50%, and 60% activation sparsity. At 60% sparsity, Huginn achieves 62.77% average accuracy across eight zero-shot tasks, close to the dense model's 62.80% and 1.32 percentage points above the strongest sparse baseline. On an NVIDIA A100 GPU, custom kernels deliver 1.228x to 1.457x decoding speedups over dense execution on Huginn.",
+    "authors": [
+      "Zhaoxu Ding",
+      "Yuan Hua",
+      "Zhijie Jian",
+      "Ziyi Cheng",
+      "Jilin Zhang",
+      "Hong Chen"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15005v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.15005v1",
+    "fetched_at": "2026-12-11T01:01:53.497892"
+  }
+]
