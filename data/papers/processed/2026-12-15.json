@@ -1,0 +1,1283 @@
+[
+  {
+    "id": "2612.20338v1",
+    "title": "From Predictive Evidence to Ethical Judgment: A Retrospective Audit of Automobile Insurance Models",
+    "abstract": "Insurance AI raises questions about consent, discrimination, explainability, and institutional responsibility. This paper develops five ethical standards through Kantian, utilitarian, and Rawlsian perspectives and connects empirical evidence to proposed decisions and accountable roles. A retrospective automobile-insurance audit examines 10,301 deduplicated records, including 3,091 held-out records and 800 positive claim labels. CatBoost and logistic regression achieve AUCs of 0.8116 and 0.8104, with a paired difference of 0.0012 (95\\% interval [-0.0086, 0.0111]). At threshold 0.5, their known-age equalized-odds gaps are 0.4274 and 0.1346. Conservative simultaneous bounds for the difference include zero, while an exploratory candidate-identifier split reduces the disparity contrast to 0.0201. A supplemental Gamma model achieves conditional-amount RMSE of 7,617.91 versus 7,635.53 for the mean baseline, with uncertain improvement. Under a hypothetical service policy with zero invitation cost and positive false-positive cost, the break-even error-cost ratio is 48/19; paired intervals at both examined ratios include zero. Public dataset matching improves traceability while leaving original collection conditions and reuse permissions unverified. Mathematical allocation, fairness, and uncertainty formulations are presented as proposed extensions. The contribution is a reproducible retrospective audit and an explicit framework connecting bounded predictive evidence to ethical judgment, without asserting prospective forecasting, causal discrimination, or demonstrated governance effectiveness.",
+    "authors": [
+      "Michelle L. Wu"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.CY",
+      "cs.LG",
+      "math.OC",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20338v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20338v1",
+    "fetched_at": "2026-12-15T04:22:31.341897",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Risk Management",
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595807"
+  },
+  {
+    "id": "2612.20293v1",
+    "title": "Factor-splitting tensor trains for high-accuracy pricing of worst-of autocallables",
+    "abstract": "We introduce a factor-splitting tensor-train (FS-TT) method that propagates the value function backwards in time entirely in tensor-train format. FS-TT splits the spatially discretised local volatility generator into one-dimensional terms and the square of a common-factor operator, and propagates each one-dimensional subproblem with its matrix exponential. The Hubbard-Stratonovich identity writes the common-factor propagator as a Gaussian average, and three-point Gauss-Hermite quadrature reduces this average to a sum of three separable propagators, which form a matrix product operator of rank at most three. At each observation date, the worst-of knock-out indicator acts as a rank-one mask, so the tensor-train ranks remain bounded throughout the solve. We benchmark FS-TT running on a single CPU core against an optimised GPU-based Euler Monte Carlo (MC) implementation for pricing the coupon leg of worst-of autocallables with two to five underlying assets under a one-factor local volatility model. The fitted convergence rate of FS-TT is 3.0 to 4.9 times that of GPU MC, and FS-TT becomes the faster method below model-based crossover relative errors of $2.7\\times10^{-4}$ to $7.5\\times10^{-4}$. In an independent confirmation at $10^{-4}$ relative accuracy, FS-TT on one CPU core is 10.4 to 24.3 times faster than multilevel GPU MC. With Richardson extrapolation available to both methods, the fitted convergence rate of FS-TT is 3.0 to 13.7 times that of GPU MC, with model-based speedups of 19 to 58 at a relative error target of $7\\times10^{-5}$.",
+    "authors": [
+      "Xiaotian Xu",
+      "Zihao Tang",
+      "Yewei Yuan",
+      "Junpeng Hu"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "q-fin.CP",
+      "q-fin.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20293v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20293v1",
+    "fetched_at": "2026-12-15T04:22:31.341935",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Options",
+      "Factor Mining"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595827"
+  },
+  {
+    "id": "2612.20291v1",
+    "title": "The CDS-Bond Basis in Mature Markets and Implications for Russia",
+    "abstract": "We study the CDS-bond basis, price discovery, news responses and hedging for US and European non-financial issuers over 2020--2026. The panel covers 51 issuers and 191 bonds; the main regression uses 31,187 bond-weeks. The sign of the basis depends on the benchmark curve: median swap-based bases are -44 bp in the US and -3 bp in Europe, versus -22 and -31 bp against government curves. Bond illiquidity is associated with a lower basis; the result weakens in a subsample without vendor-interpolated CDS quotes. CDS leads price discovery for 70--83% of issuers and responds faster than bonds to both positive and negative issuer news. A CS01-neutral hedge reduces credit P&L variance by 45%, expected shortfall by 33% and maximum drawdown by 40%, but lowers annual carry-adjusted returns from +97 to -7 bp. The paper also studies financial issuers and the offshore Russian CDS market and uses the estimates as benchmarks for the emerging domestic market.",
+    "authors": [
+      "Egor S. Galkin"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20291v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20291v1",
+    "fetched_at": "2026-12-15T04:22:31.341953",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595837"
+  },
+  {
+    "id": "2612.20289v1",
+    "title": "Hyperbolic Geometry of Correlation",
+    "abstract": "We show that the correlation parameter admits the same hyperbolic-distance interpretation in the SABR stochastic-volatility model and in the Riemannian geometry of covariance matrices. In SABR, a line of fixed strike is an equidistant curve of a vertical geodesic. This gives an exact decomposition of Hagan's function and identifies the correlation dependence of the volatility smile with a hyperbolic isometry. The same relation between absolute correlation and hyperbolic distance holds for 2-by-2 positive definite covariance matrices. For a power-law family of volatility diffusions, we derive its Gaussian curvature and identify SABR as the unique case of nonzero constant curvature. In our experiments, geodesic averaging of covariance matrices understates realised risk, while Levenberg--Marquardt converges in fewer iterations than the natural gradient. Across 65,100 FX volatility smiles, the SABR exponent beta is not identified at tradable tolerances. The quotes favour a volatility elasticity near zero over SABR and the flat 3/2 model, but only at sub-basis-point precision. The maturity structure of the skew is closer to a power law than to mean reversion. A Lean formalization accompanies the paper. The computational code and data are available on request.",
+    "authors": [
+      "Egor S. Galkin"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "q-fin.ST",
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20289v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20289v1",
+    "fetched_at": "2026-12-15T04:22:31.341968",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595849"
+  },
+  {
+    "id": "2612.20166v1",
+    "title": "On some approximations of measures and of option prices",
+    "abstract": "With the aim of developing estimation procedures for the law of an asset price based on a finite set of prices of European options on the asset, we discuss approximations of measures, approximations of functionals of such measures, as well as corresponding convergence properties. An approximation scheme for densities of measures on the real line based on squared linear combinations of Hermite functions is considered in some detail.",
+    "authors": [
+      "Carlo Marinelli"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "q-fin.PR",
+      "math.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20166v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20166v1",
+    "fetched_at": "2026-12-15T04:22:31.341982",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Options"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595858"
+  },
+  {
+    "id": "2612.20143v1",
+    "title": "Quantum Estimation of Feynman-Kac Functionals",
+    "abstract": "We develop quantum algorithms for estimating normalized Feynman-Kac functionals of finite-state Markov chains when the normalizing constant is unknown. We derive an estimator that achieves an error of $ε$ using $\\widetilde O(ε^{-1})$ quantum queries, compared with the $O(ε^{-2})$ samples required by classical self-normalized importance sampling. For an explicit family of one-step chains, we remove the logarithmic factors from the quantum upper bound and prove matching lower bounds, establishing optimal query complexities of $Θ(ε^{-1})$ for quantum algorithms and $Θ(ε^{-2})$ for randomized classical algorithms. As a financial application, we combine quantum mean estimation with conditional Gaussian integration and multilevel Monte Carlo to price arithmetic Asian call options in the normal SABR model. For a pricing error of $ε$, the quantum algorithm uses $\\widetilde O(ε^{-1})$ gates, compared with $\\widetilde O(ε^{-2})$ operations for the corresponding classical multilevel algorithm.",
+    "authors": [
+      "Eyal Neuman"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "quant-ph",
+      "q-fin.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20143v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20143v1",
+    "fetched_at": "2026-12-15T04:22:31.341996",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Options"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595873"
+  },
+  {
+    "id": "2612.19974v1",
+    "title": "Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation",
+    "abstract": "Conventional graph-enhanced and hierarchical portfolio optimizers operate primarily in a myopic, single-period, self-financing setting that ignores ongoing investor cash inflows, remaining horizons, and trajectory-level wealth targets. Consequently, strategies tuned solely for next-period variance or Sharpe ratios often face compounding drag in bull markets or sequence-of-returns vulnerability near terminal dates. Intersecting computer science with complex economic ecosystems, we propose Multi-Period Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization (Multi-Period ST-GAT-NCO) for tactical wealth accumulation across traditional banking-linked liquidity/credit channels, global capital markets, and decentralized cryptocurrency networks. To guarantee non-anticipative temporal integrity, we build a local Medallion Financial Data Lakehouse (Apache Parquet Bronze, Silver, Gold) spanning 13 global assets and macro benchmarks (2018-2025). Each month, a causal ST-GAT encoder learns spatial asset embeddings, expected returns, and modulated downside semi-covariances from point-in-time Gold tensors, feeding a two-stage NCO allocator conditioned on wealth funding ratio, horizon glidepath, VIX stress gates, asymmetric shortfall penalties, and a post-inflow routing anchor. Across a 72-month walk-forward test (2020-2025, \\$10,000 initial plus \\$500/month, 10 bps fee), the framework achieves \\$73,001.68 terminal wealth (12.55% IRR, 0.83 Sharpe; five-seed mean \\$73,509.25 $\\pm$ \\$1,161.27), outperforming Equal-Weight (\\$68,999.17), 60/40 (\\$65,737.81), and myopic ST-GAT-NCO (\\$65,974.35, 9.79% IRR) while cutting max drawdown (-22.40% to -18.70%) and Ulcer pain (35.9%) and more than doubling 36-month rolling goal attainment (43.2% vs. 18.9%).",
+    "authors": [
+      " Supriadi"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "q-fin.PM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19974v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19974v1",
+    "fetched_at": "2026-12-15T04:22:31.342010",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Portfolio Optimization"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595884"
+  },
+  {
+    "id": "2612.19711v1",
+    "title": "Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation",
+    "abstract": "A limit order book simulator may need to support new order sizes after its no-action dynamics have been calibrated. We introduce Passive-Action Residual Flow Matching (PAR-FM), which generates a stochastic no-action trajectory and an action-dependent deviation from the same market history and initial noise. An action gate allows the response model to be updated while the passive generator stays fixed. In ABIDES, we adapt pretrained models to four previously unseen market-order sizes and evaluate their responses against paired simulator outcomes. With 128 adaptation contexts, updating only the PAR-FM adapter gives a normalized new-action mean absolute error of 0.4788 and zero no-action drift. Fully updating a joint conditional flow model gives a lower error of 0.4707 and a drift of 0.3236. Across three adaptation budgets, PAR-FM reduces its own pre-adaptation error by 10.7--13.7\\%. In a separate ABIDES label-fraction study, the joint model has lower error at 1--25\\% supervision. On LOBench-derived snapshots and FI-2010, we evaluate passive fidelity and train action responses using prescribed behavioral constraints. These public-data diagnostics measure how the model behaves under those constraints. The paired ABIDES experiments quantify response accuracy within the specified simulator.",
+    "authors": [
+      "Ximan Sun",
+      "Yanhui Ren",
+      "Zhipeng Cao"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "cs.LG",
+      "q-fin.TR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19711v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19711v1",
+    "fetched_at": "2026-12-15T04:22:31.342027",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Market Microstructure",
+      "Deep Learning",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595901"
+  },
+  {
+    "id": "2612.19698v1",
+    "title": "Optimal consumption and portfolio choice with two adjustable spending standards",
+    "abstract": "This paper investigates an optimal consumption and investment problem of an economic agent who has two spending standards: a lower standard that can only be lowered and an upper standard that can only be raised. Consumption outside the interval between the two standards incurs a flow utility loss, and a revision of a standard incurs a utility cost. Using a duality approach, we transform the problem into a singular control problem with two monotone controls, and we characterize the preferences for which the two revision decisions can be separated. For these preferences the dual value function is expressed as an integral of the value functions of optimal stopping problems, and the two free boundaries are determined by integral equations. Under a general class of felicity functions, we provide a verification theorem and obtain the optimal strategies by establishing a duality theorem. As an example, we consider convex departure losses and logarithmic felicity with several cost tiers, and provide the solutions and implications. In particular, the agent follows the historical maximum and minimum of consumption if and only if the revision costs do not exceed explicit critical values, and the risky share decreases as the revision costs increase.",
+    "authors": [
+      "Junkee Jeon"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19698v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19698v1",
+    "fetched_at": "2026-12-15T04:22:31.342040",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595910"
+  },
+  {
+    "id": "2612.19691v1",
+    "title": "Spectral pricing of Asian options under tiled local volatility",
+    "abstract": "We develop a spectral method for arithmetic Asian options under local volatility that is piecewise constant in price and time. The Fourier transform of the running integral of the price is propagated across the time intervals on which the volatility is constant, by projecting the transformed equation onto the real eigenbasis of the diffusion operator on each interval. European and double knock-out claims are then evaluated by a cosine expansion on the interval that contains the average. For Bermudan claims, a cosine representation in the running integral gives a backward induction without time stepping between exercise dates. For closely spaced exercise dates, an expansion of the transition kernel on the interval reached by each increment of the running integral, with separate integration across the exercise boundary, improves convergence and permits extrapolation to American exercise. A regularity analysis identifies the boundary and interface contributions to the algebraic convergence of the eigenfunction expansion. Modifying the integrand near barriers that only truncate the price domain removes the boundary contribution. Numerical experiments show substantial accuracy and speed improvements over the tested finite-difference solver for European and barrier claims, and smaller improvements for Bermudan claims.",
+    "authors": [
+      "Andrey Itkin",
+      "Dmitry Muravey"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "q-fin.CP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19691v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19691v1",
+    "fetched_at": "2026-12-15T04:22:31.342054",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595918"
+  },
+  {
+    "id": "2612.19662v1",
+    "title": "Epstein--Zin utility maximization over a finite horizon in unbounded financial markets",
+    "abstract": "We study finite horizon consumption and investment under Epstein--Zin preferences in incomplete non-Markovian markets with unbounded coefficients. We establish well-posedness, monotonicity, and concavity of the recursive utility under explicit consumption moment conditions. A comparison result for the transformed utility equation reduces verification to the class $(D)$ property of the normalized candidate utility. When relative risk aversion exceeds one and the elasticity of intertemporal substitution is less than one, a direct entropy estimate establishes this property by exploiting the damping effect of consumption. Weighted power estimates verify optimality of the feedback strategy within the prescribed admissible class across all four preference regimes, including the time-additive case. The result holds under a single high-order finite exponential moment condition on the integrated market coefficients, together with regime-specific assumptions on the risk-free rate. Under stronger exponential moment conditions, mutual admissibility of feedback strategies and the martingale optimality principle yield uniqueness of the characterizing backward stochastic differential equation in the indicated solution class.",
+    "authors": [
+      "Shengjun Fan",
+      "Ying Hu",
+      "Shanjian Tang",
+      "Dejian Tian"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19662v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19662v1",
+    "fetched_at": "2026-12-15T04:22:31.342071",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595926"
+  },
+  {
+    "id": "2612.19340v1",
+    "title": "The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact",
+    "abstract": "An informed trader earns its information rent only if it understands how its own orders move the price. In Kyle (1985) that impact exists because the market maker reads order flow as a signal. We place reasoning language models in the insider's role and separate three steps that equilibrium analysis takes together: recognising that the market maker infers from orders, computing the price impact this implies, and choosing the optimal order given it. Given the impact coefficients, the model solves the four-round problem exactly or plays the exact myopic rule. Told only that a Bayesian market maker prices order flow, it predicts that its own order will not move the price, and a fifth to a third of its orders exceed five times its advantage. In five pre-registered experiments, one sentence describing how the market maker expects informed orders to vary with the value restores the predicted impact and removes most extreme orders; stating that the pricing rule is fixed has no effect. Given the market maker's belief in numbers, the model computes the exact impact and best-responds, whatever share of the impact is informational. The failure is in the first step. In theory this is the step that matters: in Kyle's market, cursedness and information projection leave the insider's order unchanged, while a trader who expects no inference over-trades without bound. With a mechanical friction, such a trader has a unique equilibrium, can lose money despite perfect information, and is separated from an overconfident trader by the composition of price impact.",
+    "authors": [
+      "Victoria Ruojie Li"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "econ.GN",
+      "q-fin.TR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19340v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19340v1",
+    "fetched_at": "2026-12-15T04:22:31.342084",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Market Microstructure"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595935"
+  },
+  {
+    "id": "2612.18974v1",
+    "title": "A Base-Anchored Representation of Fitted Loss Models",
+    "abstract": "Modern loss models produce predictions through increasingly diverse fitting methods and internal representations. But a useful actuarial interpretation requires consistent definitions of baseline risk, individual rating effects, and interactions. A model's own terms do not, in general, supply these, because different allocations among main effects and interactions (i.e. different coding schemes) can give identical predictions. We show that when a model is combined with a chosen base level, the anchored functional decomposition provides an exact and unique set of rate relativities, each of which depends only on its own variables, is neutral whenever any of them is at base, and requires no reference portfolio. We suggest that the resulting relativity functions provide common objects for inspecting and comparing fitted models across model families. Relativities read directly from GLM coefficients in which the fitted model already satisfies the base conditions are a special case. In general, the base-anchored functions evaluated for a given policy are the actual rate relativities, which supports their use in existing rating plans and regulatory review. We give a constructive derivation and discuss the limits imposed by interaction order and model support.",
+    "authors": [
+      "Ariel Balter"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "stat.AP",
+      "q-fin.RM",
+      "stat.ML"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18974v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18974v1",
+    "fetched_at": "2026-12-15T04:22:31.342097",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Risk Management",
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595944"
+  },
+  {
+    "id": "2612.18797v1",
+    "title": "What Can Machine Learning Learn About Bitcoin's Next-Day Direction?",
+    "abstract": "We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data. We compare 20 supervised learners from eight families: penalised logistic regression, discriminant analysis, nearest neighbours, linear and kernel SVMs, a single tree, bagged and boosted trees, multilayer perceptrons and a GRU. We also include AR, Kalman-filter, $k$-means and momentum baselines. Every model is tuned with the same budget inside a purged quarterly walk-forward over 2019--2022 (development). The frozen protocol is then run once on 2023--2026 (final out-of-sample). Directional skill is small and fragile. Pooled test AUCs lie between 0.49 and 0.54, accuracy is at most 52%, and no model beats a constant forecast in log loss. The best development model, an RBF SVM (AUC 0.539), falls to 0.503 out of sample. Flexible learners reach in-sample AUCs of 0.7--1.0 yet do no better than a ridge logit or a one-variable momentum rule. Diagnostics locate the problem. Out-of-sample AUC is flat in model complexity once trees are averaged, and validation blocks are too noisy for hyperparameter search to help. Most remaining error comes from a drifting share of up-days that no model forecasts. A weak within-quarter ranking signal is nevertheless real: ridge and extra-trees AUCs each exceed 0.5 in 28 of 32 quarters. An expanding training window raises out-of-sample AUC by 0.02--0.03 by fixing the level. The same features predict 1- and 4-hour direction much better (AUC 0.54--0.56, above 0.5 in every quarter), so the learners work and the 24-hour signal is faint. Funding-rate, ETH and open-interest data add nothing. Features from a neural change-point detector trained on simulated breaks add nothing either, as inputs or inside a meta-labeling gate, where they perform like five columns of random noise.",
+    "authors": [
+      "Wirachapong Suwanphibun",
+      "Shivesh Prakash",
+      "Xin Yang Soo"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "cs.LG",
+      "q-fin.CP",
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18797v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18797v1",
+    "fetched_at": "2026-12-15T04:22:31.342113",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595953"
+  },
+  {
+    "id": "2612.18482v1",
+    "title": "Feynman-Kac forward-backward interference for quantum option pricing",
+    "abstract": "We study quantum option pricing using the forward and backward forms of the Feynman-Kac formula. By conditioning at an intermediate date, the option value can be expressed as a pairing between a discounted forward distribution and a backward continuation value. We construct a quantum circuit that retains both evolutions in superposition and estimates their pairing by interference.   For European puts and calls, put-call parity allows us to work with the common time value, which vanishes as the spot tends to zero or infinity. Subtracting intrinsic value introduces a Dirac source, which we remove by a Green-function correction. We approximate the remaining pricing equation by a Fourier series and apply Schrödingerization to solve it using a quantum circuit. We show that, with a continuous auxiliary coordinate and exact propagation, the interference measurement recovers the option price given by the Fourier approximation for any choice of intermediate date.   For a Black-Scholes put, we compare the prices obtained from Qrisp statevector simulations with those obtained by solving the same equations directly on the auxiliary grid, by solving the Fourier pricing equation without the auxiliary coordinate, and by the Black-Scholes formula. This separates errors due to the circuit, the auxiliary grid and the Fourier approximation.",
+    "authors": [
+      "Boualem Djehiche",
+      "Björn Löfdahl"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "q-fin.CP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18482v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18482v1",
+    "fetched_at": "2026-12-15T04:22:31.342129",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595967"
+  },
+  {
+    "id": "2612.18365v1",
+    "title": "Market Making and Informed Trading: Leakage of Information and Adverse Selection",
+    "abstract": "We characterize the equilibrium between an informed trader and a monopolist market maker who cannot distinguish informed orders from the orders of price-sensitive uninformed traders. The informed trader has private information about the drift of the asset's fundamental value, which we call the signal, and responds optimally to the quotes. The market maker anticipates this response when she sets her quotes and decides how much to pay for the signal. In equilibrium, she mitigates adverse selection costs without the signal when she skews her quotes with respect to her inventory. When she uses the signal, her quotes leak her information to the informed trader. The leak can improve his estimate and increase the market maker's adverse selection costs, and, in some cases, the cost of the leak exceeds the benefit of better-informed quotes, so she prefers not to use the signal.",
+    "authors": [
+      "Álvaro Cartea",
+      "Adrien Mathieu",
+      "Leandro Sánchez-Betancourt"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "q-fin.TR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18365v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18365v1",
+    "fetched_at": "2026-12-15T04:22:31.342146",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Market Microstructure"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595974"
+  },
+  {
+    "id": "2612.18024v1",
+    "title": "Back-running in the continuous-time Kyle-Back model: equilibrium breakdown and recovery",
+    "abstract": "We study a Kyle--Back model with an additional back-runner who privately observes a noisy signal of the informed trader's orders. This problem was initiated by (Yang and Zhu 2020) in the two-period discrete-time framework. In this paper, we generalize the model to a continuous-time context, and show that the direct continuous-time extension admits no classical linear-Gaussian equilibrium, however noisy the signal is. More precisely, we show that optimality and rational pricing force the back-runner to trade against its own estimate, yielding either negative expected profit or diverging orders and wealth at maturity. We then propose two ways to restore the equilibrium: first, we can construct an explicit profit-sharing equilibrium with an active back-runner and full information revelation under a time-weighted integrability condition allowing singular rates near maturity; second, we briefly explain how quadratic trading costs change optimality conditions and introduce strict concavity in the current trading rate.",
+    "authors": [
+      "Shuoqing Deng",
+      "Xihao He",
+      "Zhichao Luo",
+      "Jixin Wang"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "q-fin.MF",
+      "math.OC"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18024v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18024v1",
+    "fetched_at": "2026-12-15T04:22:31.342164",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595982"
+  },
+  {
+    "id": "2612.17923v1",
+    "title": "Expected Returns and Large Language Models",
+    "abstract": "We develop economic embeddings of financial news in two parallel forms. Off-the-shelf embeddings (OSE) retain flexible contextual representations, while regularized interpretable embeddings (RIE) measure prespecified economic attributes through conditional answer probabilities. The representations extract complementary signals about short-horizon returns from U.S. news articles. Among the attributes RIE measures, cash-flow news and revisions to expectations are most closely associated with next-day returns. News-based continuation coexists with short-term reversal and persists longer among smaller firms. In earnings releases, RIE textual surprise predicts subsequent drift beyond numerical surprises and initial announcement returns. In both applications, predictability persists after reported model knowledge cutoffs.",
+    "authors": [
+      "Yifei Chen",
+      "Bryan Kelly",
+      "Dacheng Xiu"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.17923v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.17923v1",
+    "fetched_at": "2026-12-15T04:22:31.342179",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "LLM"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595989"
+  },
+  {
+    "id": "2612.19173v1",
+    "title": "HardMonotonicRiskNet: A Cross-Horizon Monotonically Constrained Expert System for Credit Risk Assessment",
+    "abstract": "Nested-horizon credit risk assessment requires cumulative default probabilities to obey temporal containment: the predicted risk over a longer horizon must never fall below that over an embedded shorter horizon. Independent gradient-boosted trees and unconstrained multi-task neural networks frequently violate this logical constraint, while naive monotonic output layers applied to entangled representations struggle to separate transient short-term triggers from persistent credit deterioration. We propose HardMonotonicRiskNet, a monotonically constrained expert system that unifies structural compliance with horizon-specific representation learning. To process high-dimensional tabular inputs without parameter bloat, Direct Piecewise Linear Encoding (Direct PLE) preserves scalar feature structure and reduces first-layer parameter overhead relative to vectorized PLE. A tri-branch network regularized by Linear Centered Kernel Alignment (CKA) then disentangles shared baseline risk from short and long-horizon factors, feeding a Softplus-parameterized incremental head that enforces strict cross-horizon monotonicity by construction without post-hoc truncation and corresponds to a dynamic non-proportional odds model. Across strict out-of-time evaluations with multiple random seeds on Lending Club and a high-dimensional proprietary commercial credit dataset, HardMonotonicRiskNet outperforms deep multi-task baselines in discrimination, achieves the best results across all metrics on the proprietary dataset with statistically significant gains over tuned independent LightGBM across the long-term horizon, and surpasses LightGBM on the short-term Lending Club horizon, with zero monotonicity violations and low single-request CPU latency. Code repository: https://github.com/sgxing/HardMonotonicRiskNet.",
+    "authors": [
+      "Shuguang Xing"
+    ],
+    "published": "2026-12-09",
+    "categories": [
+      "q-fin.RM",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19173v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19173v1",
+    "fetched_at": "2026-12-15T04:22:31.342348",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Risk Management",
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.595998"
+  },
+  {
+    "id": "2612.17949v1",
+    "title": "Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates",
+    "abstract": "We study transfer learning under multi-source factor models in which high-dimensional covariates may differ in both dimension and meaning across datasets. Although the underlying factors may share a common coordinate system, their separately estimated counterparts generally do not, which can hinder the learning of a shared nonlinear representation. We propose \\textbf{A}nchor-based \\textbf{F}actor \\textbf{A}lignment for \\textbf{T}ransfer \\textbf{L}earning (AFA-TL). Using anchor features whose loadings are approximately shared across datasets, we align factors estimated by principal component analysis while correcting sparse loading deviations. We then use deep ReLU networks to learn a shared nonlinear representation from the aligned source factors and combine it with the aligned target factors to predict responses when target labels are scarce. We establish uniform bounds on alignment error relative to a common invertible transformation and show that unaligned factors can incur persistent approximation error within the shared representation model, even with unlimited source labels. Under source diversity and distributional coverage conditions, we derive non-asymptotic bounds on target prediction error and obtain explicit convergence rates under hierarchical composition regularity. These rates identify conditions under which source data yield a better convergence bound than target-only learning. We further establish matching minimax bounds up to logarithmic factors in a shared-signal model. Simulations demonstrate improvements in factor alignment and target prediction, while an application to the Communities and Crime data illustrates the benefits of AFA-TL with limited target labels.",
+    "authors": [
+      "Yuwen Long",
+      "Yin Xia"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "stat.ME"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.17949v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.17949v1",
+    "fetched_at": "2026-12-15T04:22:38.464100",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Factor Mining"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596007"
+  },
+  {
+    "id": "2612.20787v1",
+    "title": "Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison",
+    "abstract": "Whether a stretch of a time series is anomalous depends on what is normal for the system that produced it. Detectors either fit to a system's normal data, which must be repeated for every system, or are pretrained and score a series with nothing marked as normal. We pose detection as a comparison instead. ICAD (In-Context Anomaly Detector) is a 2.7M-parameter transformer that reads a window next to a reference window of normal data from the same series and returns, for each point, the probability that it would be labelled anomalous. It is trained once, in 0.37 GPU-hours, on synthetic series from a prior that models both anomalies and how benchmarks label them. With one configuration frozen before evaluation, ICAD has the highest mean VUS-PR on four of five tracks of three public benchmarks (0.718 against 0.571 on TAB-U, 0.508 against 0.423 on mTSBench). On the fifth, where the normal data come from a separate recording and the tests are short, detectors trained per series are ahead. We trace this to the pipeline's assumption that the normal data and the test are one continuous recording, and derive two rules that need no retraining; on PATH, a dataset we had not used, they remove the same drop (0.463 to 0.632).",
+    "authors": [
+      "Quy-Anh Dang",
+      "Chris Ngo"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20787v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20787v1",
+    "fetched_at": "2026-12-15T04:22:45.152212",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596015"
+  },
+  {
+    "id": "2612.20127v1",
+    "title": "SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding",
+    "abstract": "Video Anomaly Detection (VAD) has gained significant attention with the emergence of Large Language Models (LLMs) and Multimodal Large Language Models (MLLMs), enabling increasingly sophisticated anomaly understanding. However, recent approaches predominantly focus on multi-scene benchmarks featuring recognizable anomaly categories, often overlooking the more challenging problem of detecting deviations from scene-specific normal behavior. Moreover, existing evaluations largely emphasize anomaly recognition and temporal detection, with limited attention to spatial localization, object tracking, and contextual understanding. To address these limitations, we introduce SceneVAU-Bench, a benchmark for scene-specific Video Anomaly Understanding (VAU). We enrich established single-scene VAD datasets with natural-language anomaly descriptions and evaluate twelve existing methods across multiple dimensions of anomaly understanding. Our results reveal significant limitations in current approaches, highlighting the gap between recognizing anomalous actions and accurately detecting, localizing, and explaining context-dependent anomalies.",
+    "authors": [
+      "Furkan Mumcu",
+      "Lokman Bekit",
+      "Nghia T. Nguyen",
+      "Michael J. Jones",
+      "Anoop Cherian",
+      "Yasin Yilmaz"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20127v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20127v1",
+    "fetched_at": "2026-12-15T04:22:45.152243",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596022"
+  },
+  {
+    "id": "2612.19646v1",
+    "title": "Documented False Conductors as Negative Labels for Copper Prospect Ranking in Massive Sulfide Exploration",
+    "abstract": "We introduce a drillhole-centred, geophysically informed formulation for the exploration of massive sulfide mineralization in which conventional assay-based positive prospectivity labels are contrasted with geologically characterized false-conductor negative labels. Non-target conductive materials, such as graphitic horizons, can produce electromagnetic anomalies resembling those associated with mineralization. Our task is to incorporate these geologically characterized false conductors as negative training labels for the purpose of copper prospectivity ranking. We utilize a large language model-assisted workflow that converts historical mineral assessment reports into traceable drillhole labels, including geologically verified false conductors such as graphitic horizons, and links them to local airborne electromagnetic and magnetic raster neighbourhoods. Therefore, the resulting classifier operates on a geophysically informed prospectivity problem involving contrasting geological drilling outcomes. A compact convolutional neural network trained on these labels was able to effectively discriminate between copper-enriched and false-conductor drillhole settings using local electromagnetic, magnetic, and structural raster data. The model achieved a pooled out-of-fold ROC-AUC of 0.733 under spatially grouped cross-validation, with a spatial-group bootstrap 95% confidence interval of 0.645 to 0.806. Results of this study demonstrate that in the context of local massive sulfide exploration, a classifier can distinguish potentially overlapping geophysical responses when provided with local geophysical observations linked to geological evidence. The workflow provided in this study forms a basis for future priority ranking of detected electromagnetic anomalies to support informed decision making in mineral exploration.",
+    "authors": [
+      "Arya Kimiaghalam",
+      "Mohammad Parsa",
+      "Andrei Swidinsky"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "physics.geo-ph",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19646v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19646v1",
+    "fetched_at": "2026-12-15T04:22:45.152260",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596031"
+  },
+  {
+    "id": "2612.19630v1",
+    "title": "Prototype-Guided Representation Learning for Open-Set Graph-Level Anomaly Detection",
+    "abstract": "Supervised graph-level anomaly detection (GLAD) typically assumes that the anomaly classes encountered at test time are represented in training. In open-set GLAD, a detector trained on labeled normal graphs and seen anomalies must also recognize anomalies from previously unseen classes. We propose Open-Set Graph-Level Anomaly Detection (OSGLAD), a framework that uses learned normal patterns to guide both graph representation and anomaly scoring. OSGLAD first trains a graph encoder and clusters the embeddings of normal training graphs to obtain a set of prototypes. These prototypes provide a context for weighting nodes during graph readout, allowing different normal patterns to guide attention when multiple prototypes are used. A separate set of reference vectors is initialized from the prototypes and trained to score each graph by its highest cosine similarity to a reference. A low similarity to every reference yields a high anomaly score. On both open-set benchmarks, OSGLAD leads the evaluated methods on unseen anomalies in mean area under the receiver operating characteristic curve (AUROC) and mean area under the precision-recall curve (AUPR). Under closed-set evaluation, it achieves the highest AUROC on 11 of 12 datasets and the highest AUPR on eight.",
+    "authors": [
+      "Yunfei Zhang",
+      "Yawen Zou",
+      "Yijin Wei",
+      "Shunsuke Sakai",
+      "Zi Wang",
+      "Chunzhi Gu",
+      "Chao Zhang"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19630v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19630v1",
+    "fetched_at": "2026-12-15T04:22:45.152279",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596039"
+  },
+  {
+    "id": "2612.19313v1",
+    "title": "Adaptive banding and tapering estimation for high-dimensional covariance matrices under operator norm",
+    "abstract": "Banding and tapering are widely used to estimate high-dimensional covariance matrices with bandable structures. However, selecting their bandwidths from the data while retaining minimax optimality under the operator norm is challenging. For general bandable covariance matrices, we develop a two-index information criterion for bandwidth selection and show that the resulting banding and tapering estimators adaptively attain the minimax rate. For Toeplitz covariance matrices, we adapt the criterion to the distinct bias--variance structure induced by the Toeplitz constraint and obtain adaptive minimax rates for estimating both the covariance matrix and its inverse, even from a single realization. In both settings, our results hold under conditions that allow short-range temporal dependence across observations. We use simulations to compare the proposed methods with competing approaches and two applications to illustrate their use in forecasting temperature anomalies and sea surface temperatures.",
+    "authors": [
+      "Hsueh-Han Huang",
+      "Ching-Kang Ing",
+      "Ruey S. Tsay"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19313v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19313v1",
+    "fetched_at": "2026-12-15T04:22:45.152295",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596046"
+  },
+  {
+    "id": "2612.18867v1",
+    "title": "CyPRESS: Efficient and Robust Anomaly Detection for Industrial Control Systems with Structurally Sparse Representations",
+    "abstract": "To detect and prevent harmful behaviors in industrial control systems (ICS), researchers have proposed several machine-learning-based approaches that detect anomalies in time-series process data. Often these approaches use fully-connected neural networks, which are effective for detection but are inefficient, difficult to interpret, and susceptible to evasion attacks. To overcome these problems, we propose CyPRESS, a novel machine-learning-based approach that trains structurally sparse representations of ICS processes. Compared to fully-connected neural networks, CyPRESS requires far fewer parameters (i.e., sparse) and only trains parameters for pre-specified inter-feature relationships (i.e., structured). In an evaluation across three ICS, we compare CyPRESS to fully-connected neural networks and show that it (i) provides similar detection performance with far smaller models (e.g., 1000$\\times$ smaller), (ii) improves anomaly attribution (e.g., 50% more accurate at identifying manipulated components), and (iii) is more robust to evasion attacks (e.g., resists 75% more evasion attempts).",
+    "authors": [
+      "Clement Fung",
+      "Alessandro Erba",
+      "Christian Wressnegger",
+      "Lujo Bauer"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "cs.CR",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18867v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18867v1",
+    "fetched_at": "2026-12-15T04:22:45.152311",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596054"
+  },
+  {
+    "id": "2612.18552v1",
+    "title": "PoSE: Complementary Predictive and Structural Energies for Time Series Anomaly Detection",
+    "abstract": "When a persistent anomaly enters a forecaster's input context, the forecast can begin to follow it, reducing the prediction error used to detect it. We introduce Point and Shape Evidence (PoSE), a source-fitted detector that combines predictive energy with deviations in multiscale window statistics. We characterize how much predictive energy can remain under bounded forecast adaptation and identify a component that forecast changes cannot cancel. Across three frozen forecasting foundation models, PoSE improves the precision--recall volume under the surface from 0.29--0.30 to 0.38--0.39 on TSB-AD-U and average precision from 0.18--0.20 to approximately 0.34 on EasyTSAD, relative to plain forecast error. On EasyTSAD, PoSE with Chronos-2 also improves average precision by 0.062 over a forecaster-free structural baseline. Multivariate results are mixed, and PoSE requires a clean target history for normalization.",
+    "authors": [
+      "Manikandan Ravikiran",
+      "Aditi Gautam"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "stat.ML",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18552v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18552v1",
+    "fetched_at": "2026-12-15T04:22:45.152326",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596062"
+  },
+  {
+    "id": "2612.18411v1",
+    "title": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+    "abstract": "As audio-language models move from classification toward open-ended clinical text generation, reliability becomes central: a system must not only produce an answer, but also judge whether that answer can be trusted. We study this in medical auscultation, where the question is not if the output is uncertain but where reliability breaks down. A fluent response may fail because the recording is unusable, because the model ignores the audio, or because the generation is genuinely uncertain. These three failure modes have distinct origins, they are not interchangeable, and, crucially, they are not equally visible to output confidence. We introduce AuscultSafe, a selective-prediction framework that estimates response-level correctness by combining input-anomaly, audio-grounding, and output-uncertainty signals through task-specific calibration, together with AuscultSafe-Bench, a reliability-focused protocol spanning coverage--accuracy trade-offs, calibration, error detection, task-wise reliability, and robustness to corrupted or out-of-distribution audio. AuscultSafe raises accepted-case accuracy from $39.56\\%$ to $53.44\\%$ as coverage decreases and yields better-calibrated, more discriminative reliability estimates than output-only baselines, with consistent gains across medical and general-purpose models. Crucially, input-level failures prove nearly invisible to output-side uncertainty. Reliability in medical audio-language generation is therefore better modeled as a multi-level property of input, grounding, and output than as output confidence alone. Code: https://github.com/mtilerisoy/AuscultSafe",
+    "authors": [
+      "Mustafa Talha İlerisoy",
+      "Tsai-Ning Wang",
+      "Mathias Funk",
+      "Mykola Pechenizkiy",
+      "Aaqib Saeed"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18411v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18411v1",
+    "fetched_at": "2026-12-15T04:22:45.152344",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596070"
+  },
+  {
+    "id": "2612.18168v1",
+    "title": "DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection",
+    "abstract": "Forecasting and reconstruction-based anomaly detectors score discrepancies between observations and model estimates, but their reliability can be degraded by distribution heterogeneity, anomaly-contaminated contexts, and sparse dimension-wise anomalies. We propose DRPAD, a plug-in refinement framework for frozen forecasting and sliding-window reconstruction detectors. DRPAD combines Segmentation-Based Normalization (SN), Safeguarded Context Replacement (SCR), and Peak-Dimension Logarithmic Evidence Fusion (PD-Log). SN is consistently applied to the fitting, calibration, and test sequences to align regime-dependent scales. SCR limits context contamination by inserting target-aligned estimates only into subsequently processed replay contexts while retaining the pre-replacement error at the scored target, and PD-Log restores calibrated peak-dimension evidence diluted by average aggregation. Across 14 detectors and five metrics, the mean relative gain is 11.56\\% on 180 TSB-AD M series and 11.58\\% on nine original uncut datasets.",
+    "authors": [
+      "Yujue Zhou",
+      "Kaixiang Yang",
+      "Hong Peng",
+      "Jiarong Liu",
+      "Shuanghua Yang"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18168v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18168v1",
+    "fetched_at": "2026-12-15T04:22:45.152362",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596076"
+  },
+  {
+    "id": "2612.18093v1",
+    "title": "FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection",
+    "abstract": "Multivariate time-series anomaly detection (TSAD) is important for monitoring complex systems, where anomalies may involve channel variability, cross-channel dependencies, or local temporal patterns. Training-based methods achieve strong performance but often require per-series optimization. Classical training-free detectors avoid this optimization but trail the strongest learning-based methods. We propose FATES, a training-free multi-scale evidence aggregation method for time-series anomaly detection. FATES scores windows using three reference-relative statistics, which we call witnesses: marginal variance deviation, the squared norm of each window's residual from a low-rank subspace estimated from reference windows, and subsequence-shape novelty. At each of four scales, FATES smooths and standardizes the witness responses, averages the two largest, and combines the scale scores using fixed weights. FATES requires neither per-series gradient optimization nor external pretraining. On the 180-series evaluation split of TSB-AD-M (17 source datasets), FATES achieves a five-seed mean VUS-PR of 0.4968, the highest among 25 methods. Paired per-series testing finds no statistically significant difference from training-based AxonAD. FATES's mean VUS-PR is 9.9% higher than ExCal's (0.4520), the strongest training-free baseline. This margin is descriptive because ExCal has no per-series results. The reported result uses transductive batch calibration. Cross-fitted reference-only calibration yields a lower score.",
+    "authors": [
+      "Zhixin Guo",
+      "Hua Zhu",
+      "Qi Shi",
+      "Linqiang Ge",
+      "Bendian Nie",
+      "Yuanrui Zhao",
+      "Xiaohan Li"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18093v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18093v1",
+    "fetched_at": "2026-12-15T04:22:45.152382",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596084"
+  },
+  {
+    "id": "2612.17825v1",
+    "title": "FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution",
+    "abstract": "Deep learning weather models are usually trained to forecast at one fixed lead time, while the real atmosphere changes continuously. The learned weather trend also remains in their weights, with no mechanisms to encode it in latent space, making it hard to reuse both at other lead times and for other weather-related tasks. We present FourKoopNet, a model that can forecast any moment within the next $48\\,\\text{hours}$. We extend an existing model, FourCastNet, with a layer based on Koopman theory, according to which a nonlinear system evolves linearly in a space of suitable features of its state. For each area, the encoder stores the local weather trend in a latent vector, the Koopman evolution layer moves this latent forward in time, and the decoder turns it into forecasts. We train the model on weather data $6\\,\\text{hours}$ apart, and test it at the hours in between. We then retrain only the decoder to forecast up to $44$ days ahead, and separately add knowledge of climate classes to the latent. At the hours in between, FourKoopNet loses less skill than linear interpolation for quickly changing variables, such as geopotential and wind. For unrolling into subseasonal-to-seasonal leads, it has a small advantage over FourCastNet from day $2$--$5$ to day $15$. For the other task, knowledge of climate classes can be transferred to the latent, with a change in anomaly correlation coefficient (ACC) of at most $0.001$. In exchange, at short leads its ACC is $0.3\\%$ to $2.1\\%$ lower than that of FourCastNet. These results suggest that a latent that holds the weather trend can be reused both at other lead times and for other tasks.",
+    "authors": [
+      "Liu Zai",
+      "Iraklis Klampanos"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "cs.LG",
+      "physics.ao-ph"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.17825v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.17825v1",
+    "fetched_at": "2026-12-15T04:22:45.152396",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596092"
+  },
+  {
+    "id": "2612.16459v2",
+    "title": "SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring",
+    "abstract": "Graph Anomaly Detection (GAD) plays an important role in various domains, such as e-commerce, social media security, and financial fraud detection. However, existing GAD methods are often misled by the camouflage behavior whereby anomalous nodes establish connections with similar benign entities to blend into normal communities. Such behavior can bias representation learning by smoothing anomalous nodes toward normal ones, making anomaly scoring less discriminative and unreliable. To address this issue, we propose a Spatial-spectral And Frequency-gated lEarning framework for camouflage-aware Graph Anomaly Detection (SAFE-GAD) to learn camouflage-resistant node representations and derive reliable anomaly scores. Specifically, to learn camouflage-resistant node representations, SAFE-GAD introduces a spatial-spectral debiased representation learning module to capture both community semantics and local heterogeneity, together with well-crafted loss functions to provide fine-grained supervision. Furthermore, to increase the reliability of anomaly scoring, a discrepancy-aware frequency-gated scoring module is developed to adaptively fuse low- and high-frequency signals. Experiments on multiple datasets show the superior performance of SAFE-GAD in terms of effectiveness, efficiency, and robustness.",
+    "authors": [
+      "Enguang Zuo",
+      "Lei Song",
+      "Yue Tan",
+      "Cheng Chen",
+      "Chen Chen",
+      "Yixin Liu"
+    ],
+    "published": "2026-12-10",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.16459v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.16459v2",
+    "fetched_at": "2026-12-15T04:22:45.152480",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596100"
+  },
+  {
+    "id": "2612.19719v1",
+    "title": "Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators",
+    "abstract": "Multi-asset scenario generators can match marginal and correlation summaries yet misrepresent joint downside events. We propose a validation-selected, base-generator-agnostic corrective transport for finite scenario samples. In training-reference probability-integral-transform (PIT)/logit coordinates, a low-capacity rectified flow learns from tail-biased source--target pairs, while a chronological internal suffix selects strength from candidates including the identity. Across rolling out-of-sample (OOS) tests on two Fama--French industry panels and one sector exchange-traded-fund (ETF) panel, a deliberately misspecified stress proxy's reference-threshold lower-tail root-mean-square error (RMSE) falls by $9.3\\%--12.2\\%$ and joint-crash gap by $17.4\\%--17.6\\%$; all six improvements remain pointwise supported across tested circular block lengths. The selector leaves the proxy unchanged in $35.5\\%--38.7\\%$ of windows. A self-ranked audit is consistent with a marginal/threshold contribution but does not support broad rank-dependence improvement. No monthly mean--conditional value-at-risk (CVaR) interval excludes zero. Three unadjusted daily Gaussian intervals do, but one simply rescales turnover; these tests do not establish a general decision gain. The results support selective repair of severe reference-threshold misspecification, but not general dependence or decision improvement.",
+    "authors": [
+      "Yanhui Ren",
+      "Ximan Sun",
+      "Zhiyuan Julian Su"
+    ],
+    "published": "2026-12-12",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.19719v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.19719v1",
+    "fetched_at": "2026-12-15T04:23:01.817028",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596108"
+  },
+  {
+    "id": "2612.20960v1",
+    "title": "Milliseconds Matter: Pushing YOLO to the Limit for Real-time Object Detection",
+    "abstract": "This study focuses on optimizing object detection networks for real-time performance in edge devices, specifically targeting the YOLO family (YOLOv5, YOLOv8, and YOLOv10). Our experiments were structured into three key stages: pre-processing, model execution, and post-processing. Notable improvements include manipulations of resize and activation functions, along with transferring max-class score and index evaluations from the CPU to the NPU. These optimizations significantly accelerate the object detection process with minimal accuracy trade-offs, enhancing real-time performance, and making the system more suitable for low-latency applications, such as security and intelligent transportation systems.",
+    "authors": [
+      "Çağlayan Can Çakırgöz",
+      "Sefa Burak Okcu",
+      "Cevahir Çığla"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20960v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20960v1",
+    "fetched_at": "2026-12-15T04:23:15.966017",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596115"
+  },
+  {
+    "id": "2612.20951v1",
+    "title": "AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control",
+    "abstract": "Learning policies for dexterous manipulation and humanoid control requires collecting representative data and tuning training procedures, both of which are challenging in high-dimensional state and action spaces. Recent advances in vision-language models (VLMs) suggest a different approach to policy learning. Can VLM-based coding agents synthesize non-neural closed-loop policies that generalize to unseen task instances? We present AGenCode, a framework for synthesizing code policies through agent-driven development. Given a task, agents generate candidate policy scripts, execute them on training instances, and revise the code based on execution feedback, with access to web search and collaboration. The resulting scripts implement closed-loop policies that map robot observations to actions. We evaluate the resulting frozen policies on held-out test instances of five tasks spanning dexterous manipulation and humanoid control: dexterous grasping, bimanual lifting, in-hand manipulation, and two humanoid control tasks (motion tracking and box carrying). The synthesized code policies achieve promising performance across all five tasks in simulation, with real-world experiments on selected tasks further demonstrating their practical effectiveness.",
+    "authors": [
+      "Zixuan Liu",
+      "Mingkai Jia",
+      "Ziyue Zhu",
+      "Lizhi Bi",
+      "Rui Wang",
+      "Jinlin Wang",
+      "Qixin Zeng",
+      "Lin Shao"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20951v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20951v1",
+    "fetched_at": "2026-12-15T04:23:15.966052",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596123"
+  },
+  {
+    "id": "2612.20946v1",
+    "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation",
+    "abstract": "Large language model (LLM)-based agents typically solve tasks through sequential decision processes, repeatedly observing context and reasoning about the next action. Speculative planning (SP) accelerates this process by drafting and executing multiple actions in parallel, but the SP and dynamic SP baselines remain round-based, starting the next iteration only after the current action batch has been verified. Although dynamic-horizon SP methods trade off short-horizon action starvation against long-horizon mismatch-induced waste, they still decide how many actions to draft per round rather than when to generate new candidates, leaving cross-round parallelism underexploited. In this paper, we introduce RH-Spec, a Rolling-Horizon action Speculation scheduler that replaces isolated speculation rounds with a temporal rolling window and spatial branch-list rescue to enhance draft-verify overlap. The rolling window lets a faster draft model advance through consecutive candidates while adapting the window size based on recent verifier feedback. Moreover, to enable quick recovery after draft-verify mismatches, RH-Spec prepares multiple alternative speculative branches at each lookahead position in the rolling window, with the branch budget controlled by a cost-aware multi-armed bandit. Our empirical evaluations demonstrate that RH-Spec achieves the lowest average normalized latency across four agent setting-model combinations, reducing latency over SP (k = 2) by 32.5%, 16.5%, 34.0%, and 19.5%, respectively. Ablations show that rolling refill reduces latency by 1.2%-7.5% for fixed-horizon SP and by 8.3%-25.4% for RH-Spec with branch-list rescue, relative to their respective round-based variants.",
+    "authors": [
+      "Ziyu Cheng",
+      "Chang Han",
+      "Mingyan Li",
+      "Songtao Guo",
+      "Wenhan Yu",
+      "Ying Zhou"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20946v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20946v1",
+    "fetched_at": "2026-12-15T04:23:15.966072",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596131"
+  },
+  {
+    "id": "2612.20920v1",
+    "title": "CliGen: Layer-Contrastive Intervention for Grammar-Constrained Generation of Large Language Models",
+    "abstract": "Grammar-constrained decoding is widely used to generate structured outputs that must satisfy explicit formal constraints. However, grammatical validity alone does not resolve semantic competition among multiple legal structural branches. Standard grammar-constrained decoders primarily enforce validity by eliminating invalid tokens, but do not revise the model's preferences among the remaining legal alternatives. Consequently, a model may select a task-inconsistent yet grammatically legal branch, producing an output that satisfies the grammar but fails the task. To address this limitation, we propose \\emph{\\textbf{CliGen}}, short for \\emph{\\textbf{Layer-Contrastive Intervention for Grammar-Constrained Generation}}, a training-free decoding method for improving branch selection in grammar-constrained generation. CliGen aggregates layer-wise legal-token predictions into a grammar-induced action space, dynamically selects the intermediate layer that maximally disagrees with the final-layer action distribution, and selectively reweights legal actions when this disagreement exceeds a threshold. The adjusted action distribution is then projected back to the legal-token space through a minimum-KL projection that preserves within-action token proportions. CliGen requires no parameter updates, additional Transformer forward passes, backtracking, or regeneration. Experiments on Text-to-SQL, privacy-preserving generation, and natural language-to-visualization across seven models from three model families show that CliGen improves task-specific performance with low inference overhead. On Text-to-SQL, compared with validator-guided backtracking, CliGen improves execution accuracy by up to 33.7 percentage points while reducing inference latency by up to 71.9\\%.",
+    "authors": [
+      "Wenjie Yang",
+      "Shaobin Shi",
+      "Zhifeng Hao",
+      "Boyan Xu"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20920v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20920v1",
+    "fetched_at": "2026-12-15T04:23:15.966089",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP",
+      "LLM"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596140"
+  },
+  {
+    "id": "2612.20880v1",
+    "title": "Beyond Task Success: Benchmarking and Improving Manipulation Safety in Cluttered Scenes",
+    "abstract": "Existing robotic manipulation benchmarks primarily focus on simple, single-target tasks in sparse scenes, offering limited coverage of real-world occlusion, restricted clearance, and collision risks. Moreover, existing evaluations often emphasize task success, failing to adequately capture execution safety: a robot may complete its task despite knocking over surrounding objects, yet such high-risk behavior is undesirable in practice. To address this gap, we build a cluttered manipulation evaluation suite, named RoboClutter, on LIBERO comprising 24 tasks and 432 layouts with obstacles that introduce collision risks and visual occlusion. Its evaluation protocol combines task success, hazard disturbance, and low-disturbance success with phase-local outcomes and exposure-normalized contact frequency. Benchmark evaluations show that dense object arrangements and occlusion during execution substantially reduce both task success and execution safety. To tackle these challenges, we propose OCC-WAM, which jointly predicts future complete occupancy, video, and actions conditioned on a history of observable surface geometry and video available up to the current timestep. In closed-loop evaluation, OCC-WAM improves task success and low-disturbance success by 5.21 and 6.90 percentage points over fine-tuned DreamZero, while reducing hazard disturbance across all six clutter conditions (4.91 percentage points overall and up to 9.72 points in dense clutter with additional obstacles). Within-backbone diagnostics show reduced contact frequency and stage disturbance during task interaction and disengagement/re-approach. Project page: https://github.com/Linzeyin/RoboClutter.",
+    "authors": [
+      "Zhiyu Li",
+      "Pengfei Chen",
+      "Kaiwen Duan",
+      "Lingxi Xie",
+      "Jiannan Ge",
+      "Xinyue Huo",
+      "Dianmo Sheng",
+      "Qi Chu",
+      "Tao Gong",
+      "Nenghai Yu",
+      "Qi Tian"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20880v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20880v1",
+    "fetched_at": "2026-12-15T04:23:15.966114",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596148"
+  },
+  {
+    "id": "2612.20859v1",
+    "title": "CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent",
+    "abstract": "Building upon Multimodal Large Language Models (MLLMs), visual agents have attracted much attention in the 3D spatial intelligence research community. However, existing works typically expose low-level computer vision APIs and complex geometric calculations directly to MLLMs, resulting in severe coupling among perception, reasoning, and computation, and thus limiting generalization performance. To address this challenge, we propose an agent framework CogSpace that adopts a deep decoupling scheme and fundamentally aligns with processes of human spatial cognition. In particular, we first introduce Spatial Mirror, an external, interactively constructed metric-level 3D representation module that explicitly simulates human mental modeling to provide a globally consistent physical foundation. Furthermore, we design a suite of spatial cognitive primitives that abstract away low-level geometric operations and form the required spatial abilities for subsequent reasoning. This empowers the agent to formulate logical planning as programmatic pseudocode in a manner more closely aligned with human cognitive logic, while deterministic computation is delegated to an execution engine. Experiments across seven benchmarks demonstrate that CogSpace, equipped with a novel motion-aware spatially uniform keyframe sampling strategy for optimal multi-view observation, achieves SOTA or highly competitive results, with gains on several evaluated spatial reasoning tasks.",
+    "authors": [
+      "Haolin Yu",
+      "Yingming Li"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20859v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20859v1",
+    "fetched_at": "2026-12-15T04:23:15.966128",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "LLM",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596155"
+  },
+  {
+    "id": "2612.20811v1",
+    "title": "Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding",
+    "abstract": "Multi-Agent Pathfinding (MAPF) is a fundamental coordination problem in which multiple agents must navigate to individual goals without collisions. Learning-based solvers shift much of the computation from online planning to offline training by learning decentralized policies from expert trajectories, and large-scale imitation learning has produced increasingly capable MAPF models. However, predefined scenario families can leave some coordination problems underrepresented in the training data. When those problems arise on unfamiliar maps, the learned policy may struggle to guide all agents to their goals. To expose agents to a wider range of coordination problems during training, we introduce Evo-MAPF, an LLM-guided evolutionary framework that synthesizes executable code for procedural MAPF scenario generators. The performance gap between the policy and the expert guides fine-tuning allocation, and validation sum-of-costs reduction scores adapted generators and governs policy updates. We fine-tune a state-of-the-art learnable MAPF policy on expert demonstrations from the evolved generators while keeping its architecture fixed. The fine-tuned policy matches or exceeds the original policy's success rate in every held-out test setting, with gains of up to 59.4 percentage points. On solved scenarios, it also reduces relative sum of costs by up to 52%",
+    "authors": [
+      "Artem Pshenitsyn",
+      "Anton Andreychuk",
+      "Konstantin Yakovlev",
+      "Aleksandr Panov",
+      "Alexey Skrynnik"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.MA"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20811v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20811v1",
+    "fetched_at": "2026-12-15T04:23:15.966146",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596163"
+  },
+  {
+    "id": "2612.20788v1",
+    "title": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution",
+    "abstract": "Cloud-based foundation models have become a powerful reasoning backbone for robot-use agents (RUA), but repeated API calls incur substantial costs and latency. Model collaboration offers a promising alternative by delegating routine decisions to a smaller model while invoking cloud big models when needed. Existing collaboration methods follow two main strategies. (1) Generate-then-verify methods use edge models to generate candidate responses for cloud verification, incurring additional computation from sampling multiple candidates. (2) Route-then-generate methods use a dedicated router to select between edge and cloud models before generation, adding latency to each decision. These overheads introduce additional computational and latency costs under the resource constraints of edge deployment for robot-use agents. To address these issues, we present APXInf-RACE with three contributions: (1) Importance-Guided Routing Search. We organize planning, periodic invocation, and tool-error recovery into an importance-pruned configuration tree. (2) Model-Sharing Concurrent Search System. Concurrent search workers share a resident VLA instance through a request queue, overlapping inference with API and tool waits. (3) Runtime-Assisted Tool Interface Compaction. We remove redundant tool arguments and response fields through runtime binding and filtering. We evaluate RACE on Libero-Pro, RoboCasa365, and RoboTwin. Relative to cloud-only reasoning, it reduces GPT-6 Astra calls per successful episode by 4.9x, 9.7x, and 14.0$\\times$, respectively, while reducing cloud API cost per successful episode by 53.8%, 62.5\\%, and 89.3\\%. Real-world experiments on a Franka robot with Jetson Thor further demonstrate 18.3% and 49.1% lower end-to-end latency with 6x and 7x fewer cloud calls on two tasks. The source codes are available at https://github.com/RLinf/APXinf-robo",
+    "authors": [
+      "Jinhao Li",
+      "Xiaotian Qiu",
+      "Shan Huang",
+      "Jinchen Han",
+      "Chenxi He",
+      "Chao Yu",
+      "Shulin Zeng",
+      "Yu Wang",
+      "Guohao Dai"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20788v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20788v1",
+    "fetched_at": "2026-12-15T04:23:15.966169",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596172"
+  },
+  {
+    "id": "2612.20759v1",
+    "title": "Plan commitment: Replanning versus plan repair",
+    "abstract": "While executing its plan in a dynamic environment where multiple agents are operating, an autonomous agent may suffer a failure due to discrepancies between the expected and actual context and thus must replace its obsolete plan. In its endeavour to fix the failure and reach its original goals, the agent may unknowingly disrupt other agents executing their plans in the same environment. We present a property for plan repair called plan commitment to ensure a responsible repair policy among agents that aims to minimise the negative impact on others. We present arguments to support the claim that plan commitment is a valuable property when an agent may have made bookings and commitments to others. We then propose C-TFLAP, an implementation of a plan repair heuristic that allows adapting a failed plan to the new context while committing as much as possible to the original plan. We demonstrate empirically that: (1) our plan repair achieves more committed plans than plan-stability repair when an agent has made bookings and commitments to others, and (2) compared to typical replanning and plan-stability repair, it can reduce the revisions among agents when failures are avoidable and can decrease the time-loss otherwise. In addition, to demonstrate extensibility, we integrate context-aware knowledge extension with committed repairing to increase the agent's chances of repairing.",
+    "authors": [
+      "Mohannad Babli",
+      "Oscar Sapena",
+      "Eva Onaindia"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20759v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20759v1",
+    "fetched_at": "2026-12-15T04:23:15.966184",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596179"
+  },
+  {
+    "id": "2612.20728v1",
+    "title": "Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems",
+    "abstract": "In 2019, an alarming reproducibility study of then-recent recommendation models identified major shortcomings in common research practices. Beyond limited reproducibility, the authors found that progress in the field was largely hampered by experimental designs in which newly proposed models were compared against weak or insufficiently tuned baselines. Half a decade later, we revisit these concerns to assess whether the community has adopted more rigorous methodological standards and whether claims of outperforming the state-of-the-art can be validated more reliably today. To this end, we attempted to reproduce the results of seven papers published at a premier venue for recommender systems research. We also refine the methodology of previous reproducibility studies through a three-way comparison of published measurements, results obtained from the original source code, and repeated executions of validated ported implementations. Combined with a reproducibility criterion based on relative error across repeated runs and statistical significance testing, this approach enables a more detailed investigation of the potential causes of non-reproducibility and the empirical evidence supporting claimed improvements.   Our findings are sobering. Reproducibility remains an unresolved challenge, with many results proving difficult to reproduce. More concerningly, the reported effectiveness gains largely disappear when the proposed methods are compared with properly tuned baseline methods from the literature: of the seven analyzed methods, only one approach reliably outperformed baselines in most, though not all, evaluated settings. These findings suggest that methodological weaknesses continue to persist in the field and highlight the need for greater rigor throughout the scientific process, including experimental design, research reporting, and peer review.",
+    "authors": [
+      "Michael Benigni",
+      "Andrea Pisani",
+      "Matteo D'Agostino",
+      "Paolo Cremonesi",
+      "Maurizio Ferrari Dacrema",
+      "Dietmar Jannach"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.IR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20728v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20728v1",
+    "fetched_at": "2026-12-15T04:23:15.966205",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596188"
+  },
+  {
+    "id": "2612.20708v1",
+    "title": "Treating Reasoning as a Cost in Open-World Agentic Planning",
+    "abstract": "LLMs can flexibly control web and software agents, but invoking them at each decision incurs token, latency, and stochastic reasoning costs. We ask when LLM reasoning is useful in sequential decision-making and when its results should be retained to reduce future reasoning costs. We study structured open-world tasks in which a mostly correct symbolic model is available: a symbolic planner controls routine execution, while the LLM interprets deviations from the model's predictions. We compare selective online replanning, post-episode model revision, and their hybrid, as well as a statistical validation gate designed to reduce the risk that transient or non-stationary effects become persistent. Experiments across diverse domains show that online reasoning can improve the current episode when deviations reveal immediately useful alternatives, while post-episode closure can exploit recurring evidence of latent structure and amortize reasoning across repeated tasks. For known numeric quantities, statistical adaptation can often suffice without LLM reasoning. In several settings, selective reasoning and persistent model revision reduce LLM token expenditure by an order of magnitude or more while maintaining strong task performance. These results suggest that effective LLM-based agency requires not only strong reasoning, but also disciplined control over when reasoning is invoked and when its results are retained.",
+    "authors": [
+      "Ron Berger",
+      "Dan R. Suissa",
+      "Yoonwoo Kim",
+      "Peter Stone",
+      "Ronen I. Brafman"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20708v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20708v1",
+    "fetched_at": "2026-12-15T04:23:15.966226",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Reinforcement Learning",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596196"
+  },
+  {
+    "id": "2612.20695v1",
+    "title": "Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence",
+    "abstract": "Skill evolution effectively enhances foundation model agents by distilling execution feedback from target tasks into reusable operational rules. However, existing optimizers incur substantial token costs as they process training examples over multiple batches or epochs. We trace this overhead to sample redundancy from untargeted, repeated rollouts and process redundancy from continual revision and validation. To address these issues, we propose Skill Evolution with Selection and Empirical Convergence (Skill-SEC), a token-efficient closed-loop framework. Given a training set, Skill-SEC uses the current Skill and repair history to infer uncovered failure modes before execution and prioritize tasks that test them. It accepts edits when execution evidence supports their transferability and triggers termination once fresh-task outcomes under an unchanged Skill reach empirical stability, avoiding recurrent validation. Across four benchmarks and five foundation models, Skill-SEC achieves performance comparable to strong iterative optimizers, with median reductions in evolution token use of $35.7\\times$ relative to SkillOpt and $20.7\\times$ relative to SkillOpt-Lite.",
+    "authors": [
+      "Wenzhe Zhang",
+      "Jiaxin Qi",
+      "Jiaying Li",
+      "Baisheng Lai",
+      "Jianqiang Huang"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20695v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20695v1",
+    "fetched_at": "2026-12-15T04:23:15.966244",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596203"
+  },
+  {
+    "id": "2612.20682v1",
+    "title": "PinBeat: Optimizing AI Kernel Performance with Power-Centric Execution Planning",
+    "abstract": "Modern AI workloads often hit GPU power limits before reaching peak compute throughput or memory bandwidth, forcing the GPU to throttle its clock frequency. In this regime, a kernel with fewer cycles is not necessarily faster; performance depends on both cycle count and operating frequency. Existing deep learning compilers and kernel libraries, however, take a cycle-centric view and optimize for cycle count alone. While cycle count is set by the slowest hardware compute and memory pipeline, power draw, which determines frequency, aggregates activity across all pipelines. As a result, cycle-centric approaches cannot reason about both and often pick kernels that are faster on paper but slower in practice.   We present PinBeat, a power-centric kernel optimization and execution system. Its cycle-power cost model accounts for cycle count alongside average and transient power draw, letting an analytical planner optimize for actual execution time without costly on-device autotuning. PinBeat decouples kernel scheduling from operator computation and hardware details, enabling the planner to generalize across operators and GPU generations. After planning, a dynamic in-kernel scheduler executes the chosen plan while adapting at runtime to each GPU instance's physical SM layout. Compared to state-of-the-art libraries and compilers on NVIDIA GB200 and Rubin GPUs, PinBeat improves operator performance by 1.28x on average (up to 5.55x) and reduces end-to-end prefill latency by 1.17x on average (up to 1.42x).",
+    "authors": [
+      "Ruofan Wu",
+      "Shangdao Li",
+      "Jae-Won Chung",
+      "Bhargava Gopireddy",
+      "Shlok Agarwal",
+      "Zephan Sanghani",
+      "Jeff J. Ma",
+      "Helen Ngo",
+      "Deepak Narayanan",
+      "Sachin Idgunji",
+      "Mosharaf Chowdhury"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.LG",
+      "cs.DC"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20682v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20682v1",
+    "fetched_at": "2026-12-15T04:23:15.966270",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596211"
+  },
+  {
+    "id": "2612.20613v1",
+    "title": "Capable Yet Inaccessible: Strategy Collapse in Multi-Strategy Large Language Model Reasoning",
+    "abstract": "Large language models (LLMs) are often trained on diverse reasoning trajectories to solve problems with multiple strategies. Yet without explicit instructions, models frequently exhibit strategy collapse, repeatedly relying on one strategy even when they can execute another if prompted. We study this gap between execution capability and autonomous choice in verifiable symbolic search (breadth-first vs. depth-first) and in natural-language Euclidean geometry (synthetic vs. coordinate proofs). In symbolic search, a prompt-trained model solves 98% of problems without prompts yet never autonomously covers both strategies on the same problem, despite executing the neglected strategy more accurately when prompted. Controlled interventions trace this gap to the first step where the strategies diverge: guiding that single legal step without prompts substantially restores neglected-strategy execution (up to 95.9%), and supervising this early fork restores dual-strategy coverage to 86%--88% across training seeds, while revealing trade-offs with tagged execution. In geometry, where coordinate proofs dominate training length and reliability, omitting training prompts intensifies coordinate concentration (57% to 87%) and forcing mixed strategies lowers accuracy under equal compute. Overall, autonomous accessibility is distinct from execution capability: unlocking diverse reasoning requires supervising early branching decisions, while turning diversity into test-time gains requires reliable, complementary strategies. The symbolic experiment environment is available at https://github.com/Bowen1911/Symbolic_graph_env.",
+    "authors": [
+      "Sunbowen Li",
+      "Dandan Song",
+      "Yinuo Ge",
+      "Haopeng Li",
+      "Jingxuan Li",
+      "Qiaohan Wang",
+      "Xuanning Cao"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20613v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20613v1",
+    "fetched_at": "2026-12-15T04:23:15.966290",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP",
+      "LLM"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596220"
+  },
+  {
+    "id": "2612.20562v1",
+    "title": "Continuous Formal Verification of Control Planes in Reinforcement Learning Systems",
+    "abstract": "Reinforcement learning (RL) systems coordinate training, inference, and environment workers through a control plane, while the data plane executes backend operations such as computation and communication. However, mainstream RL systems couple control-plane logic tightly with the data plane, so rapid feature additions and coding agent edits easily introduce bugs that are difficult to verify. In this paper, we present a framework for building verifiable control planes in evolving RL systems. From one declarative specification, our framework derives concurrency constraints and translates it into an executable control plane and an aligned Lean 4 formal model. Its verifier prevents proof timeouts through static error detection, invariant synthesis, and modular decomposition, while an independent auditor validates untrusted proofs against frozen models, exact theorem signatures, and standard axioms. The verified control plane binds to the unmodified data plane through typed interfaces with hardware-aware scheduling and runtime guards. Evaluated on verl, slime, and RLinf, our framework covers 88.4%-92.9% of historical control-plane issues and 92.5%-96.1% of fix pull requests, uncovering 103 unreported bugs with all 38 RLinf bugs confirmed upstream. On passed evolution tasks, coding agents reuse 93.8%-98.5% of audited proofs, while verified scheduling and runtime guards adapt across GPUs, eliminate tested violations, and keep control-plane overhead below 0.001% of step latency.",
+    "authors": [
+      "Zhenyuan Zhou",
+      "Ao Zhou",
+      "Tong Qiao",
+      "Lingkun Long",
+      "Yang Su",
+      "Yunuo Xia",
+      "Maocheng Zuo",
+      "Hao Lin",
+      "Chao Yu",
+      "Chunming Hu",
+      "Jianlei Yang"
+    ],
+    "published": "2026-12-13",
+    "categories": [
+      "cs.DC",
+      "cs.LG",
+      "cs.LO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.20562v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.20562v1",
+    "fetched_at": "2026-12-15T04:23:15.966316",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Reinforcement Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596228"
+  },
+  {
+    "id": "2612.18915v1",
+    "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+    "abstract": "This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging approaches to benchmarking and live evaluation. The tutorial builds toward an expert panel bringing together researchers and practitioners to discuss open problems in evaluation, reliability, governance, reproducibility, and the appropriate limits of agent autonomy in finance. By connecting recent advances in agentic systems with methodological challenges specific to finance, the tutorial aims to help participants identify promising research questions and pursue new work at the intersection of agents and finance.",
+    "authors": [
+      "Enrico Santus",
+      "Ioana Baldini"
+    ],
+    "published": "2026-12-11",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.18915v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.18915v1",
+    "fetched_at": "2026-12-15T04:23:57.586339",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP",
+      "Financial Agent",
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-15T04:25:31.596235"
+  }
+]
