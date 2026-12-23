@@ -1,0 +1,1053 @@
+[
+  {
+    "id": "2612.37692v1",
+    "title": "Neural De-Americanisation for Implied Volatility",
+    "abstract": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation.",
+    "authors": [
+      "Ruben Wiedemann",
+      "Antoine Jacquier",
+      "Lukas Gonon"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.CP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37692v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37692v1",
+    "fetched_at": "2026-12-23T15:26:55.836077",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221408"
+  },
+  {
+    "id": "2612.37664v1",
+    "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on $C_b$",
+    "abstract": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero.",
+    "authors": [
+      "Max Nendel",
+      "Marcelo Righi"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.MF",
+      "math.PR",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37664v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37664v1",
+    "fetched_at": "2026-12-23T15:26:55.836107",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Risk Management"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221434"
+  },
+  {
+    "id": "2612.37585v1",
+    "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
+    "abstract": "Mean-reverting diffusions, and the Ornstein-Uhlenbeck process in particular, are widely used to model interest rates and other financial quantities. In their standard formulation, the mean-reversion rate is positive, so deviations from a long-run equilibrium are damped over time. We remove this sign restriction and consider an extended Ornstein-Uhlenbeck process in which the reversion parameter may also be negative. A negative parameter changes the qualitative behaviour of the process: deviations from equilibrium are amplified rather than damped, producing an unstable regime.   We show that this instability need not be immediately visible in commonly used moment-based indicators. In particular, for suitable parameter values, an unstable process can have a smaller absolute mean displacement than a stable process over an arbitrarily long finite period. Variance behaves differently when the two processes have the same volatility: in that case, the variance of the unstable process is always larger. However, if the unstable process has sufficiently lower volatility, its variance can remain below that of the stable process for an arbitrarily long finite period. We establish these properties analytically in three theorems and illustrate them numerically.   The results show that the absence of large fluctuations over a finite observation window does not, by itself, imply dynamic stability. They also highlight a limitation of assessing instability solely through marginal moments such as mean displacement and variance. The analysis provides a simple theoretical mechanism through which an unstable process can temporarily resemble relatively secure dynamics and motivates extensions with time-varying or regime-switching reversion parameters.",
+    "authors": [
+      "Kamil Fortuna",
+      "Janusz Szwabiński"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37585v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37585v1",
+    "fetched_at": "2026-12-23T15:26:55.836123",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221442"
+  },
+  {
+    "id": "2612.37581v1",
+    "title": "Additive Mixtures for Fast S&P 500/VIX Joint Calibration",
+    "abstract": "We propose a new approach to the joint calibration of S\\&P~500 and VIX options based on time-inhomogeneous mixtures of Lévy increments. The log-price is modeled as an additive process whose increments, defined on the S\\&P~500 and VIX maturity dates, are mixtures of infinitely divisible random variables. The framework is general, and we show results for mixtures of normal inverse Gaussian (NIG) and Carr--Geman--Madan--Yor (CGMY) random variables. Both S\\&P~500 and VIX options are priced in closed form, so the model calibrates very quickly. On market data, the additive NIG and CGMY mixtures fit both smiles better than comparable benchmarks (Heston, Bates and the quintic Ornstein--Uhlenbeck model) and are also faster: compared with the quintic model, they reduce the overall calibration error by 25--50\\% and the VIX error by about 60\\%, while calibrating more than ten times faster. The model performs well even when the mixture acts on a single parameter, and the calibrated law of the mixed parameter remains stable across consecutive trading days.",
+    "authors": [
+      "Michele Azzone",
+      "Jean-Baptiste Moulierac",
+      "Gabriele Sbaiz"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.MF",
+      "q-fin.CP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37581v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37581v1",
+    "fetched_at": "2026-12-23T15:26:55.836139",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221451"
+  },
+  {
+    "id": "2612.37253v1",
+    "title": "Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process",
+    "abstract": "How often must we observe the driving Brownian motion to estimate the variance at maturity $T$ in a rough volatility model? One might expect integrated variance to be easier to estimate because integration averages out short-term fluctuations. We show that the observation counts for the two tasks grow at the same exponential rate. We study a class of Markovian approximations of the Volterra square-root process in which positive sums of exponentials replace the singular kernel. We write $C_n$ for the value of the approximating kernel at zero. As $C_n$ grows to infinity and the target mean-square error $ε_n$ tends to zero, the minimum number of observations $N_n$ for either quantity satisfies $\\log N_n\\sim c(T) C_n\\log(1/ε_n)$. We determine the constant $c(T)$ explicitly and show that it is independent of the mean reversion rate. Choosing each observation time adaptively from past observations does not improve this leading term, even under a bound on the expected number of observations. Two Euler schemes attain it on uniform grids. By contrast, two CIR schemes reproduce the limiting probability that terminal variance lies in an exponentially shrinking interval near zero using only polynomially many time steps in $C_n$. In the limiting model, even the entire Brownian path fails to determine either quantity at any fixed positive maturity.",
+    "authors": [
+      "Akihiro Tanaka"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.CP",
+      "math.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37253v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37253v1",
+    "fetched_at": "2026-12-23T15:26:55.836150",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221462"
+  },
+  {
+    "id": "2612.37101v1",
+    "title": "Spread Comparative Statics in Finite-Horizon Portfolio Choice with Constant Relative Risk Aversion and Consumption",
+    "abstract": "We study how proportional transaction costs shape dynamic portfolio choice, intermediate consumption, and investor welfare over a finite horizon under constant relative risk aversion (CRRA). Marking stock at the bid price for sales and at the ask price for purchases reduces all trading frictions to the round-trip spread ratio (ask price divided by bid price), while intermediate consumption ties rebalancing incentives to continuation welfare. Unit relative risk aversion (unit elasticity of intertemporal substitution) splits the global comparative statics. As the spread ratio widens, investors with risk aversion above one tolerate a higher bid-valued risky share before selling, and their proportional welfare losses in bid units peak at an all-cash portfolio. Investors with risk aversion below one instead wait for a lower ask-valued risky share before buying, and their proportional losses in ask units fall most heavily on equity-heavy portfolios. Near logarithmic utility, where both orderings hold, any integrated departure from marginal-value monotonicity on the complementary side vanishes linearly in the distance to unit risk aversion, uniformly across spread ratios. Over a finite horizon, all-cash welfare falls strictly up to the last-buy cutoff, at and above which every portfolio attains its no-purchase value in bid units. Under leverage, however, the bid-adjusted sell trigger freezes strictly earlier while the ask-adjusted buy trigger remains finite and diverges in proportion to the reciprocal of the gap to the cutoff.",
+    "authors": [
+      "Jintao Li"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37101v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37101v1",
+    "fetched_at": "2026-12-23T15:26:55.836161",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221469"
+  },
+  {
+    "id": "2612.36993v1",
+    "title": "Taming SANOS: Calibration by Discrete Local Volatility",
+    "abstract": "SANOS represents the risk-neutral distribution at each expiry as a mixture of lognormal kernels centred at fixed nodes. Calibrating its weights by a linear program under convex-order constraints produces sparse solutions whose density develops holes wherever active nodes are further apart than the kernel width, causing Dupire local volatility to explode beyond the quotes while remaining slow to solve. Generating the discrete weights instead via one implicit Fokker-Planck step per expiry with the lognormal kernel inside the calibration loop guarantees absence of static arbitrage by construction and reduces calibration to a small unconstrained least-squares problem. Making DLV reliable in practice requires a narrow kernel ($η=0.05$), a single fixed graded grid common to all expiries, cancellation-free out-of-the-money wing evaluation, and Andreasen-Huge time interpolation with a delayed start on the first interval to avoid both the wing blowup of SANOS linear price blending and the near-zero Dirac comb. Across 151 SPX surfaces of 2025, DLV achieves 0.72 bp median RMSE in 0.06 second per surface, matching a repaired linear program at 64 times the speed, with smooth Dupire local volatilities and well-behaved PDE spot gammas.",
+    "authors": [
+      "Fabien Le Floc'h"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.CP",
+      "q-fin.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36993v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36993v1",
+    "fetched_at": "2026-12-23T15:26:55.836172",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Options"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221482"
+  },
+  {
+    "id": "2612.36754v1",
+    "title": "Entropy and Randomness of Financial Time Series: Models, Tests, Applications",
+    "abstract": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series. From the historical connection between information and capital growth, we introduce the principal entropy and complexity measures used in finance and examine what they reveal about price predictability, market efficiency and liquidity. Standard stochastic models illustrate how dependence, volatility and sampling affect the entropy of return signs. We then survey empirical evidence from daily to transaction-level data, with particular emphasis on microstructure and the emergence of randomness under temporal aggregation. Entropy-based statistical tests and methods developed for random-number generators provide complementary ways to detect regularities. Finally, we discuss the use of financial markets as sources of public randomness, where statistical uncertainty, the rate at which entropy is produced and resistance to adversarial manipulation become essential. The resulting perspective connects information theory, financial econometrics and cryptography through the study of randomness across time scales.",
+    "authors": [
+      "Silvia Onofri",
+      "Andrey Shternshis",
+      "Stefano Marmi"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.ST",
+      "q-fin.CP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36754v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36754v1",
+    "fetched_at": "2026-12-23T15:26:55.836184",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221495"
+  },
+  {
+    "id": "2612.36323v1",
+    "title": "What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method",
+    "abstract": "A stochastic-volatility model that is estimated under the physical measure must support the changes of measure for valuation of derivative securities under pricing measures. The standard price of volatility risk is proportional to volatility, so the Girsanov kernel is unbounded and the martingale property of the asset price can differ between pricing measures. We classify kernels as proportional, deterministic and inverse, and we reduce the closure of a polynomial drift family to one exponent for each type. We call a specification robust when its drift family is closed with valid densities and its asset price is a true martingale under each pricing measure, also when the return--volatility dependence is positive. We also require a positive volatility state and a stationary variance with a finite second moment under the pricing measure. Among seven one-factor specifications of stochastic volatility, only lognormal volatility with the quadratic drift $A+Bσ-Cσ^2$ and return loading $β$ is closed under all three kernel types. Its asset price is a true martingale under a pricing measure if and only if $C\\geqβ$, and only the proportional part of a kernel moves $C$. We develop a spectral semi-analytic method that prices European options in all seven specifications. We calibrate the seven specifications under the robustness conditions on 38 option surfaces of four asset classes. Among the six specifications with a positive volatility state, quadratic-drift lognormal volatility has the lowest root-mean-square implied-volatility error on 24 surfaces. The choice among one-factor specifications can therefore rest on admissibility, because one method prices them all.",
+    "authors": [
+      "Artur Sepp",
+      "Parviz Rakhmonov"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.MF",
+      "q-fin.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36323v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36323v1",
+    "fetched_at": "2026-12-23T15:26:55.836196",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Options"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221509"
+  },
+  {
+    "id": "2612.36160v1",
+    "title": "A Model-Free Hansen-Scheinkman Decomposition for Sublinear Sub-Markov Semigroups",
+    "abstract": "This paper develops a model-free Hansen--Scheinkman decomposition for sublinear sub-Markov semigroups. Starting from an axiomatically specified semigroup, we derive the decomposition without specifying a probabilistic setting or a stochastic discount factor in advance. The decomposition factors the semigroup into three components representing long-term discounting, transitory state dependence, and the long forward valuation of future payoffs. Under suitable conditions, we also characterize these components through an elliptic PDE. The main challenge is to establish the convergence of long forward valuations as the time horizon tends to infinity, particularly when the state space is noncompact or the long forward valuation semigroup fails to preserve constants. To overcome these difficulties, we develop a spectral theory for sublinear sub-Markov semigroups on noncompact state spaces by combining local Hölder estimates with Lyapunov bounds. As an application of these model-free results, we derive a robust Hansen--Scheinkman decomposition of a stochastic discount factor under a family of probability measures.",
+    "authors": [
+      "Jongjin Park",
+      "Hyungbin Park"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36160v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36160v1",
+    "fetched_at": "2026-12-23T15:26:55.836207",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221518"
+  },
+  {
+    "id": "2612.36065v1",
+    "title": "Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision",
+    "abstract": "Passive limit-order execution depends on the volume resting ahead in the price-level queue, which is exact in order-by-order (Level-3, L3) feeds but unobservable in aggregated depth-by-price (Level-2, L2) feeds. Existing L2 backtesters and execution engines either assume fixed heuristics based on queue fraction or ignore cancellations altogether. We cast L2 queue-position tracking as an online estimation problem supervised by L3 ground-truth labels via sequential imitation learning (DAgger), subject to an $O(1)$ per-event, sub-microsecond latency budget. Using the formally verified Rocq/OCaml matching engine of the Verified Market Simulator (Litchev et al., 2026) to reconstruct exact L3 queue states, we evaluate the approach across 71 US equities (balanced across large-, mid-, and small-tick regimes) and CME E-mini S&P 500 (ES) futures. We show that a single L2-observable signal---matching a cancellation's size against recent additions at the level, which identifies fleeting orders behind the resting order---drives most of the accuracy gain over fixed rules. Weighting the training loss by queue-position impact $d/(Q-s)$ resolves the misalignment between cancel classification and position tracking, cutting median position error across the 71-stock panel from 6.57% (best fixed rule) to 2.98%, with a 0.0550 Brier score on non-boundary interior cancellations. We also document how fixed-depth truncation (L10) induces spurious non-FIFO execution appearances when intraday range exceeds visible depth, and quantify how snapshot coalescing (1--100 ms) degrades size-matching accuracy.",
+    "authors": [
+      "Nick Firoozye",
+      "Philip Treleaven"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.TR",
+      "cs.LG",
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36065v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36065v1",
+    "fetched_at": "2026-12-23T15:26:55.836221",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Market Microstructure",
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221526"
+  },
+  {
+    "id": "2612.35867v1",
+    "title": "Lenglart domination, Hilbert-valued BDG inequalities, and quantitative truncated variation under instant enforcement",
+    "abstract": "We work with the outer expectation of processes and the class $\\cal C$ of nonnegative supermartingales for continuous model-free martingales under instant enforcement. Our main tool is the construction of explicit, regularized martingale gains, which lets probabilistic domination arguments be carried out as genuine superhedges. We obtain: (a) a Lenglart inequality under the pathwise domination $0\\le U\\le A+N$, where $A$ is continuous and increasing,$N$ is a model-free martingale and $xF'(x)\\le bF(x)$ with $b<1$; (b) under the identity $U=A+N$, a matching reverse comparison; (c) BDG inequalities for strongly continuous separable Hilbert-valued martingales;(d) for the truncated variation, a decomposition $c \\cdot TV^c(X)=[X]+ M^c - R^c$, where $M^c$ is a model-free martingale with $[M^c]\\le c^2[X]$ and $0\\le R^c\\le 3c^2/4$.",
+    "authors": [
+      "W. M. Bednorz",
+      "R. M. Łochowski"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "math.PR",
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.35867v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.35867v1",
+    "fetched_at": "2026-12-23T15:26:55.836233",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221532"
+  },
+  {
+    "id": "2612.34895v2",
+    "title": "What Maker Rebates Buy: Trading Volume, Inventory Risk, and the Price of Participation",
+    "abstract": "We study per-fill rebates for a risk-averse market maker facing both quote and inventory limits. The marginal certainty-equivalent value of a rebate is the expected fill count under a utility-tilted law, whereas the exchange pays for fills under the physical law. When quote limits fix the quotes, whether a fixed stipend or a per-fill rebate secures participation at lower cost depends on which trading paths generate executions. Under passive trading, price risk at full inventory and bounded unloading rates together impose a sharp ceiling on the long-run certainty equivalent attainable under any bounded per-fill rebate schedule. With a common quote cap, as the market maker's reservation value approaches this ceiling, trading volume approaches a finite limit while rebate expenditure diverges logarithmically. In passive credit-index calibrations, a rebate and a stipend that each match the value of a looser quoting contract induce identical quotes and volume at a tighter cap, and the stipend costs 96% less for CDX$.$NA$.$IG and 93% less for CDX$.$NA$.$HY in the long run. Allowing the market maker to unwind inventory through costly market orders raises the ceiling and substantially reduces the exchange's compensation expenditure.",
+    "authors": [
+      "Jintao Li",
+      "Yijiong Zhang"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.34895v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.34895v2",
+    "fetched_at": "2026-12-23T15:26:55.836267",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221538"
+  },
+  {
+    "id": "2612.34649v2",
+    "title": "Engineered Price Integration and Locally Formed Trading: Evidence from Onchain Perpetuals",
+    "abstract": "Onchain perpetuals let currency and gold exposures trade continuously, while the markets that form their reference prices keep session hours. We ask what such a contract trades at when its reference market is closed. Using 7.36 million trades in yen, euro, and gold perpetuals that share one reference architecture on one venue, we compare execution prices with external bid quotes in open and closed sessions; realized oracle updates are not observed. With the external market open, trade-weighted median absolute premiums are 2.2, 4.3, and 5.4 basis points (euro, yen, gold). During closures, execution prices sit roughly two to six times further from the last external quote, varying widely across weekends. Over 13 to 17 weekends per contract (exploratory), local weekend moves usually share the sign of the external reopening gap. Trading activity develops unevenly across the three contracts, and lagged reference-price events add little beyond the venue's own trading history.",
+    "authors": [
+      "Wen-Ting Wang"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "q-fin.TR",
+      "q-fin.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.34649v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.34649v2",
+    "fetched_at": "2026-12-23T15:26:55.836536",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Market Microstructure",
+      "Options"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221545"
+  },
+  {
+    "id": "2612.29770v2",
+    "title": "The Verified Limit Order Book: Formal Proofs, Near-Zero Extraction Tax, and Asynchronous Shells for Market Simulation",
+    "abstract": "Errors in limit order book reconstruction, such as stale queue positions or incorrect cached volumes, can distort simulated fills. We present the Verified Market Simulator (VMS), a formally verified engine that reconstructs the book and tracks the queue position of every resting order from historical order-by-order data. The engine is developed in Rocq and extracted to OCaml 5. We prove that its size-augmented AVL queues refine a functional list specification over whole message traces, with identical queue-position deltas. The proofs establish book-invariant preservation and price-level time priority. A verified runtime guard rejects invalid messages. The Rocq proofs are axiom-free. Extraction relies on trusted mappings to native OCaml primitives. On a full-depth AAPL trace of 5.58 million messages, the extracted tree engine produced bit-for-bit identical books and used 0.98 times the CPU time of a hand-written OCaml engine with the same design. Extraction added 6-8% to the list engine's CPU time, and the runtime guard added 29% to the extracted tree engine's CPU time. The unguarded extracted tree engine used 0.88 times the CPU time of the fastest correct hand-written list engine on the same trace. The results distinguish code-generation overhead from the costs of input validation and the gains from replacing linear queue scans with logarithmic tree operations.",
+    "authors": [
+      "Alexander Litchev",
+      "Michael Okeke",
+      "Maksymilian Sieklinski",
+      "Nick Firoozye",
+      "Philip Treleaven"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "q-fin.TR",
+      "cs.CE",
+      "cs.LO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.29770v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.29770v2",
+    "fetched_at": "2026-12-23T15:26:55.836597",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Market Microstructure"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221552"
+  },
+  {
+    "id": "2612.36512v1",
+    "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+    "abstract": "Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix induces an attacker-chosen tool call while evading a standard perplexity filter. We ask whether predictive entropy provides a pre-action screen that complements perplexity, without fitting detector weights. We test this with CPD Online, an entropy change-point monitor previously applied to direct user prompts, on untrusted tool observations across five attack-generation methods against Llama-3.1-8B, Qwen3-4B, and Ministral-3-8B. On fluent AdvPrompter attacks, adding CPD Online to a held-out mean- and windowed-perplexity screen raises recall by 21 and 30 percentage points on Llama3.1 and Ministral3 against broad benign traffic under the same 5% training-benign false-positive constraint. Detector-blind TAP attacks confirm transfer beyond AdvPrompter: against 1,208 benign outputs, CPD Online reaches 0.99, 0.92, and 0.97 AUROC on Llama3.1, Qwen3, and Ministral3, and exceeds every evaluated windowed-perplexity configuration on Llama3.1. Among IterInject attacks passing every evaluated perplexity threshold, CPD Online detects 90% on Qwen3 and 75% on Ministral3. Perplexity filters remain effective when suffixes contain locally improbable tokens; CPD Online can instead detect fluent suffixes whose anomaly appears as a sustained predictive-entropy shift. Finally, form-and-length-matched controls and likelihood-adaptive attacks reveal a boundary shared by these statistical monitors: they detect attack-induced distribution shifts, not malicious intent, so CPD Online is a screen for optimized suffixes rather than a general injection defense. In our same-tool tests, CPD adds no significant recall over perplexity.",
+    "authors": [
+      "Mohammed Alshaalan",
+      "Miguel R. D. Rodrigues"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36512v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36512v1",
+    "fetched_at": "2026-12-23T15:27:09.486209",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "LLM",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221560"
+  },
+  {
+    "id": "2612.36502v1",
+    "title": "FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection",
+    "abstract": "Unified industrial anomaly detection requires one model to distinguish defects from normal variation across multiple product categories. Small defects are particularly challenging because they may occupy only a few feature-map locations. We introduce FlowMoG, a normalizing-flow detector that combines hierarchical mixture-of-Gaussians modeling with fine-scale calibration of likelihood-derived anomaly scores. Building on HGAD, FlowMoG uses a compact residual coupling network, an image-reduced likelihood penalty, and product-conditioned rank calibration of local negative log-likelihoods. At inference, the model estimates the product identity and integrates calibrated evidence across feature resolutions. On BTAD, FlowMoG achieves 96.73 +/- 0.21% image AUROC, 97.73 +/- 0.06% pixel AUROC, and 88.45 +/- 0.14% area under the per-region overlap curve (AUPRO) over five seeds, with 65% fewer trainable flow and prior parameters than HGAD. Relative to HGAD selected using synthetic defects on validation images (HGAD-Syn), macro image AUROC increases by 2.10 percentage points (paired 95% confidence interval: 1.14-3.06). The largest gain occurs on product 02, where image AUROC increases from 85.31% to 91.94% and AUPRO from 65.20% to 77.69%. Exchanging scoring rules without retraining reverses the relative performance of the two models: FlowMoG leads HGAD-Syn by 3.62 percentage points under calibrated scoring but trails it by 2.81 points under likelihood-entropy scoring, a 6.43-point interaction contrast. Reducing input resolution from 1024 to 256 pixels lowers AUPRO by 19.78 points, whereas the tested changes in coupling capacity have comparatively small effects on image AUROC. A modified FlowMoG configuration on VisA does not improve on HGAD-Syn. These results identify scoring-rule choice and spatial sampling as consequential factors in the evaluated BTAD setting.",
+    "authors": [
+      "Morteza Mahvelatishamsabadi",
+      "Alireza Mahvelati Shamsabadi",
+      "Sudong Lee"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36502v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36502v1",
+    "fetched_at": "2026-12-23T15:27:09.486234",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221566"
+  },
+  {
+    "id": "2612.36355v1",
+    "title": "KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination",
+    "abstract": "Semi-supervised graph anomaly detection (GAD) typically has access to only a small set of verified normal nodes, while anomaly labels remain unavailable. Existing methods infer anomaly information indirectly through normality modeling or surrogate signals, leaving unclear whether the observed unlabeled population can provide direct supervision for anomaly ranking. In this work, we revisit this setting from a population perspective and show that, under a fixed representation and representative normal sampling, the optimal known-unlabeled discrimination score preserves the anomaly-to-normal likelihood-ratio ordering. Based on this insight, we propose KU-GAD, a theory-guided framework for estimating anomaly ranking scores from multi-scale graph representations. Since anomalies may arise from different structural contexts, KU-GAD constructs normal-calibrated multi-hop graph responses to capture anomaly evidence across propagation scales. A hop-sequence Transformer is then employed to adaptively aggregate these responses and produce anomaly scores optimized by the known-unlabeled objective. Extensive experiments on seven graph anomaly detection benchmarks demonstrate the effectiveness of KU-GAD, with further analyses validating the importance of graph context, calibration, and normal-reference quality.",
+    "authors": [
+      "Ziyao Lin",
+      "Gaichao Li",
+      "Jinsong Chen",
+      "Kun He"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36355v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36355v1",
+    "fetched_at": "2026-12-23T15:27:09.486248",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221573"
+  },
+  {
+    "id": "2612.35870v1",
+    "title": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+    "abstract": "Verifying normative reasoning across large, contested legal corpora requires formal guarantees that unconstrained language models cannot provide on their own, yet manual formalization rarely scales beyond isolated statutes or individual cases. Can we formalize an entire historical legal corpus inside a proof-checker kernel without introducing ungrounded axioms or collapsing genuine interpretive disputes into a single reading? This paper studies whole-corpus legal formalization through a two-layer architecture implemented in Lean 4 over the complete Babylonian Talmud. At the structural layer, we construct decidable canonical coordinate trees that verify pagination completeness, cross-reference integrity, and dialectical markers directly in the kernel. At the semantic layer, we encode legal doctrines inside closed, string-free decidable kernels whose opinion parameters explicitly represent competing rabbinic authorities, so that consistency, separation, and bilateral refutation are proved without custom axioms. To scale formalization from individual arguments to an entire canon while suppressing hallucinated mappings, we combine domain routing with three-pass provenance-checked consensus and extend the resulting kernels into a two-tier live verifier for natural-language legal queries. We validate this approach across all thirty-seven tractates of the Babylonian Talmud, revealing structural anomalies in the open link graph, compiling over three thousand consensus theorems across fourteen closed kernels, and confirming live bilateral verification across all four divisions of classical Jewish law.",
+    "authors": [
+      "Bernardo Aceituno"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.35870v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.35870v1",
+    "fetched_at": "2026-12-23T15:27:09.486259",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221580"
+  },
+  {
+    "id": "2612.35789v1",
+    "title": "Deconstructing Time-Series Foundation Model: From Architecture to Attribution",
+    "abstract": "Recent time series foundation models introduce many design changes simultaneously and are evaluated predominantly on forecasting, which obscures which design components contribute to their performance and on which tasks. This work investigates how the tokenizer, the Transformer block with its position encoding, the attention support across channels, the pretraining objective, and the synthetic data generator affect a simple patch Transformer pretrained under a single recipe. These design components are varied progressively under a fixed compute budget. Each model is evaluated as a zero-shot forecaster and, with its encoder frozen, on classification, anomaly detection, and long horizon forecasting. The results show that the design components that shape the frozen embeddings differ from those that shape zero-shot forecasting. Some convolutional tokenizers and a latent prediction term in the style of I-JEPA improve classification and anomaly detection but increase the zero- shot error, the position encoding mainly affects zero-shot forecasting and depends on the tokenizer, and factored attention across channels and the alternative synthetic generators change the scores only marginally. These findings indicate that the benefit of a design component depends on the task for which the model is used",
+    "authors": [
+      "Gerardo Pastrana",
+      "Anoushka Vyas",
+      "Sina Khoshfetrat Pakazad",
+      "Henrik Ohlsson"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.35789v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.35789v1",
+    "fetched_at": "2026-12-23T15:27:09.486273",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221586"
+  },
+  {
+    "id": "2612.35715v1",
+    "title": "HAMP: Hessian Aware Automatic Mixed Precision QAT for Resource Constrained AI Systems",
+    "abstract": "Resource constrained AI Systems require aggressive model compression while preserving accuracy. Existing quantization methods are ill suited for this setting. Post Training Quantization (PTQ) fails on small, domain-specific datasets which are prevalent in microcontroller (MCUs) applications. Uniform Quantization Aware Training (QAT) assigns identical bitwidths to all layers regardless of sensitivity. This causes catastrophic accuracy loss on regression tasks and models are not compressed as they could have been. We present HAMP, a fully automatic, deterministic, Hessian aware mixed precision QAT pipeline that assigns hardware constrained bitwidths per layer. It uses a greedy algorithm and automatically selects the target average bitwidth using a binary search over calibration runs. On a regression task, HAMP recovers model performance where uniform 8-bit QAT fails completely (R$^2$: -172 to 0.99). It also achieves 1.03x-1.73x faster inference over uniform 8-bit QAT and 1.3x-5.5x SRAM reduction over float32 baselines for classification datasets. It is validated across 23 datasets spanning classification, regression, anomaly detection and forecasting on commercially available MCU devices. It is also benchmarked at MLPerf Tiny benchmark datasets.",
+    "authors": [
+      "Abhijeet Manoj Pal",
+      "Adithya Thonse",
+      "Manu Mathew"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.LG",
+      "cs.AR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.35715v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.35715v1",
+    "fetched_at": "2026-12-23T15:27:09.486286",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221591"
+  },
+  {
+    "id": "2612.37731v1",
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "abstract": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior. We formulate this two-level orchestration problem and present FARM, a decoupled compiler-testing framework combining soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired dual-rater GCC runs, decoupled short-context execution consistently cuts per-run LLM cost by 42%-47% compared to standalone Claude Code. In our 16-run end-to-end comparison, 2-worker FARM leads every arm under exact single-commit bisection in mean yield, cross-run bug union, and cost per valid bug (\\$2.84 vs. \\$13.16 for standalone Claude Code), though small-sample variance remains wide. Across our project, our agents filed 218 real-world bug reports (156 confirmed, 68 fixed), including 107 GCC wrong-code reports (87 confirmed, 36 fixed), 71 LLVM reports (44 confirmed, 15 fixed), and 40 reports across Solidity compilers, SMT solvers, and the formally verified C compiler CompCert (2 fixed).",
+    "authors": [
+      "Zhiyang Chen",
+      "Fan Long",
+      "Zhendong Su"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.PL",
+      "cs.AI",
+      "cs.CR",
+      "cs.SE"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37731v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37731v1",
+    "fetched_at": "2026-12-23T15:27:41.937169",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221598"
+  },
+  {
+    "id": "2612.37651v1",
+    "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+    "abstract": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develop PurpAgent 27B by applying mutual supervised fine-tuning on synthesized coding and security-review trajectories, equipping a single model to perform both agent roles natively. On SusVibes, PurpAgent Harness improves the joint functional and security pass rate (SecPass) by 2.15-14.52 percentage points over mini-SWE-agent across seven LLM backends, while maintaining or improving the functional pass rate (FuncPass) in general. Within the same harness, PurpAgent 27B achieves 36.56% FuncPass and 17.74% SecPass, improving over its base model by 11.29 and 6.99 percentage points, respectively, and leading open-source models of comparable size on both metrics. Third-party red-teaming further shows that PurpAgent Harness increases the proportion of Secure Apps from 35.0% to 55.0% with PurpAgent 27B, demonstrating improved robustness against adaptive exploitation attempts.",
+    "authors": [
+      "Yifeng Ding",
+      "Zhe Wang",
+      "Haoyu Zhai",
+      "Xinzhuo Li",
+      "Xiaona Zhou",
+      "Ismini Lourentzou",
+      "Lingming Zhang",
+      "Gang Wang"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.CR",
+      "cs.CL",
+      "cs.LG",
+      "cs.SE"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37651v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37651v1",
+    "fetched_at": "2026-12-23T15:27:41.937200",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "NLP",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221605"
+  },
+  {
+    "id": "2612.37619v1",
+    "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+    "abstract": "World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can keep lowering the predicted goal cost while the executed plan gets worse. Choosing the number of rounds for a new task is difficult, because tuning it requires success labels or scene resets, and stopping rules that monitor the predicted cost keep searching as long as that cost falls. Through theoretical analysis and controlled error injections, we show that prediction errors that persist across rounds repeatedly favor plans whose cost is underestimated, turning small predicted improvements into execution losses. Building on this analysis, we introduce Resolution-Aware Planning (RAP), which stops search once a round's predicted gain falls below an estimated cost resolution, the predicted-gain level at which the expected improvement in actual goal cost becomes zero. RAP estimates this resolution by scaling the typical cost prediction error of executed plans with a coefficient calibrated on other image-encoder families, and therefore requires no target-task success labels or scene resets. A complementary progress check limits the search when execution realizes little of the predicted progress. Experiments span four world models and two planners on manipulation tasks and recorded real-world navigation queries. Across 12 closed-loop budget tests, RAP uses 29% fewer world-model evaluations per decision on average, with success rates comparable to the default. On Meta-World Reach, RAP improves success by 15.5 percentage points while using 43% of the default model evaluations.",
+    "authors": [
+      "Bo Yan",
+      "Qianhong Zhao",
+      "Peng Wang",
+      "Chen Chen",
+      "Huiyuan Chen",
+      "Song Wang"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37619v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37619v1",
+    "fetched_at": "2026-12-23T15:27:41.937216",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Reinforcement Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221612"
+  },
+  {
+    "id": "2612.37611v1",
+    "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+    "abstract": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 programming languages. We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requirements remain unmet even when agents pass most functional checks. Our iterative pipeline combines automated generation, human review, and execution-based validation. Each task includes an original specification with clarifying context, a purpose-built execution environment, and fine-grained behavioral verifiers that distinguish requirement-level completion from strict task success. We characterize tasks using five dimensions of engineering difficulty and six structural metrics capturing functional scope, dependency structure, and shared constraints. Compared with DeepSWE, DeepSWE-Pro features broader functional scope (8.95 vs. 6.98 units) and greater dependency depth (5.17 vs. 2.98 units). After standardizing for functional scope among tasks with 7-10 units, we find a higher proportion of tasks rated at the highest difficulty level on each of the five dimensions and greater mean coverage by dependency chains of at least four units (73.07% vs. 17.01%). Under a unified agent scaffold, the highest pass@1 among nine frontier models is 49.78%. At comparable scope, all nine models have lower resolution rates on tasks with high algorithmic reasoning demands, but these rates do not consistently decline with dependency depth. Verification outcomes and agent trajectories reveal cases where patches pass checks for individual behaviors yet violate shared constraints when these behaviors interact. We release the benchmark, verifiers, and container images to support reproducible evaluation.",
+    "authors": [
+      "Yuanyi Wang",
+      "Xuhuan Li",
+      "Pengkai Wang",
+      "Yifan Yang",
+      "Botao Yang",
+      "Xijun Xiang",
+      "Congkai Xie",
+      "Fangwei Zuo",
+      "Guanghao Zhu",
+      "Jingwei Shi",
+      "Jingyi Li",
+      "Pengxiang Li",
+      "Qi Zhou",
+      "Songmiao Wang",
+      "Su Lu",
+      "Yanggan Gu",
+      "Yuhang Liu",
+      "Yuyang Cheng",
+      "Zeyu Liu",
+      "Zhen Hu",
+      "Zhen Li",
+      "Zheng Liu",
+      "Zhenquan Yao",
+      "Zhitian Hou",
+      "Jianmin Wu",
+      "Hongxia Yang†"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.SE",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37611v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37611v1",
+    "fetched_at": "2026-12-23T15:27:41.937253",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221619"
+  },
+  {
+    "id": "2612.37610v1",
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "abstract": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching. With a fine-tuned $π_{0.5}$ executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original $π_{0.5}$. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction.",
+    "authors": [
+      "Geyi Fan",
+      "Yuji Wang",
+      "Yi Su",
+      "Tong Zhang",
+      "Shilin Ma",
+      "Mu Lin",
+      "Peilang Zou",
+      "Yansong Tang"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37610v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37610v1",
+    "fetched_at": "2026-12-23T15:27:41.937271",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Financial Agent",
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221630"
+  },
+  {
+    "id": "2612.37372v1",
+    "title": "PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science",
+    "abstract": "Scientific program synthesis requires translating physical descriptions into executable sequences of numerical operations. A substantial part of this process involves resolving implementation choices that are constrained by the physical quantities and computational procedures involved. Here we introduce PANSci, a physics-aware neuro-symbolic framework that combines language-model reasoning with type-directed symbolic search. The language model proposes a program structure and alternative implementations, while symbolic synthesis resolves physically compatible arguments, evaluates candidate programs and provides execution diagnostics for subsequent repair. Across five scientific domains, PANSci more than tripled the fraction of successful runs, from 22% to 68%, while reducing completion-token expenditure per accepted program by 89\\% under a common token budget. Across seven combustion calculations and three language models, PANSci maintained similar aggregate acceptance rates while reducing completion-token expenditure by 71-74% under the tested budgets. Reconstructing the candidate spaces revealed that 14 of 17 unsuccessful searches exhausted all available implementations. Furthermore, in 57% of successful runs involving multiple candidate executions, the first numerical result already satisfied all reference tests. These findings demonstrate that physical constraints and symbolic enumeration can substantially improve the efficiency of scientific program synthesis, even when numerical errors provide little guidance towards a correct implementation.",
+    "authors": [
+      "Vansh Sharma",
+      "Zheng Guo",
+      "Xinyu Wang",
+      "Venkat Raman"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.SC",
+      "cs.AI",
+      "cs.CL",
+      "physics.comp-ph"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37372v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37372v1",
+    "fetched_at": "2026-12-23T15:27:41.937284",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221636"
+  },
+  {
+    "id": "2612.37318v1",
+    "title": "Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve",
+    "abstract": "Agent frameworks increasingly package procedural knowledge as reusable skills that agents select from a library and execute on demand. Yet even a correctly selected skill can be misapplied. A successful retry can reveal when to switch skills or how to apply the same skill more effectively. The final reward alone obscures this distinction. We introduce SPIRE (Skill and Policy Improvement from Recovery Experience), a framework that uses the same recovery experience to revise skills and train the agent's policy. SPIRE records reusable cases, refines skill descriptions after selection errors, and revises instructions to address execution errors. It uses skill labels and verifier feedback to assign credit separately to selection, reflection, and each execution attempt. With Qwen3-4B, SPIRE achieves 95.1% Skill Hit, 92.2% Task Success, and 88.0% Joint Success across four in-distribution task families, along with 35.4% average Task Success on two out-of-distribution benchmarks. In a separate transfer study, the frozen skill and case libraries improve Skill Hit for all seven models tested without further training.",
+    "authors": [
+      "Wenhao Dong",
+      "Huashuo Lei",
+      "Yudi Zhang",
+      "Xiao-Ping Zhang"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37318v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37318v1",
+    "fetched_at": "2026-12-23T15:27:41.937298",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221642"
+  },
+  {
+    "id": "2612.37298v1",
+    "title": "Provenance-Verified Training Signals for Executable Table Reasoning",
+    "abstract": "Executable program generation provides a verifiable approach to table reasoning, where models produce programs whose executions yield final answers. However, existing answer-only supervision verifies only execution outcomes and treats all answer-correct programs equally, even when they rely on different table evidence. We argue that execution correctness alone does not fully characterize a successfully verified program and introduce execution provenance as an additional source of supervision. Based on this idea, we propose \\textbf{Provenance-Grounded Preference (PGP)}, a provenance-aware supervision framework that traces cell-level accesses during program execution and compares them with reference supporting evidence. PGP combines answer correctness with evidence coverage to distinguish programs that would otherwise receive identical training signals. The resulting signal can be directly incorporated into existing optimization paradigms without changing their underlying objectives. Extensive experiments on multiple executable table reasoning datasets demonstrate consistent improvements in answer accuracy and support the empirical value of execution provenance as supervision beyond answer correctness.",
+    "authors": [
+      "Qi Hao",
+      "Mingyu Lu",
+      " Pengyang"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37298v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37298v1",
+    "fetched_at": "2026-12-23T15:27:41.937310",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221647"
+  },
+  {
+    "id": "2612.37228v1",
+    "title": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+    "abstract": "Generative text-to-video synthesis has achieved striking visual realism, yet current models still struggle to ensure that scene geometry supports the requested interaction and that the resulting motion follows physical laws. Faithfully modeling the world requires understanding not only visual appearance, but also object geometry and material properties, physical states and interactions, and the causal dynamics that govern how these states evolve -- knowledge that is difficult to acquire implicitly from even massive collections of video data. We present an agentic framework that addresses these challenges by constructing, validating, and simulating an explicit physical world before synthesizing its appearance. Given a text prompt, our agent constructs a structured and executable scene whose geometry, materials, physical roles, and simulation parameters expose the variables governing the requested event. Simulation then turns these coupled choices into observable consequences, including rigid-body contact, deformation, and fluid motion, enabling a vision-language controller to assess the simulated outcome and revise the scene through validated edits and re-execution. This closed loop progressively aligns the constructed world with the intended event. Once a rollout is accepted, verified geometric priors are rendered from the simulated sequence, supplying aligned depth, contour, and material controls for a pretrained video model. This combines simulated dynamics with generative appearance synthesis without additional model training. Experiments across diverse physical scenarios show improved physical fidelity over direct text-to-video generation and ablated variants.",
+    "authors": [
+      "Ziyi Liu",
+      "Bingrui Gong",
+      "Yizao Tang",
+      "Xuxuan He",
+      "Jingrui Xing",
+      "Baoquan Chen",
+      "Xingyu Ni",
+      "Mengyu Chu"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.AI",
+      "cs.GR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37228v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37228v1",
+    "fetched_at": "2026-12-23T15:27:41.937328",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Reinforcement Learning",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221653"
+  },
+  {
+    "id": "2612.37206v1",
+    "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+    "abstract": "Latent world models can plan directly from image goals, yet their objective remains Markovian and memoryless: it measures only the predicted distance to the goal and keeps no record of what the controller has already tried. When model mismatch, non-convex latent geometry, or multi-branch scale asymmetries prevent a plan from making progress, replanning from nearly the same state minimizes the same cost and reproduces the failed actions, trapping the active controller in a closed-loop limit cycle we call a stall. We propose Execution-Conditioned Planning (ECP), a framework that turns an episode's own execution history into a corrective planning signal. ECP detects stalls by comparing recent latent movement with remaining goal distance. It remembers stalled states to discourage revisits without penalizing the goal, and temporarily increases the weight of unfinished proprioceptive goal components. Inspired by DART and ACT, we pair noisy, interaction-biased training data with sustained planning corrections at inference. ECP adds no learned parameters, acts entirely through the existing action optimizer, and applies to both frozen and online-adapted world models. On PushObj, success rises from 43.7% to 72.3% (+28.6 points) with a frozen ResNet world model, surpassing online-adapting AdaJEPA (69.4%). With AdaJEPA, success reaches 77.7%. On PushT, we achieve 63.7% mean success across six visual shifts, 7.4 points above the strongest baseline. ECP improves Maze navigation without regressions and reduces Rope Chamfer distance by 30.2% with DINO-WM.",
+    "authors": [
+      "Chen Lin",
+      "Hongwei Wang",
+      "Yiyang Tu",
+      "Jiacheng Zhou",
+      "Shuangkang Fang",
+      "Bin Li"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37206v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37206v1",
+    "fetched_at": "2026-12-23T15:27:41.937343",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Reinforcement Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221659"
+  },
+  {
+    "id": "2612.37182v1",
+    "title": "RGBMimic: Direct Humanoid Control from Monocular RGB Video",
+    "abstract": "A single camera could let a performer control a remote humanoid without wearing a motion capture suit. Many systems convert the video into a reference, a sequence of poses for the robot to track. Even when the reference closely matches the performer, the robot can take shorter steps, lose the rhythm, or fall. A missed step may originate in a weight shift several commands earlier. We introduce RGBMimic, a policy that maps monocular video features directly to motor commands and learns from the motion they produce. During training, a differentiable world model predicts 20 steps of closed-loop execution. Errors at foot lift or landing propagate back through the controller to refine earlier commands. In simulation on 451 AIST++ clips with cached features, RGBMimic reduces joint angle error by 10.7% and foot lift error by 47.8% relative to the strongest of nine retrained baselines for each metric. In a matched ablation, world model supervision reduces local body position error from 8.03 to 7.32 cm.",
+    "authors": [
+      "Zejian Kang",
+      "Xiangbo Wang",
+      "Xiangru Huang"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37182v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37182v1",
+    "fetched_at": "2026-12-23T15:27:41.937356",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221665"
+  },
+  {
+    "id": "2612.37106v1",
+    "title": "CatPaw: an agentic system for computational catalysis through graph engineering",
+    "abstract": "Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery, yet translating scientific questions into reliable computational studies still requires substantial expertise and manual coordination. Here we introduce CatPaw, an autonomous multi-agent system for end-to-end computational studies in catalysis. CatPaw integrates 30 scientific and computational tools that support structure modeling, first-principles computation, validation, and analysis. Its hierarchical architecture organizes each study as an executable directed acyclic graph, coordinates dependent calculations through staged validation, and distills prior outcomes, failures, and recovery strategies into reusable memory. To evaluate these capabilities, we introduce CatBench, an expert-curated benchmark comprising 72 tasks spanning structural optimization, electronic characterization, and reaction modeling. Evaluation on CatBench demonstrates that CatPaw consistently outperforms existing agent frameworks across diverse computational tasks in scientific accuracy and task completion. Two case studies in heterogeneous catalysis further assess CatPaw's ability to address scientific questions concerning defect-induced electron localization and surface reaction mechanisms. Together, these capabilities establish CatPaw as a practical agentic infrastructure for augmenting chemists and accelerating reliable catalyst discovery.",
+    "authors": [
+      "Situo Zhang",
+      "Xuanze Lin",
+      "Lu Chen",
+      "Xianyang Zhang",
+      "Zichen Zhu",
+      "Hanqi Li",
+      "Bo Chen",
+      "Xueqing Gong",
+      "Yuqiang Li",
+      "Xin Chen",
+      "Kai Yu"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37106v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37106v1",
+    "fetched_at": "2026-12-23T15:27:41.937378",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221671"
+  },
+  {
+    "id": "2612.37049v1",
+    "title": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+    "abstract": "Mobile agents have largely been developed and evaluated through GUI-only interaction, overlooking command-line interfaces (CLIs) that can improve execution efficiency and support operations beyond GUI actions. To bridge this gap, we introduce MobiCLI, a benchmark for evaluating CLI and hybrid GUI--CLI interaction on mobile devices. We identify five representative mobile scenarios where CLI capabilities are particularly useful: Batch Operations, File Management, Computational Tasks, Data Processing, and System Operations, and construct 122 tasks across 18 applications. We evaluate strong general-purpose models and representative phone-use agents on MobiCLI, with the best model achieving only 55.7% success. Our experiments reveal three key findings. First, CLI access substantially improves both success and efficiency for strong general-purpose models, exposing the limitations of GUI-only interaction. Second, existing phone-use agents generally fail to effectively exploit CLI capabilities. Third, hybrid tasks are substantially harder than CLI tasks, highlighting the challenge of GUI--CLI coordination. To improve hybrid execution, we further introduce MobiMux, a mobile agent framework that combines task verification with continual experience learning. MobiMux improves success rates by up to 16.4 percentage points on general-purpose models and achieves the best overall performance on MobiCLI.",
+    "authors": [
+      "Jiahao Zeng",
+      "Meng Zhang",
+      "Ming Tang",
+      "Mengchen Zhao",
+      "Yuan Wu",
+      "Ningning Ding"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37049v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37049v1",
+    "fetched_at": "2026-12-23T15:27:41.937393",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Financial Agent",
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221677"
+  },
+  {
+    "id": "2612.36903v1",
+    "title": "Beyond Initial Skills: Contrast-Guided Skill Evolution for Robust Learning in LLM Agents",
+    "abstract": "Large language model (LLM) agents can learn continually by accumulating and updating external procedural skills while keeping their model parameters frozen. Existing approaches typically evolve these skills by revising prior skills based on interaction experiences collected from new tasks. However, we find that their learning gains vary substantially with initial skills, even under the same sequence of subsequent training tasks, resulting in unstable or even negative skill evolution. Further analysis shows that initial skills influence both the experiences collected through agent interactions and the subsequent skill updates, causing their effects to persist throughout the evolution process. To enable robust skill evolution beyond initial skills, we propose Skill-CoE, a Contrast-guided skill Evolution framework that explores alternative skill update directions and leverages their complementary strengths for effective updates. Specifically, given the same interaction experience, Skill-CoE constructs two evolution candidates by revising the current skill and reconstructing a new skill, respectively. It then compares their executions on the same tasks using a pairwise preference objective, with the current skill serving as a fixed reference to identify complementary strengths. Guided by these comparisons, Skill-CoE recombines the candidates to incorporate useful new procedures while preserving effective existing experience. Experiments on ALFWorld, AppWorld, ScienceWorld, and SpreadsheetBench show that Skill-CoE consistently achieves stable learning gains across all evaluated initial skills and outperforms existing methods in final test performance. Code is available at https://anonymous.4open.science/r/Skill-CoE-2737.",
+    "authors": [
+      "Yizhong Zhang",
+      "Haotian Zhang",
+      "Ao Yu",
+      "Zhenya Huang",
+      "Qi Liu",
+      "Shijin Wang"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36903v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36903v1",
+    "fetched_at": "2026-12-23T15:27:41.937409",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "LLM",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221683"
+  },
+  {
+    "id": "2612.36899v1",
+    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "abstract": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines. These results suggest that local-cloud collaboration can help desktop agents balance task performance and inference efficiency.",
+    "authors": [
+      " DreamX Team",
+      "Yong Wang",
+      "Xiangxiang Chu",
+      "Ziyu Ma",
+      "Bin He",
+      "Xuecai Hu",
+      "Renda Li",
+      "Yiming Hu",
+      "Hailang Huang",
+      "Fei Wei",
+      "Guangchao Guo",
+      "Zhihao Chen",
+      "Yongjia Yu",
+      "Tongwen Huang"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36899v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36899v1",
+    "fetched_at": "2026-12-23T15:27:41.937432",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221689"
+  },
+  {
+    "id": "2612.36300v1",
+    "title": "Structural Reinforcement Learning for Continuous-Time Mean-Variance Portfolio Selection with Latent Volatility",
+    "abstract": "In continuous-time mean-variance portfolio selection, replacing spot variance with a consistent estimate based on realized variation can shift the limiting root of the martingale equation for policy evaluation. We derive the bias and show how common shocks to wealth and volatility can generate it. Averaging the instruments over a fixed window while retaining one-step value increments removes the asymptotic bias. We bound the difference between feasible and full-state moments for the same window. For a fixed policy with a correctly specified value function, we establish asymptotic normality of the parameter estimator. For policy iteration and leverage-corrected actor-critic learning, we establish local bounds on the joint convergence of the policy and the multiplier for the mean constraint. Simulations show that smoothing the instruments reduces bias in policy evaluation. In rolling out-of-sample tests on seven assets, the structural methods yield higher average annualized Sharpe ratios than constant-volatility benchmarks, both with and without transaction costs.",
+    "authors": [
+      "Ming Cheng",
+      "Zhao Chen",
+      "Christina Dan Wang"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "stat.ML",
+      "math.ST",
+      "stat.ME"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36300v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36300v1",
+    "fetched_at": "2026-12-23T15:27:45.297724",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Reinforcement Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221695"
+  },
+  {
+    "id": "2612.36206v1",
+    "title": "PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models",
+    "abstract": "Vision-language-action (VLA) models have demonstrated strong performance in robotic manipulation, yet the conditions under which a given execution horizon maximises task success are an open research question. The execution horizon sets how many actions the robot takes before incorporating a new observation, resulting in a trade-off between timely corrections at short horizons and coordinated motion with less frequent inference at long horizons. State-of-the-art methods for adapting VLA execution horizons often use visual or motion cue heuristics derived from demonstrations to predict a horizon or trigger replanning during execution. We introduce PlanSpan, a horizon policy trained with reinforcement learning to select how many actions to execute from each sequence proposed by a frozen VLA. We formulate horizon selection as a Semi-Markov decision process in which each decision spans the execution of a selected action prefix. We train a lightweight horizon policy conditioned on the proposed action sequence, visual features and proprioceptive information to select an optimal execution horizon, using a single undiscounted terminal reward. We introduce the Horizon Wager, an analytically solvable task, and prove that a policy optimised for success alone outperforms the best fixed baseline while making fewer queries. Across two VLA backbones on 50 MetaWorld tasks, PlanSpan achieves a 7.9-10.5% higher success rate with 71.4-74.1% fewer VLA calls per episode than the most successful baseline for each backbone. Project page: https://alek5k.github.io/plan_span/",
+    "authors": [
+      "Aleksandar Krnjaic",
+      "Guodong Long",
+      "Dinh Dang Khoa Le",
+      "Dikai Liu"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36206v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36206v1",
+    "fetched_at": "2026-12-23T15:27:48.665707",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221701"
+  },
+  {
+    "id": "2612.36412v1",
+    "title": "SortinoStreet: Evaluating Persistent LLM Traders Against the Tape",
+    "abstract": "LLM agents increasingly act across multiple days, and financial trading makes this temporal dependence concrete: market research becomes executable orders whose consequences persist in account positions and memory. However, existing benchmarks rely on simplified market assumptions, and potential prior knowledge of market outcomes limits what their results reveal, leaving open whether agents can sustain trading under realistic constraints. To address this gap, we introduce SortinoStreet, a unified environment for stock, ETF, and option trading in broker-connected paper-trading and local backtest modes, alongside DayWeave, a reference harness that organizes daily trading routines through agent-maintained memory and skills while preserving model autonomy over research, memory, and execution. To rule out potential prior knowledge of market outcomes, we evaluate leading proprietary and open-weight models strictly on post-release market periods. Across paper-trading and backtest modes, our comprehensive evaluations show that some LLM agents can trade profitably, yet achieving sustained profitability remains challenging. Behavioral analysis across exposure, run-to-run consistency, and decision intervals offers insights into designing autonomous trading agents.",
+    "authors": [
+      "Quanfeng Lu",
+      "Yike Wang",
+      "Shuai Zhong",
+      "Jiayan Guo",
+      "Sijun He",
+      "Ye Luo",
+      "Ping Luo"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36412v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36412v1",
+    "fetched_at": "2026-12-23T15:28:32.442072",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP",
+      "LLM"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-23T15:29:59.221707"
+  }
+]
