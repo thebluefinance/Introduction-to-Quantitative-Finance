@@ -1,0 +1,938 @@
+[
+  {
+    "id": "2612.39489v1",
+    "title": "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers",
+    "abstract": "Unlike constant-function market makers (CFMMs), which quote a fixed curve, proprietary automated market makers (PropAMMs) are on-chain pools repriced by one maker around its fair-value estimate. We study the loss-versus-rebalancing (LVR) of a curve, or of a replenished quote, as half the price's local time integrated against the depth measure. We prove the identity for atomic depth measures and show that, for a Brownian price and a compactly supported holding density, a fixed quote ladder that is never re-centred converges to the curve's LVR as its spacing vanishes. Re-centring at every update turns a PropAMM's LVR into a charge per window rather than a rate. When the quote is centred at fair value, the information lag is $L$ and one informed taker trades at the end of the window, the expected charge net of the half-spread $h$ is the Bachelier strangle $2σ\\sqrt{L}\\,ψ(h/(σ\\sqrt{L}))$. Shorter blocks leave a CFMM's LVR of $σ^2/8$ unchanged and only shift it between fees and arbitrage profit, whereas a shorter information lag lowers the PropAMM's charge. On Ethereum, builder-side ordering supplies the timing condition among a set of sufficient conditions for zero gross LVR: it applies when maker and taker have equal latency and each submits as soon as it receives its information.",
+    "authors": [
+      "Santiago Di Paolo",
+      "Agustín Muñoz González",
+      "Juan Pablo Pinasco"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "q-fin.TR",
+      "cs.CE",
+      "math.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39489v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39489v1",
+    "fetched_at": "2026-12-24T15:20:33.881759",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Market Microstructure"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874753"
+  },
+  {
+    "id": "2612.39081v1",
+    "title": "Periodic Performance Evaluation, Rebalancing Costs, and Fund Risk Taking",
+    "abstract": "Periodic benchmark-based evaluation can induce fund managers to shift risk, while costly portfolio adjustment links investment decisions across evaluation periods. We study an infinite-horizon portfolio choice problem with nonconcave periodic rewards, portfolio bounds, superlinear rebalancing costs, performance-induced liquidation, and voluntary exit. Because the end-of-period portfolio weight is inherited across evaluation dates, the continuation value is an endogenous function of the carried-over weight rather than a scalar. We prove existence and uniqueness via a constrained viscosity characterization that accommodates degenerate liquidation boundaries without requiring boundary continuity. Near an evaluation date, managers either pre-position toward their preferred next-period starting weights or, under the baseline exit contract when the expected exit penalty grows over time, resign early, so managers with identical performance can make opposite decisions solely from their inherited weights. Numerically, rebalancing costs curb risk shifting when the fund underperforms, whereas portfolio inheritance pulls target exposure toward the next-period starting weight when the fund is ahead, reversing the effect of a higher performance hurdle even after moderate gains. Finally, more generous resignation contracts raise managerial value yet reshape the exit region nonmonotonically, shrinking distressed exit near liquidation while opening a gain-lock-in region above the benchmark.",
+    "authors": [
+      "Shijie Bao",
+      "Xiaofei Shi",
+      "Chen Yang"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "q-fin.PM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39081v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39081v1",
+    "fetched_at": "2026-12-24T15:20:33.881790",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Portfolio Optimization",
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874779"
+  },
+  {
+    "id": "2612.39067v1",
+    "title": "Distance to Drift for Financial Boundary Monitoring",
+    "abstract": "Effective financial monitoring should not only identify when a boundary is crossed, but also assess how close a series is to that boundary and how likely it is to reach it. To address this problem, we introduce the Distance to Drift, which connects the volatility-scaled distance of a series from its review boundary with crossing probabilities, the time to crossing and monitoring priorities. The approach combines a Brownian benchmark that provides analytical first-passage approximations with an adaptive boundary calibration procedure that uses rolling quantiles of past largest departures to control crossing frequencies. Using 150 financial series, including stock prices, exchange rates, cryptocurrencies and market indicators, we show that the adaptively calibrated boundaries are crossed between 0.85 and 1.19 times as often as targeted, whereas boundaries based on the normal distribution are crossed up to three times as often. Further, we investigate whether the analytical crossing probabilities carry information beyond the observed crossing rate. In all sixteen sample-horizon combinations, they outperform a constant forecast equal to that rate. In several samples, a monotone recalibration based on past crossings further improves the level of the probabilities. The Distance to Drift also ranks series by crossing risk better than their relative proximity to the boundary in all sixteen comparisons. Overall, the study provides a single framework to calibrate review boundaries, forecast crossing probabilities and times, and prioritise series for review before a boundary is reached.",
+    "authors": [
+      "Abdullah Karasan",
+      "Gerhard-Wilhelm Weber"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "q-fin.RM",
+      "stat.ML"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39067v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39067v1",
+    "fetched_at": "2026-12-24T15:20:33.881810",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Risk Management",
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874792"
+  },
+  {
+    "id": "2612.38058v1",
+    "title": "Online portfolio selection with regret $O(d \\log T)$ in memory and time per round independent of $T$",
+    "abstract": "In online portfolio selection with $d$ assets and $T$ rounds, Cover's universal portfolio attains the regret $O(d \\log T)$ against the best constantly rebalanced portfolio, for arbitrary returns, and this order is optimal. In the algorithms known to attain it for arbitrary returns, the memory and the cost of a round grow with the number of rounds. We describe an algorithm whose regret is at most $(200 d + 9(d-1)) \\log T$ plus a term that does not depend on $T$, for every sequence of returns and every $T \\geq 2$, which does not need to know $T$, and whose memory and number of arithmetic operations per round are bounded by polynomials in $d$, whatever $T$. The algorithm replaces the loss of each past round by a convex function that is quadratic below a threshold and logarithmic above it, merges the rounds of small leverage into a matrix, keeps a bounded number of the other rounds individually, discounts the merged part by soft restarts, and moves by twelve steps of a scaled gradient iteration instead of solving a minimization problem. The main theorem has been checked with the proof assistant Lean 4, the memory and the operations being counted on a machine with real registers that runs one program and never divides by zero: at most $10^{20} (d-1)^{14}$ instructions and comparisons in a round, at most $2.5 \\cdot 10^{14} (d-1)^{10}$ on average, and at most $7 \\cdot 10^{6} (d-1)^{5}$ registers. These constants are very large; the statement is about orders of growth. Two variants keep this regret bound, checked in Lean with their numbers of rounds kept: one keeps at most $57\\,000\\,(d-1)^2$ rounds, the other a round only if an asset beat the portfolio played by more than $25\\,\\%$ in it. The first takes $O(d^5)$ operations per round. A simpler algorithm, with $d^2 + 2d$ numbers in memory and $O(d^3)$ operations per round, has regret $O(d^2 \\log T)$. The Lean development accompanies the paper.",
+    "authors": [
+      "Vincent Jouanne",
+      "Maria Laura Santoni",
+      "Matthew L. Scullin"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.38058v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.38058v1",
+    "fetched_at": "2026-12-24T15:20:33.881828",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874803"
+  },
+  {
+    "id": "2612.37911v1",
+    "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+    "abstract": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+    "authors": [
+      "Ni Ma",
+      "Chen-Tse Tsai",
+      "Yeu-Chern Harn",
+      "Chirag Gupta",
+      "Prabhanjan Kambadur",
+      "Ioana Baldini",
+      "David Rosenberg",
+      "Camilo Ortiz"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.AI",
+      "cs.MA",
+      "q-fin.CP",
+      "q-fin.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37911v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37911v1",
+    "fetched_at": "2026-12-24T15:20:33.881853",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Options",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874814"
+  },
+  {
+    "id": "2612.39317v1",
+    "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+    "abstract": "Corporate credit assessment informs lending and investment decisions. Strong performance on individual financial tasks does not establish whether models can form and justify credit judgments across business environments. We introduce DeepCreditBench, a benchmark grounded in corporate credit practice. Its TriCredit framework organizes three complementary tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit report generation. The benchmark contains 84,305 training and test instances across 30 economies, 11 industries, and three macroeconomic regimes. Industry-appropriate features and explicit transfer scenarios connect the tasks to credit practice. We assess default judgments against observed events and compare probability of default (PD) estimates and ratings with model-based references from the Credit Research Initiative at the National University of Singapore (NUS-CRI). We evaluate five supervised machine learning baselines and ten large language models (LLMs), with zero-shot prompting for the main LLM evaluation. Zero-shot LLMs achieve ROC-AUCs of 0.755-0.804 on balanced default prediction tests, yet seven of ten detect fewer than a quarter of defaults at a 0.5 threshold. Transfer performance varies with the target environment and the availability of local training labels. In credit reports, the best exact agreement with NUS-CRI letter grades is 35.71%, compared with 27.00% for a constant BBB prediction. For rating migration, no model beats a constant downgrade prediction on this default-enriched sample. Predicted PDs often diverge from the reference values. These findings motivate evaluating quantitative credit judgments and their supporting explanations through complementary tasks. The data and code will be made publicly available.",
+    "authors": [
+      "Xiangyu Li",
+      "Shuping Li",
+      "Xuan Yao",
+      "Xiaoni Wang",
+      "Yuxuan Tan",
+      "Yi Zhou",
+      "Xiaoluan Liu",
+      "Kelvin J. L. Koa",
+      "Fengbin Zhu",
+      "Ke-Wei Huang"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "q-fin.RM",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39317v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39317v1",
+    "fetched_at": "2026-12-24T15:20:33.882013",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Risk Management",
+      "NLP",
+      "Benchmark"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874825"
+  },
+  {
+    "id": "2612.36566v1",
+    "title": "Refining vulnerability assessment in flood catastrophe models with deep distributional regression",
+    "abstract": "In flood catastrophe models, risk is typically analysed through hazard, exposure, vulnerability, and financial loss modules. While hazard and exposure components have become increasingly sophisticated, vulnerability is still commonly represented by simple monotone depth-damage or fragility curves. However, recent studies on large scale US NFIP claims have provided indications that insured flood damage can remain highly variable even at similar inundation depths, contravening the assumptions embedded in the aforementioned approaches.   In this paper, we extend existing statistical and deep distributional regression approaches to property-level flood vulnerability to involve, not only reported inundation depth, but also other explanatory variables such as property, regulatory, and spatial covariates. Our modelling approach is more accurate, and it produces richer outputs such as depth-damage densities, multivariate fragility surfaces, and quantile profiles, all within a flexible distributional framework. Familiar vulnerability summaries that are comparable to traditional methods are easily recovered. Our results indicate that the proposed framework can better represent aleatoric uncertainty and underlying probabilistic properties of insured flood damage, while preserving the standard structure of CAT-model vulnerability analysis.",
+    "authors": [
+      "Benjamin Avanzi",
+      "Zherui Li",
+      "Greg Taylor",
+      "Bernard Wong"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "stat.AP",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.36566v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.36566v1",
+    "fetched_at": "2026-12-24T15:20:33.882032",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Risk Management"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874834"
+  },
+  {
+    "id": "2612.30107v2",
+    "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+    "abstract": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model. The reference loss has a bounded $p$th moment, with $1<p<2$, while differences between candidate and reference losses on the same input have uniformly bounded $L^r$ norms, with $2\\le r\\le\\infty$. Over this class with fixed moment bounds, we establish matching minimax rates for expected simple regret, defined as the expected ES gap between the selected candidate and the best candidate. The rates are $\\sqrt{\\log K/n}$ under synchronized evaluation and $(\\log K/n)^{γ(p,r)}$ under independent evaluation, where $γ(p,r)=p(1-1/r)/(p+2-2p/r)<1/2$. The slower minimax rate under independent sampling persists with bounded loss differences, even when the reference distribution and all population quantiles at the ES level are known. In controlled experiments, we compare how many evaluations are needed to select the best model with the same accuracy. As models become closer in tail risk, this number grows faster with independent samples than with shared inputs. On held-out medical claims, synchronization raises correct-selection probability from $0.144$ to $0.831$ at equal cost. We also find gains on language model benchmarks and in selecting SPX option hedges. These results guide evaluation design: coordinating inputs across models can reduce the budget needed to achieve a given expected ES gap from the best candidate.",
+    "authors": [
+      "Tenghan Zhong"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "math.ST",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.30107v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.30107v2",
+    "fetched_at": "2026-12-24T15:20:33.882538",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Risk Management",
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874858"
+  },
+  {
+    "id": "2612.39729v1",
+    "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+    "abstract": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchronization, and placement. Existing solutions lack visibility into cross-chiplet interactions, overlook physical resource boundaries, or fail to isolate shared resources.   In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical link asymmetry, and insufficient die-level isolation. Based on these findings, we propose three design guidelines for chiplet-aware LLM serving: selecting resource-efficient transports according to physical datapaths, coordinating execution through hardware-aware queue placement and synchronization management, and respecting physical resource boundaries through topology-aware placement and die-level partitioning. We build a chiplet-aware serving system atop vLLM and evaluate disaggregated prefill-decode serving across four LLMs ranging from 30B to 671B parameters on an eight-GPU MI300X server. Our prototype achieves up to 5.08x the throughput and 16.3x lower tail latency of colocated serving, while eliminating observed runtime crashes under tensor-parallel serving.",
+    "authors": [
+      "Chihan Cui",
+      "Yang Zhou",
+      "Ming Liu"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.DC",
+      "cs.AR",
+      "cs.LG",
+      "cs.OS"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39729v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39729v1",
+    "fetched_at": "2026-12-24T15:20:47.273483",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "LLM"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874869"
+  },
+  {
+    "id": "2612.39027v1",
+    "title": "SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection",
+    "abstract": "Given millions of invoices flagged daily by enterprise anomaly detectors, how can we reliably separate genuine errors from benign anomalies without drowning human investigators, when a single missed error can cost millions and vendor-specific retraining is infeasible? We present SimGuard, a context-aware error-detection framework built on two ideas: asymmetric temperature decoupling in the InfoNCE loss, which prevents feature suppression on heterogeneous tabular data, and a curriculum over the denominator temperature $τ_{\\mathrm{denom}}$ and corruption rate $p_{\\mathrm{corr}}$ that sharpens hard-negative discrimination without losing rare-error sensitivity. At inference, SimGuard retrieves the k most similar historical cases within a vendor partition and filters anomalies that match known benign patterns via a similarity-weighted vote over investigator-verified labels. SimGuard operates as a post-hoc filtering layer downstream of foundation-model classifiers such as TabPFN (Hollmann et al., 2025), whose high recall (0.92) generates excessive false positives that domain-specific filtering must resolve. On enterprise-scale invoice datasets SimGuard reduces flagged anomalies by 15% while keeping recall loss below 1%; paired with TabPFN on public fraud benchmarks it achieves Santander F1 of 0.53 (vs. TabPFN alone 0.51) and Credit Card Fraud F1 of 0.77 to 0.78 (vs. 0.73) at volume reductions of 9.4% to 31.0%. Each SimGuard prediction comes with its retrieved neighbors as case-level explanations, and the system absorbs new error patterns by adding investigator-labeled cases to the repository, with no retraining required (full results in App. D).",
+    "authors": [
+      "Amir Raza",
+      "Mayank Jauhari",
+      "Vikash Sharma",
+      "Vipul Joshi",
+      "Boris N Oreshkin",
+      "Anurag Tripathi"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39027v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39027v1",
+    "fetched_at": "2026-12-24T15:20:47.273515",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874885"
+  },
+  {
+    "id": "2612.38225v1",
+    "title": "Capabilities of Gemini 4 in Medicine",
+    "abstract": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operation. We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software. Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort. Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5's accuracy at 6.1-fold lower cost. Gemini 4 sustained deep multi-turn tool use, avoided unwarranted refusals on acute emergency cases, and gained further accuracy with multi-agent verification, code execution, and medical literature. Six partner case studies spanning target discovery, clinical genomics, wet-lab drug design, hospital EHR review, outpatient prescribing, and preventive care showed both the promise and risks of frontier AI in practice: Gemini 4 accelerated research and clinical analysis while surfacing upstream data anomalies, prescribing errors, and safety contradictions, yet post-run audits identified factual and planning gaps underscoring the need for source verification and clinician oversight. Together, these findings mark a foundational step toward abundant, trustworthy medical intelligence across discovery, clinical practice, and care delivery.",
+    "authors": [
+      "Samuel Schmidgall",
+      "Valentin Liévin",
+      "Lin Yang",
+      "Ningren Han",
+      "Anil Palepu",
+      "Wei-Hung Weng",
+      "Debanshu Das",
+      "Feng Li",
+      "Jun Cheng",
+      "Mike Schaekermann",
+      "Jihyeon Lee",
+      "Po-Hsuan Cameron Chen",
+      "Yongshuo Zong",
+      "Ellery Wulczyn",
+      "Ines Mezerreg",
+      "Theo Guidroz",
+      "Théo Moutakanni",
+      "Ulysse Marteau-Ferey",
+      "Charlotte Caucheteux",
+      "Antonin Dauvin",
+      "Maxime Kayser",
+      "Min Woo Sun",
+      "Alex Bijamov",
+      "Alex Castro-Ros",
+      "Flavien Prost",
+      "James Atwood",
+      "Tim Strother",
+      "Alvin Rajkomar",
+      "Andrew Marshall",
+      "Thi Avrahami",
+      "Kate Olszewska",
+      "Iñaki Iturrate",
+      "Dillon Obika",
+      "Yun Liu",
+      "Cheng-Chun Lee",
+      "Beltrán Labrador",
+      "Abbi Ward",
+      "Anca Stefanoiu",
+      "Lu Yang",
+      "Divy Thakkar",
+      "Pablo Duque",
+      "Patrick Siegler",
+      "Supriya Vijay",
+      "Jonathan Krause",
+      "Jeremy Lai",
+      "Bhawesh Kumar",
+      "Qinghan Xue",
+      "Jimmy Hu",
+      "Jonas Kemp",
+      "Pavlos Kollias",
+      "Christopher Semturs",
+      "Peggy Bui",
+      "Jay Hartford",
+      "Justin Chen",
+      "Nichole Young-Lin",
+      "Dave Steiner",
+      "Julian Acosta",
+      "Nnamdi Ezeanochie",
+      "Lily Sooklal",
+      "Nina Gonzalez",
+      "Hannah Lawrence",
+      "Xin Liu",
+      "Daniel McDuff",
+      "Samuel Jacob Margolis",
+      "Shriya G. Reddy",
+      "Bruna Gomes",
+      "Euan A. Ashley",
+      "Daniel McKinnon",
+      "Lynn Feng",
+      "Felix Richter",
+      "Jake A. Kleinmahon",
+      "Arya S. Rao",
+      "Yasha Ektefaie",
+      "Kenneth B. Hsu",
+      "Pardis C. Sabeti",
+      "Dhyey Mavani",
+      "Chaitanya Asawa",
+      "Abhinav Lal",
+      "Akhilesh Gandhi",
+      "Shashank ND",
+      "Jayanth S. Pratap",
+      "Jeffrey K. Jopling",
+      "Seth S. Martin",
+      "Aleksandra Faust",
+      "David Racz",
+      "Jacqueline Shreibati",
+      "Heather Cole-Lewis",
+      "Megan Jones Bell",
+      "Dale R. Webster",
+      "Katherine Chou",
+      "Saurabh Tiwary",
+      "Raia Hadsell",
+      "Joëlle Barral",
+      "Srini Narayanan",
+      "Avinatan Hassidim",
+      "Yossi Matias",
+      "Benoit Schillings",
+      "Heng-Tze Cheng",
+      "David Thacker",
+      "Shwetak Patel",
+      "Michael Howell",
+      "James Manyika",
+      "Pushmeet Kohli",
+      "Vivek Natarajan",
+      "Meet Shah",
+      "Tao Tu"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.38225v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.38225v1",
+    "fetched_at": "2026-12-24T15:20:47.273671",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874893"
+  },
+  {
+    "id": "2612.37994v1",
+    "title": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning",
+    "abstract": "Thermoacoustic instability poses a major challenge to the reliable operation of combustion systems, yet many existing prediction approaches rely on system-specific training data and therefore require retraining or calibration when applied to new configurations. Here, we present two frameworks for instability prediction, both based on phase-space reconstruction of scalar pressure measurements, and evaluate them on two distinct experimental setups: an annular combustor fueled with a hydrogen-methane blend exhibiting isolated instability episodes, and a small-scale methane-air combustor exhibiting rapidly recurring instability events. A cluster-based anomaly detection framework serves as a data-driven baseline by computing a probabilistic atlas of the system attractor directly from experimental data. A convolutional neural network trained on synthetic data consisting of 766 labeled recurrence matrices generated from a reduced-order model is evaluated zero-shot on both configurations. On the annular combustor, the deep learning approach achieves a mean warning time of 11.1 seconds, compared to 7.8 seconds for the cluster-based baseline on the same holdout set. On the small-scale combustor, the deep learning approach yields a mean warning time of 1.692 seconds, compared to 0.119 seconds for the baseline. The results indicate that recurrence structure encodes precursor patterns that remain informative across synthetic and experimental combustor dynamics, supporting zero-shot instability prediction without combustor-specific retraining.",
+    "authors": [
+      "Rahul Agarwal",
+      "Mustafa A. Mohamad"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.CE",
+      "cs.LG",
+      "physics.flu-dyn"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37994v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37994v1",
+    "fetched_at": "2026-12-24T15:20:47.273686",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874903"
+  },
+  {
+    "id": "2612.38447v1",
+    "title": "Anomaly Detection in Industrial Settings: Are Autoencoders Still Enough?",
+    "abstract": "Anomaly detection is a rapidly growing field, and Autoencoders have become a widely adopted method for identifying anomalous samples through the use of a threshold on the reconstruction error. In this study, we introduce a novel extension of Convolutional Autoencoders to address the challenge of handling datasets with multiple categories, such as the MVTec AD dataset containing industrial products. Previous solutions for this benchmark have utilized separate models for different sub-categories, like objects and textures. Our approach instead utilizes a single model, trained on all classes simultaneously, with the incorporation of denoising and contractive strategies to improve anomaly detection performance. Additionally, a classification module is integrated on the latent space to determine the optimal threshold for each class, resulting in a significant improvement of over 1.5 times compared to the baseline model.",
+    "authors": [
+      "Dennis Rotondi",
+      "Leonardo Lavalle"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.38447v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.38447v1",
+    "fetched_at": "2026-12-24T15:20:47.273702",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874911"
+  },
+  {
+    "id": "2612.39723v1",
+    "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+    "abstract": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training. On unseen Wikipedia relations, Marlin raises conditioned composability to 83.0%, increases $e_1$-masked real-entity swap sensitivity, and lowers WikiText-2 perplexity. On short prompts on an H100 GPU, four-slot decoding runs 6.3 to 7.0x faster than fixed 24-token CoT. We also document limits on GSM8K, CRUXEval, low-data Greek, sparse SOCRATES coverage, and unmasked Wikipedia swaps. Once equipped with manifold-aligned recurrent KV memory, pretrained looped Transformers execute multi-hop reasoning without explicit CoT.",
+    "authors": [
+      "Konstantinos Sarantinos",
+      "Gregory Sarantinos"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39723v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39723v1",
+    "fetched_at": "2026-12-24T15:21:17.782508",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "NLP",
+      "Reinforcement Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874920"
+  },
+  {
+    "id": "2612.39703v1",
+    "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+    "abstract": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliarity with the codebase: invalid API calls on unexecuted paths. We present EditRL, which adapts coding agents to proprietary code through agentic RL on tasks mined from real developer-agent sessions. For each task, we synthesize a test and verify through execution that it fails before the reference edit and passes afterward. Our reward requires an edit to pass both a static check, the codebase's type checker, and a dynamic check, the synthesized test. The two signals are complementary: the static check detects invalid API uses even on unexecuted paths, while the dynamic check evaluates the intended behavior but only on the paths it exercises. Either alone can therefore reward an incorrect edit. On held-out editing tasks from a large industrial monorepo, EditRL raises the share of edits that pass both checks from 71.7% to 85.4%, 8.9 points above Muse Spark 1.3, while using fewer tokens. The gains over the starting model grow with edit size, reaching 17.4 points on the largest edits. Ablations show that each signal alone improves primarily the check it rewards. Combining them yields roughly twice the pass@1 gain of static feedback alone and four times that of execution feedback alone.",
+    "authors": [
+      "Vijayaraghavan Murali",
+      "Shubham Ugare",
+      "Pengcheng Yin",
+      "Satish Chandra"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.SE",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39703v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39703v1",
+    "fetched_at": "2026-12-24T15:21:17.782526",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Reinforcement Learning",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874928"
+  },
+  {
+    "id": "2612.39625v1",
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+    "authors": [
+      " Venus Team",
+      "Weizhi Chen",
+      "Sunhao Dai",
+      "Yong Deng",
+      "Jigang Ding",
+      "Changlong Gao",
+      "Xuanang Gao",
+      "Zhangxuan Gu",
+      "Yuan Guo",
+      "Weitong Huang",
+      "Jianrong Jiang",
+      "Runze Li",
+      "Changle Qu",
+      "Shuheng Shen",
+      "Xinyan Shi",
+      "Minghao Tang",
+      "Qiao Tong",
+      "Guoqing Wang",
+      "Wei Wang",
+      "Xiaofeng Wu",
+      "Hexiong Yang",
+      "Changshuo Zhang",
+      "Yunzhu Zhang",
+      "Beitong Zhou",
+      "Jing Zhou",
+      "Shiwen Cui",
+      "Xinhao Deng",
+      "Xiaohu Du",
+      "Yanrui Du",
+      "Yue Fang",
+      "Zichun Guo",
+      "Chunya Liu",
+      "Yuxuan Liu",
+      "Jianan Ma",
+      "Hongliang Mao",
+      "Yuqi Qing",
+      "Shuo Shao",
+      "Wujun Shi",
+      "Yuhao Sun",
+      "Qiwen Wang",
+      "Ming Wen",
+      "Jialin Wu",
+      "Zhuoer Xu",
+      "Zihan Yan",
+      "Kun Yang",
+      "Sibo Yi",
+      "Shenglin Yin",
+      "Yitong Zhang",
+      "Zhe Zhao",
+      "Jinzhen Lin",
+      "Nanjun Yu",
+      "Wenliang Zeng",
+      "Lianrun Zhang",
+      "Changhua Meng",
+      "Weiqiang Wang"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39625v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39625v1",
+    "fetched_at": "2026-12-24T15:21:17.782613",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "NLP",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874937"
+  },
+  {
+    "id": "2612.39594v1",
+    "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+    "abstract": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness ($W_{\\max}$), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing $W_{\\max}$ yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight $W_{\\max}$ settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by $1.80$--$2.15\\times$, reduces 300-step wall-clock time by $1.70$--$2.11\\times$, and accelerates time to target AIME accuracy by $1.47$--$2.24\\times$ at comparable or higher final accuracy, with staleness near 2--3 on the rollout-bound side of the balance point. Across all 59 runs, all eight collapses occur under train-bound allocations above staleness 15. Sample-level loss maintains stability at higher staleness than token-level loss, and train--rollout log-probability mismatch normalized by each run's early-step mean anticipates all eight observed collapses before training reward declines. Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness. We recommend balancing the node ratio first, then setting $W_{\\max}$ as an upper bound on staleness.",
+    "authors": [
+      "Kazuki Fujii",
+      "Hayate Iso",
+      "Yueying Li",
+      "Pavani Majety",
+      "Pantea Zardoshti",
+      "Zichao Yue",
+      "Shreya Gupta",
+      "Rahul Raman",
+      "Akash Mehra",
+      "Parth Mannan",
+      "Terry Kong",
+      "Jon Barker",
+      "Vitaly Kurin",
+      "Jorge Albericio Latorre",
+      "Preyesh Dalmia",
+      "Jonathan Raiman",
+      "Saurabh Mishra",
+      "Ashwath Aithal",
+      "Mohammad Shoeybi",
+      "Bita Darvish Rouhani"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.LG",
+      "cs.DC"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39594v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39594v1",
+    "fetched_at": "2026-12-24T15:21:17.782653",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning",
+      "Reinforcement Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874945"
+  },
+  {
+    "id": "2612.39582v1",
+    "title": "Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks",
+    "abstract": "A world action model (WAM) predicts how a scene will evolve together with the actions of the robot, and this prediction makes every decision expensive. The cost is uniform, whereas the need for prediction is not: a WAM computes as much for a situation that it has handled many times as for a situation that is new. Existing accelerations shorten the computation inside the WAM or learn a switch that skips its prediction, so that the fast path remains a part of the WAM and the switch often requires environment rollouts. We propose Intuit-WAM, which places an intuition memory in front of a frozen WAM. The intuition memory is a small parametric ensemble that proposes an action chunk in one forward pass and reports three quantities about its own proposal: the tolerance of the task, its ignorance, and its ambiguity. A feeling-of-knowing gate compares these quantities before any WAM computation and selects one of three regimes. The intuition regime executes the proposal without calling the WAM, the fusion regime runs a single refinement pass of the WAM from the proposal and fuses the two component by component, and the prediction regime hands the decision to the predictive mode of the WAM. The gate is calibrated on held-out demonstrations alone, without rollouts and without reinforcement learning. Experiments on LIBERO and LIBERO-Plus show that the intuition regime attains 99.4% success on LIBERO-Spatial with no WAM call where the public Fast-WAM attains 98.0%, that the three regimes raise the success on perturbed scenes of LIBERO-Plus from 49.5% for the memory alone to 86.7% while 44% of the decisions avoid the full computation of the WAM, and that Intuit-WAM raises the success of a compact WAM on six settings by 4.2 to 18.8 points with 0.2 to 0.3 denoising passes per decision instead of 16.",
+    "authors": [
+      "Haoyi Zhang"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39582v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39582v1",
+    "fetched_at": "2026-12-24T15:21:17.782667",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Reinforcement Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874954"
+  },
+  {
+    "id": "2612.39450v1",
+    "title": "FPDou: Mastering DouDizhu with Fictitious Play",
+    "abstract": "DouDizhu is a challenging three-player imperfect-information game involving competition and cooperation. While existing reinforcement learning (RL) methods have achieved strong performance, they typically rely on heuristic designs that overlook the non-stationary nature of three-player simultaneous learning, which fundamentally hinders best-response convergence. To address this, we introduce FPDou, a principled self-play algorithm that draws inspiration from Generalized Weakened Fictitious Play (GWFP) and adapts it for practical deep reinforcement learning. First, to align with the two-player zero-sum assumption of standard fictitious play, we treat the two Peasants as a unified player during training, introducing a regularization term to bridge the gap between perfect training and imperfect execution. Second, leveraging the primitive equivalent form of GWFP, we design an efficient single-step update rule that consolidates the average and best-response strategies, eliminating the need to train two separate networks. Third, FPDou employs an alternating on-policy/off-policy schedule to strictly preserve stationarity for $ε$-best-response learning while maximizing data efficiency. By grounding algorithmic choices in game-theoretic principles rather than heuristic scaling, FPDou achieves remarkable efficiency: using a model $3\\times$ smaller and without handcrafted features, it outperforms state-of-the-art agents (DouZero and PerfectDou) in both win rate and score, and ranks first among 452 bots on the Botzone platform.",
+    "authors": [
+      "Hongming Zhang",
+      "Fengshuo Bai",
+      "Sijia Cui",
+      "Jun Jin",
+      "Bo Xu",
+      "Martin Müller",
+      "Chao Gao"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39450v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39450v1",
+    "fetched_at": "2026-12-24T15:21:17.782688",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874967"
+  },
+  {
+    "id": "2612.39379v1",
+    "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+    "abstract": "Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-specialized LLM agents select from grounded candidates and encode their choices, alternatives, evidence, and unresolved dependencies as decision contracts. A Cross-Domain Coordinator first provides global planning guidance and then reconciles these contracts into a joint contract under explicit authority constraints. The joint contract bounds downstream city-day composition and solver-assisted temporal-spatial scheduling, while deterministic controls validate decisions before execution and verify the materialized itinerary afterward. Detected violations are routed to the responsible decision scope for bounded revision and re-execution. The framework achieves Final Pass Rates of 74.40% on TravelPlanner and 59.44% on ChinaTravel. Ablations show that cross-domain coordination is critical for coupled multi-city decisions, whereas specialist LLM reasoning is most beneficial for semantically rich city-day planning.",
+    "authors": [
+      "Yaoxin Wu",
+      "Yue Yu",
+      "Hexiang Li",
+      "Jie Gao",
+      "Yingqian Zhang",
+      "Zhiyuan Liu"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.AI",
+      "cs.MA"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39379v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39379v1",
+    "fetched_at": "2026-12-24T15:21:17.782710",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "LLM",
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874975"
+  },
+  {
+    "id": "2612.39371v1",
+    "title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
+    "abstract": "Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing interpretable decision evidence for edge deployment, yet existing deep models typically learn latent representations from facial images, incurring substantial resource overhead and offering limited process-level interpretability. In this paper, we propose M2E, a lightweight MER framework that encodes compensated facial dynamics as a compact, semantically explicit 12-dimensional regional representation. M2E suppresses head-motion interference, transforms compensated onset-apex optical flow into FACS-guided regional features, and employs an RBF-SVM with class weighting for efficient and interpretable classification. Under the MEGC2019 Composite Database Evaluation protocol, the lightweight anchor-based configuration achieves 76.94% UF1 and 79.99% UAR on the 3DB dataset, outperforming LAENet, the most lightweight existing baseline, by 1.26 and 5.94 percentage points, respectively, with lower computational overhead. When equipped with MEFlowNet, a more computationally intensive learning-based optical-flow compensation network executed on a GPU, M2E further achieves 79.80% UF1 and 83.20% UAR on the 3DB dataset and matches or surpasses high-capacity expert models on several benchmark metrics. Raspberry Pi experiments, ablation studies, and SHAP analyses further demonstrate its edge applicability, component effectiveness, and process-level interpretability, while evaluations on MMEW and CK+ show its cross-dataset and cross-domain generalization. Code and data are available at https://github.com/zhangminghui2004/M2E.",
+    "authors": [
+      "Jing He",
+      "Minghui Zhang",
+      "Tingting Li",
+      "Ruiyao Lu",
+      "Junyi Lin",
+      "Shaowen Yao",
+      "Renyang Liu"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.CV",
+      "cs.HC",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39371v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39371v1",
+    "fetched_at": "2026-12-24T15:21:17.782744",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874984"
+  },
+  {
+    "id": "2612.39353v1",
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "abstract": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks. We validate \\texttt{Multivac-RSI} across multimodal channels (text, image, video, and audio) and heterogeneous devices (CPUs, GPUs, KVM desktops, containers, and 3D simulators). Experiments spanning scientific discovery, computer use, embodied manipulation, and network optimization demonstrate both live self-adjustment of evolutionary algorithms and seamless integration of diverse scenarios.",
+    "authors": [
+      "Guanxu Chen",
+      "Qihao Lin",
+      "Jingyi Yang",
+      "Xiaoya Lu",
+      "Xuhao Hu",
+      "Bo Zhang",
+      "Xia Hu",
+      "Zhuan Shi",
+      "Jing Shao"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39353v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39353v1",
+    "fetched_at": "2026-12-24T15:21:17.782768",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.874993"
+  },
+  {
+    "id": "2612.39292v1",
+    "title": "Strategic Planning for Full Clearances in Chinese Eight-Ball Billiards",
+    "abstract": "Clearing a billiard table requires both accurate shot execution and careful planning of ball order and cue-ball positioning. In Chinese Eight-Ball (Heyball), players can pocket the balls in their assigned group in any order, and the easiest shot is not necessarily the best choice for completing a clearance. Moreover, even when the intended ball is successfully pocketed, small execution errors may alter the final cue-ball position and affect subsequent shot selection. We present a decision support system for full-clearance planning in Heyball and establish a mathematical framework incorporating shot difficulty assessment, shot recommendation, execution uncertainty modelling and clearance strategy scoring. The system employs physics-based simulation to predict possible cue-ball positions and evaluates the corresponding continuations using a weighted scoring method. To reduce computational cost, we employ rolling-horizon search, search tree pruning and parallel computation. On a simulated 16-ball layout, four-shot look-ahead achieved a clearance strategy score of 97.07 points and reduced search time by 9.50% compared with three-shot look-ahead. A case study further demonstrates that a difference of only 5.08 mm in cue-ball position can alter subsequent pocket selections and ball order.",
+    "authors": [
+      "Dehan Yuan",
+      "Yixuan Li",
+      "Lifan Mei"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39292v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39292v1",
+    "fetched_at": "2026-12-24T15:21:17.782784",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.875000"
+  },
+  {
+    "id": "2612.39266v1",
+    "title": "Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
+    "abstract": "Editing a photo from a written instruction with Qwen-Image-Edit-2511 takes about 80s on one A800 GPU. Four families of training-free methods reduce this computation: fewer steps, caching, fewer guidance branches and fewer tokens. A speedup over the full sampler alone, however, does not show whether a method improves on simply taking fewer steps at the same latency. We compare these methods with the original sampler at fewer steps and similar measured latency on Qwen-Image-Edit-2511 and FLUX.2-klein-base-9B. We repeat a subset of the comparisons on Qwen-Image-2.1 and FLUX 3 Image Klein. On the two main models, retaining about a quarter of the steps gives a roughly 4x speedup. The overall score of the automatic judge EditScore still meets the prespecified equivalence criterion, despite warnings on secondary quality measures. For most individual settings, the paired interval for the overall score difference from the latency-matched control includes zero. On Qwen-Image-Edit-2511, several methods improve peak signal-to-noise ratio by up to 6.3dB over their controls when measured against the full-step output. On FLUX.2-klein-base-9B, this advantage shrinks or reverses. Combining all four families with compilation and INT8 quantization on one A800 accelerates Qwen-Image-Edit-2511 by 9.6x relative to the uncompiled full-step model. Relative to the full-step model with the same compilation and quantization, the speedup is about 6.3x. The stack meets the equivalence criterion without warnings on both sampling seeds. Step reduction in this execution setting already draws warnings at about 5x. No step-reduction run matches the stack's latency. Both EditScore and a pairwise preference judge miss visible failures on individual edits. Distillation replaces the weights and is faster, but returns different images. We release the toolkit and all per-image results at https://github.com/aman-mussa/EditPace",
+    "authors": [
+      "Aman Mussa",
+      "Yuan Gao",
+      "Jiawen Wu",
+      "Pengfei Zhang",
+      "Bo Xin",
+      "Madina Mansurova",
+      "Yanwei Fu"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39266v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39266v1",
+    "fetched_at": "2026-12-24T15:21:17.782806",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.875009"
+  },
+  {
+    "id": "2612.39179v1",
+    "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+    "abstract": "Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a high-value investigative action it could have taken, through negligence, evasion or compromise. We call this investigative omission and formalize it with Value of Information (VoI). We propose Interventional Omission Verification (IOV), which forks the agent's session, performs the omitted action for real and checks whether the outcome changes. We also release AgentInsiderBench, a synthetic benchmark with exact ground-truth VoI. Experiments show that commission-only detectors miss most omission-heavy behavior, that 18.6% of flagged omissions change the investigation outcome, that the agent scaffold alone shifts adequacy by up to 0.166, and that a single-agent detector recalls only 1.0\\% of collusive team failures. Two results are negative: VoI weighting ties a naive count of omissions, and loses to it under distribution shift.",
+    "authors": [
+      "Malvika Singh"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.AI",
+      "cs.CR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39179v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39179v1",
+    "fetched_at": "2026-12-24T15:21:17.782819",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Financial Agent"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.875017"
+  },
+  {
+    "id": "2612.39129v1",
+    "title": "Visual Coding: From Human Intent to Executable Visual Artifacts",
+    "abstract": "Visual coding translates human intent into visual artifacts by generating, editing, and verifying executable programs, declarative specifications, and native object models. Spanning web interfaces, scientific visualizations, structured graphics, CAD and procedural 3D scenes, animations and games, and documents and design, it recasts visual creation from opaque pixel synthesis into an inspectable, programmable, and revisable process. This paper presents a comprehensive technical account of visual coding through the joint design of a learned policy, an executable representation, and a runtime that observes and revises its consequences. Across six connected perspectives---foundations, technical evolution, runtime harnesses, learning and optimization, artifact domains, and open frontiers---we formalize visual programs and distinguish construction, controlled editing, and interactive or temporal behavior; trace the accumulating roles of specialized program inference, multimodal translation, and execution-guided authoring; and compare mechanisms for workflows, state management, tool interfaces, orchestration, validation gates, recovery, and verification. We further examine architectural and representation choices, executable data synthesis, multimodal alignment, correction supervision, preference and reinforcement learning, reusable abstractions, and experience reuse and adaptation, before grounding them in domain interfaces and benchmarks across six artifact families. Synthesizing 105 curated works, we identify nine research directions across generalization, reliability, efficiency, and human control toward visual coding systems that faithfully realize human intent and support continued authorship.",
+    "authors": [
+      "Yuzhu Wang",
+      "Tianfei Ren",
+      "Junyan Ye",
+      "Junpeng Tan",
+      "Zhen Fang",
+      "Siqi Dai",
+      "Dongzhi Jiang",
+      "Siming Chen",
+      "Yiming Zhao",
+      "Minhao Jing",
+      "Donghao Zhou",
+      "Wei Liu",
+      "Wenhao Yan",
+      "Ziyu Guo",
+      "Yihang Zou",
+      "Yixuan Ye",
+      "Weidong Tang",
+      "Jiaxin Lin",
+      "Feng Zhao",
+      "Yuzhi Xu",
+      "Haodong Li",
+      "Pheng-Ann Heng"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39129v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39129v1",
+    "fetched_at": "2026-12-24T15:21:17.782861",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.875024"
+  },
+  {
+    "id": "2612.39045v1",
+    "title": "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints",
+    "abstract": "Combining specialised perceptual models with generative vision-language models (VLMs) can exploit complementary visual capabilities. However, difficulty for one model does not necessarily indicate that another can provide a useful or cost-effective alternative. We analyse heterogeneous fusion through a common correction-breakage framework that separates complementary competence, harmful overrides and inference cost. This framework guides a systematic study of four connected decisions: when to fuse, what information to transfer, how to decompose the task, and how much reasoning to allocate. Our evaluation spans six visual capability types and five VLMs, using strong inexpensive references, paired comparisons, held-out operating points and measured costs. In recognition, confidence-based deferral rarely outperforms fusion with a second encoder. Substantial gains are nevertheless possible when the VLM combines high conditional competence with low breakage, albeit at considerably higher cost. Transferring specialist information improves fusion primarily by suppressing harmful overrides rather than increasing correction, with benefits that depend on the model and task. Role decomposition is particularly effective when semantic interpretation and perceptual execution require complementary capabilities, gaining 24-34 gIoU points over the re-ranked specialist pipeline in reasoning segmentation when the VLM rewrites the query from the image or localises the target itself. Additional reasoning can substantially improve compositional verification, but its benefits vary across models and visual capabilities. These findings show that complementary capabilities alone do not guarantee effective fusion. Their utility depends on how models are selected, informed, assigned roles and allocated computation. We derive empirically grounded design guidelines and release reproducible evaluation outputs.",
+    "authors": [
+      "Vlad-Cristian Miclea",
+      "Anca Chetan",
+      "Paul Pop",
+      "Patric Fulop",
+      "Sergiu Nedevschi"
+    ],
+    "published": "2026-12-23",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.39045v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.39045v1",
+    "fetched_at": "2026-12-24T15:21:17.782882",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.875033"
+  },
+  {
+    "id": "2612.37981v1",
+    "title": "Pretrain-Then-Calibrate: Enhancing Optimality-Feasibility Tradeoff in Chance-Constrained Contextual Optimization",
+    "abstract": "Contextual optimization, or decision-focused learning, aims to learn context-based decision rules for downstream decision-making tasks. In addition to maintaining statistical efficiency like in conventional supervised learning, this problem entails delicate interplays with optimization tractability and the effectiveness of data-optimization integration. In this paper, we consider \\emph{chance-constrained} contextual optimization where, in addition to an optimality criterion, the decision rule also satisfies a high-probability-enforced risk criterion. Natural attempts to integrate chance-constraint methods with established contextual optimization pipelines suffer from a high price of optimality in exchange for an adequate feasibility guarantee. This motivates us to propose a \\emph{pretrain-then-calibrate} framework to significantly enhance the optimality-feasibility tradeoff. Specifically, our framework translates any heuristic decision rules into rigorous statistically feasible rules via what we call a \\emph{feasibility calibrator}, constructed from a careful interpolation against a safe reference rule to possess certifiable joint feasibility-optimality guarantees. At a high level, our approach exploits the low-dimensional interpolation from readily obtainable good heuristics, and is advantageously model-agnostic, modular and consequently implementation-friendly. Furthermore, our pretrain-then-calibrate framework yields solutions that achieve good objective performance and moderate feasibility guarantees in practice, leading to improved optimality-feasibility tradeoffs across a variety of empirical studies. In synthetic and real-data experiments on inventory control and portfolio optimization, our solutions lead to significantly lower operational costs than a range of benchmarks, including conformal and (distributionally) robust optimization methods, without sacrificing feasibility.",
+    "authors": [
+      "Haixiang Lan",
+      "Tianyu Wang",
+      "Henry Lam"
+    ],
+    "published": "2026-12-22",
+    "categories": [
+      "math.OC",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37981v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.37981v1",
+    "fetched_at": "2026-12-24T15:23:17.181066",
+    "chinese_title": "",
+    "chinese_summary": "",
+    "tags": [
+      "Deep Learning"
+    ],
+    "key_contributions": [],
+    "processed_at": "2026-12-24T15:23:33.875042"
+  }
+]
