@@ -1,0 +1,611 @@
+[
+  {
+    "id": "2612.47177v1",
+    "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+    "abstract": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark.",
+    "authors": [
+      "Anastasis Kratsios",
+      "Chong Liu",
+      "Giulia Livieri",
+      "Philipp Schmocker"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "math.OC",
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47177v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47177v1",
+    "fetched_at": "2026-12-30T15:43:46.883398"
+  },
+  {
+    "id": "2612.47039v1",
+    "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+    "abstract": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (ΔB_t) spatial encoder; a Bounded-Drive Oscillatory ZOH block pairing real exponential and 2x2 damped rotary complex modes under a convex tanh drive that provably guarantees |s_t^{(r)}| <= 1 and ||z_t^{(c)}||_2 <= \\sqrt{2} (cutting unseen-asset peak state norm 10.1x from 9.63 to 0.96); a residual hybrid GRU with exact Log-HAR anchoring; and an execution-aware multi-horizon head accelerated by fused FP32 Triton kernels (21x to 52x faster than PyTorch loops, 0.00 carry error). On 3.53M Near-OOT events (Jun 2025, unseen DOGE/XRP), all three tiers beat HAR-L2, 74-feature LightGBM-L2 (+670.8 bps), Ridge-L2, frozen 3.54M TickSSM 3 (-554.7 bps), and matched DeepLOB-GRU (+782.0 bps) on 60s net-of-spread PnL, reaching +1,015.0 bps (Base) and +992.1 bps (Nano INT8). Under 4 to 6 month Far-OOT stress (8.37M events, unseen SUI/AVAX), every baseline turns negative (-398 to -813 bps) while TickSSM 4 Base INT8 stays profitable (+344.4 bps, QLIKE 0.210). On 21-month OOT 60-day SUIUSDT, Base achieves +0.816 pooled VolIC and 0.346 QLIKE (3.42x lower than TickSSM 3).",
+    "authors": [
+      "Anubhav Pandey"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "q-fin.TR",
+      "cs.AI",
+      "cs.LG",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47039v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47039v1",
+    "fetched_at": "2026-12-30T15:43:46.883428"
+  },
+  {
+    "id": "2612.46849v1",
+    "title": "Apparent predictability and hidden dynamics of imperfectly observed valuation gaps",
+    "abstract": "The predictability of a valuation gap is read as evidence about how quickly the gap is corrected. The reading fails when the gap is observed imperfectly, because the components that make the observed gap more predictable conceal the dynamics of the persistent gap. A vector of gaps is described as a stationary Langevin system whose predictable energy separates into a part required by stationarity, parts due to the dispersion of correction speeds and to irreversible circulation between gaps, carried for diffusions by the probability current, and a residual. Additive transient components leave the antisymmetric lagged covariance unchanged, raise the apparent correction speed and the predictable fraction, and contract the normalized circulation with the square of the signal share when the noise is proportional to the latent covariance. Circulation sampled at a finite interval vanishes at multiples of half the rotation period, and the profile of autocorrelations across horizons separates persistent from transient components where one lag cannot. Simulations of controlled systems delimit what realistic samples can recover. In daily premiums of exchange traded funds to net asset value, transient components account for nearly all of the daily variation, the persistent gap corrects far more slowly than the observed gap suggests, the horizon profile out of sample follows the state space description, creations and redemptions respond to the persistent component only, and the transient component of international funds follows the asynchrony of net asset values. Observed circulation is small among funds and currency parity deviations, while latent circulation is not determined.",
+    "authors": [
+      "Alejandro Rodriguez Dominguez",
+      "Miquel Noguer i Alonso"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "q-fin.PM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46849v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46849v1",
+    "fetched_at": "2026-12-30T15:43:46.883446"
+  },
+  {
+    "id": "2612.46667v1",
+    "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+    "abstract": "Industry codes miss most economically comparable companies: in US SEC filings, 66.5% of board-selected compensation peers and 56.4% of M&A fairness-opinion peers cross four-digit SIC boundaries. We introduce CompanySim, an open-weight 8B embedding model for comparable-company retrieval trained solely on public data: compensation peers, short and long company descriptions in English and German, and industry classifications. Fine-tuning on industry codes alone triggers what we call the Taxonomy Trap: classification rises, but cross-industry peer retrieval, German-English transfer, and market alignment fall below the base model. Joint training across all signals avoids this trade-off. On held-out US firms, CompanySim lifts compensation-peer NDCG@10 from 21.9% to 35.5% and beats Hoberg-Phillips ETNIC-3 and OpenAI's text-embedding-3-large on audited M&A peers, factor-adjusted return comovement, institutional co-holdings, and cross-sectional EV/Sales explanatory power. These retrospective market gains persist when peer labels are restricted to pre-2021 filings. Outside static public-filing networks, CompanySim generalizes to peer recovery and return comovement for post-2020 US IPOs and to German-language descriptions of private equity portfolio companies.",
+    "authors": [
+      "Sebastian Erhardt"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.IR",
+      "cs.CL",
+      "q-fin.CP",
+      "q-fin.GN"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46667v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46667v1",
+    "fetched_at": "2026-12-30T15:43:46.883462"
+  },
+  {
+    "id": "2612.46405v1",
+    "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
+    "abstract": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelity to the true explanation, explainability and robustness on one rank-based scale, as areas under rank graduation curves (AURGA, AURGE and AURGR), and compares all weightings of the three criteria with a mean-variance efficient frontier, as in Markowitz portfolio theory. The frontier shows, for any weighting a user may choose, which methods are worth considering and which are dominated, and a known truth shows what the truth-free criteria actually reward. We apply the approach to credit scoring, a high-risk use under the EU AI Act. Simulated loan portfolios with correlated predictors, look-alike features, nonlinear effects and interactions provide exact explanations; six models, from scorecards to gradient boosting and a neural network, are explained by seven methods: interventional and conditional SHAP, KernelSHAP, LIME, permutation importance, Shapley-Lorenz values and Rank Graduation Explainability. The three criteria are only weakly related, and the method that is best on one of them is best on their equally weighted combination in only 19-50% of cases. Interventional SHAP is the most faithful method and is efficient when fidelity weighs most; explainability favours methods that concentrate importance on few variables, more than the true explanation does; LIME is the most robust and is efficient for 75% of the weightings; KernelSHAP is never efficient. These conclusions hold for noise of 0.2 to 5 standard deviations. On public credit-card data, LIME and Shapley-Lorenz values lead the truth-free frontier. Explanation methods should be benchmarked on all criteria together, with fidelity to a known truth among them.",
+    "authors": [
+      "Mehdi Borjkhani",
+      "Hadi Borjkhani",
+      "Paolo Giudici"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46405v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46405v1",
+    "fetched_at": "2026-12-30T15:43:46.883479"
+  },
+  {
+    "id": "2612.46322v1",
+    "title": "Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis",
+    "abstract": "The multifractal spectrum obtained from the Legendre transform in the measure-based formalism is concave and single-branched. In multifractal detrended fluctuation analysis (MFDFA), however, the spectrum can fold back on itself and become multibranched, since the generalized Hurst exponent is estimated over a finite range of scales. We examine how this behavior arises from changes in the distribution of local fluctuations with scale, using the cumulants of their logarithm. The scale dependence of the first few cumulants can account for turning points near the maximum of the spectrum. For a binomial cascade and a homogeneous self-affine time series, the cumulants vary linearly with the logarithm of scale, and the spectra are single-branched. In contrast, for a heterogeneous time series containing regions with different Hurst exponents, the cumulants vary nonlinearly with the logarithm of the scale. In addition, the spectrum becomes multibranched. Multibranch spectra are also observed in one-minute returns of the Nifty Bank index for windows containing periods of enhanced volatility. The corresponding low-order cumulant approximation reasonably reproduces the folded portions of these spectra.",
+    "authors": [
+      "Vivek Vaghela",
+      "Mukesh Tiwari"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "q-fin.ST",
+      "cond-mat.stat-mech"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46322v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46322v1",
+    "fetched_at": "2026-12-30T15:43:46.883495"
+  },
+  {
+    "id": "2612.46208v1",
+    "title": "Optimal ratcheting of dividends in a regime-switching Brownian risk model",
+    "abstract": "We study the problem of optimal dividend payout strategies from a surplus process in a Markov-modulated Brownian risk model under the constraint that the dividend rate can never decrease. We identify the value function as the unique viscosity solution of a coupled system of Hamilton--Jacobi--Bellman equations. For finitely many admissible dividend rates, we prove that there are finitely many continuation and action bands at each rate and in each regime, and that the value functions are piecewise exponential polynomials. Furthermore, we show that the finite-grid solution converges uniformly to the value function for a continuous interval of admissible dividend rates, and we prove that the value function is continuously differentiable in the surplus variable, with a surplus derivative that depends continuously on both the surplus and the current dividend rate. The present paper extends earlier work in [H. Albrecher, P. Azcue, and N. Muler, SIAM J. Fin. Math. 13 (2022) pp. 657--701], and reveals that under Markov-modulation of the underlying surplus process the geometry of the continuation and action regions of optimal dividend strategy as well as the regularity of the value function across their boundaries can fundamentally change. In particular, in numerical examples we illustrate that continuation regions can exhibit isolated components, and that second surplus derivatives can fail to match across switching boundaries.",
+    "authors": [
+      "Hansjoerg Albrecher",
+      "Bernardo D'Auria",
+      "Nora Muler"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "q-fin.MF",
+      "math.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46208v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46208v1",
+    "fetched_at": "2026-12-30T15:43:46.883512"
+  },
+  {
+    "id": "2612.46032v1",
+    "title": "PropAMMs: Liquidity Innovation and the Reincarnation of the Sandwich Attack",
+    "abstract": "PropAMMs (proprietary automated market makers) can quote tighter spreads by screening trades against stale prices, which can lead to more efficient onchain liquidity. However, that same pricing mechanism can be abused to spoof attractive simulated quotes while delivering less during execution. We model which orders reach the posted price and how much a venue can withhold once a trader or swap aggregator commits to a route. Going beyond quote-to-fill degradation in prior work, we characterize split-route slippage extraction, where a venue spoofs quotes to win a minority share of a larger swap and changes that small leg mid-execution to extract the entire order's slippage tolerance. This works because swap routers typically check slippage only on total output, recreating a sandwich attack from inside the swap. We show why positive markouts alone cannot distinguish better liquidity from extraction, and why venues quoting below cost can prefer small shares over the full trade. Tests across six aggregator families on Ethereum and Solana confirm this router exposure, while Ethereum and Base quote replays and live swaps document simulation-dependent pricing and severe small-leg shortfalls. Routers can close this gap by enforcing per-leg minimum outputs tied to committed quotes, limiting what any venue can withhold even when other legs vary.",
+    "authors": [
+      "Ariah Klages-Mundt",
+      "Zhimeng Yang"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "q-fin.TR",
+      "cs.CR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46032v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46032v1",
+    "fetched_at": "2026-12-30T15:43:46.883527"
+  },
+  {
+    "id": "2612.45911v1",
+    "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+    "abstract": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .",
+    "authors": [
+      "Yuxuan Zhao",
+      "Sijia Chen"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.AI",
+      "q-fin.PM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45911v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.45911v1",
+    "fetched_at": "2026-12-30T15:43:46.883542"
+  },
+  {
+    "id": "2612.45670v1",
+    "title": "Provable Purchase: Verified Authorization and Evidence for Card Disputes",
+    "abstract": "By the time a chargeback reaches an acquirer, the purchase may be weeks old, and the merchant has a short window to explain what happened using records scattered across checkout, payment processing, fulfillment and customer service systems. Existing authentication, network protections and transaction records remain valuable; the remaining question is how those records connect to a verified principal, a valid delegation, current policy, the exact commercial instruction and attributable outcomes. Provable Purchase applies the ChainIT Transaction Truth Architecture to card purchases and their subsequent disputes. Its proposed dispute evidence profile connects a verified person or organization, the right to use the payment account, current authority and applicable compliance, the purchase approved, the instruction executed and the outcome recorded. The purchase is represented by a canonical transaction object and its digest, and lifecycle records are linked and sealed at a defined terminal state. Agent-initiated purchases make this connection especially important: a useful record must establish the source and limits of a delegation and whether it supported the actual purchase when the instruction was released. A proposed Dispute Evidence Package would make relevant records available through participating acquirers, with disclosure tailored to the dispute. The record is neutral: it can support a merchant that fulfilled its obligations or establish that a transaction exceeded its authority, while network rules, applicable law and the facts continue to govern the outcome. We illustrate the profile with a consumer agent and an agent purchasing for a business, and describe how to measure evidence completeness, response time and dispute economics in a defined pilot.",
+    "authors": [
+      "Jodi Durst",
+      "Jeremy Blackburn"
+    ],
+    "published": "2026-12-28",
+    "categories": [
+      "cs.CR",
+      "q-fin.GN"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45670v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.45670v1",
+    "fetched_at": "2026-12-30T15:43:46.883557"
+  },
+  {
+    "id": "2612.45625v1",
+    "title": "Same Pairwise Distributions, Different Portfolio Tail Risk: Bounding Expected Shortfall and Valuing Complete Observations under Log-Concavity",
+    "abstract": "Pairwise distributions of bounded losses determine the variance of a linear portfolio. We study when they also determine expected shortfall. On a compact cube of fixed dimension $d\\ge3$, assume the negative log density has curvature at least $κ\\ge0$. Given pair laws with consistent means and variances and positive definite covariance, nested finite programs recover in the limit all attainable shortfalls for any continuous loss. For a nonconstant linear loss and tail mass $0<q<1$, suppose one admissible density satisfies a stronger bound on an interior ball centered on its quantile plane. The pairs then identify expected shortfall exactly when at most two weights are nonzero. Otherwise an open interval of shortfalls is attainable at the same quantile. When every weight is nonzero, we derive and attain the local asymptotic minimax mean squared error from independent complete and partial observations near a product law with positive $C^2$ marginal densities and curvature uniformly above $κ$. The risk scales as $1/n$ for $n$ complete observations even with arbitrarily large partial samples. With unknown margins, shifting a small budget share from complete observations to one subset improves asymptotic precision exactly when its relative price is below the fraction of excess-loss variance it explains.",
+    "authors": [
+      "Zhengpu Zhao"
+    ],
+    "published": "2026-12-28",
+    "categories": [
+      "math.ST",
+      "q-fin.RM",
+      "stat.ME"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45625v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.45625v1",
+    "fetched_at": "2026-12-30T15:43:46.883575"
+  },
+  {
+    "id": "2612.45624v1",
+    "title": "The Value of One More Count in Portfolio Risk Assessment: Sharp Bounds on Expected Shortfall for Two Binary Risks and a Third Exposure with Finitely Many Outcomes",
+    "abstract": "We study which count to request when estimating portfolio expected shortfall (ES) from the three bivariate marginals of two payment indicators and a baseline exposure with $n$ states. The count gives the number of records with both payments in one specified state. For additive losses and real probability tables, we compute sharp ES bounds for all tail probabilities in linear time after sorting. At a fixed tail probability, a separate search compares all $n$ states in $O(n^4)$ operations to minimize the largest remaining ES interval width over feasible replies. For arbitrary cell losses and compatible reports we construct laws attaining both bounds. Given only pair counts from equally weighted records, requiring integer cell counts preserves the minimum ES. We give a sharp bound on the possible decrease in the maximum. We test whether a fixed list of linear disclosures determines compliance with a risk limit for every feasible reply. In a simulated audit using historical returns, the reply to the minimax request leaves the limit unresolved. Another count certifies compliance despite leaving an equally wide interval.",
+    "authors": [
+      "Zhengpu Zhao"
+    ],
+    "published": "2026-12-28",
+    "categories": [
+      "math.OC",
+      "q-fin.RM",
+      "stat.CO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45624v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.45624v1",
+    "fetched_at": "2026-12-30T15:43:46.883589"
+  },
+  {
+    "id": "2612.44938v1",
+    "title": "Émery generative adversarial networks",
+    "abstract": "We develop a generative adversarial framework for approximating semimartingales in the Émery topology using parametrized families of generators and discriminators defined in terms of neural networks. To characterize the resulting optimization problem, we construct two families of metrics inducing the Émery topology, one of which is based solely on terminal values of stochastic integrals. We show that the supremum defining each metric may be taken over the same countable family of elementary predictable discriminators with coefficients represented by feedforward neural networks. For any driving semimartingale, we use such networks to construct a dense sequence of generators in the corresponding space of stochastic integrals. Under additional assumptions on the driving semimartingale, we identify a linear projection onto this space that is simultaneously optimal for all the metrics considered and characterize the irreducible approximation error via the total variation of the difference between a semimartingale and its projection. Furthermore, we derive disintegration formulas expressing distances and optimal approximation errors under initial enlargement of the filtration as averages of their conditional counterparts. Numerical experiments with a stochastic volatility model illustrate how the approximation error depends on the information available to the generators and on the underlying filtration.",
+    "authors": [
+      "Aleksandar Arandjelović"
+    ],
+    "published": "2026-12-28",
+    "categories": [
+      "math.PR",
+      "q-fin.MF",
+      "stat.ML"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44938v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.44938v1",
+    "fetched_at": "2026-12-30T15:43:46.883605"
+  },
+  {
+    "id": "2612.42836v2",
+    "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+    "abstract": "Attention weights in graph neural networks are increasingly read as monitoring signals, yet the events a monitor exists to catch, such as a market-wide fall, often reach every node at once. This paper characterises how additive graph attention responds to such common shocks. We show that the response is governed by a single scalar determined by the trained attention weights and the direction of the shock. Under an exact common shift, its sign fixes whether attention concentrates or flattens, for a shift of any size and for every Schur-concave measure of concentration, while the magnitude of the response depends in addition on how attention mass is distributed across the regimes of the activation. Because training can reach either sign at comparable loss, independently trained models with similar forecasting error can read the same shock in opposite directions. We further show that divergence-based readouts depend on their reference distribution and need not follow concentration, derive a bound under which the results survive shocks that are only approximately common, and establish a contraction result for layer normalisation that offers an explanation for the weakening of the mechanism in the later blocks of deep networks. Preregistered tests on server metrics and bank-stock panels support the sign rule in shallow models and locate its limits in deep ones. The analysis yields a diagnostic that is computed from the weights before deployment, and it motivates validating attention-based monitors across shock directions, training seeds and network blocks rather than by average accuracy alone.",
+    "authors": [
+      "Om Hari Yadav",
+      "Alejandro Rodriguez Dominguez"
+    ],
+    "published": "2026-12-26",
+    "categories": [
+      "cs.LG",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.42836v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.42836v2",
+    "fetched_at": "2026-12-30T15:43:46.883823"
+  },
+  {
+    "id": "2612.47153v1",
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "abstract": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight models (Ministral-3-8B and Qwen3-4B) and evaluate generated Python programs in an isolated unit-test sandbox. Our stealthy Trojan worker estimates the next token from its single layer's hidden state alone, then nudges activations strictly along directions typical of normal runs and within normal magnitude bounds. Our single-layer Trojan strategy succeeds at both evading statistical anomaly monitors and altering generated code. Aligning edits with normal activation directions drops per-token detection AUROC from near-perfect on random or norm-matched noise down to near-chance, avoiding rollback alarms so most tokens still flow through the Trojan worker. These stealthy edits alter generated Python programs on roughly half to over two-thirds of affected tasks and break working solutions, though aggregate pass@1 stays flat on compact 4B-8B models because breaking working programs is offset by flipping failing outputs into passing. Overall, single-layer monitor evasion with active output perturbation is achievable in layer-sharded swarms, leaving net functional sabotage to be tested on larger models or with coordinated multi-layer workers.",
+    "authors": [
+      "Niccolò Ronchetti"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47153v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47153v1",
+    "fetched_at": "2026-12-30T15:44:00.448551"
+  },
+  {
+    "id": "2612.46806v1",
+    "title": "Tropical Cyclone Recurving Detection Using Deep Learning",
+    "abstract": "This study investigates a deep learning-based temporal anomaly detection framework for identifying tropical cyclone recurving events from cyclone-centred infrared satellite imagery. A shared ImageNet-pretrained ResNet50 backbone extracts features from image pairs separated by three hours. The extracted features are concatenated, projected into a 2048-dimensional embedding space and $L_2$-normalized. Feature adaptation combines a compactness objective with an Elastic Weight Consolidation (EWC)-inspired regularizer to learn a normal-reference representation. Anomaly scores are then computed using the mean Euclidean distance to the two nearest reference embeddings. The framework is evaluated on twelve tropical cyclones, with four used for normal-reference training and eight for testing. For each test sequence, the maximum anomaly score is selected as a candidate temporal anchor and compared with the available reference recurving annotations. Exact temporal alignment is obtained for four cyclones, while seven exhibit a discrepancy of no more than three hours. These results indicate the potential of satellite-based temporal anomaly analysis using deep learning for retrospective recurving localization.",
+    "authors": [
+      "Niladri B. Puhan",
+      "Hemant Kumar",
+      "P. S. Raghava Reddy",
+      "Sandeep Pattnaik",
+      "Smarth Bansal"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46806v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46806v1",
+    "fetched_at": "2026-12-30T15:44:00.448581"
+  },
+  {
+    "id": "2612.45895v1",
+    "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
+    "abstract": "Healthcare claims fraud detection seeks to identify suspicious billing and prevent fraudulent payments. Graph-based methods capture relationships among healthcare entities, but anomaly scores alone do not provide interactive explanations, integrate billing statistics, time series, and policy text, or reveal recurring fraud patterns. We present ClaimPilot, an agentic system for auditable investigation of anomalous Medicare claims. The system builds a heterogeneous claims graph from public synthetic Medicare records and applies AHEAD and GAD-NR to identify anomalous entities. A large language model (LLM) agent coordinates four local explanation tools: detector attribution, statistical analysis, temporal analysis, and policy pattern mapping. Global concept rules summarize recurring detector behavior, while cross-view analysis checks whether complementary evidence supports a finding or suggests a legitimate explanation. Through natural-language conversations, domain experts can inspect supporting records and visualizations, test alternative explanations, and refine the investigation across multiple rounds. ClaimPilot assembles the findings into evidence-linked reports that help experts interpret anomalies and select claims for further review.",
+    "authors": [
+      "Xiangyu Wen",
+      "Xuchen Li",
+      "Ronald Hagan",
+      "Ning Wang",
+      "Kaixiong Zhou"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.AI",
+      "cs.IR",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45895v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.45895v1",
+    "fetched_at": "2026-12-30T15:44:00.448601"
+  },
+  {
+    "id": "2612.47147v1",
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "abstract": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.",
+    "authors": [
+      "Siyuan Ma",
+      "Ruotian Peng",
+      "Yuntian Wang",
+      "YuAn Wang",
+      "Yu Qi",
+      "Wenqian Zhang",
+      "Feiyang Liu",
+      "Cheng Ye",
+      "Yixuan Ye",
+      "Yatian Pang",
+      "Siyuan Wang",
+      "Zhen Liu",
+      "Yandong Wen",
+      "Weiyang Liu"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47147v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47147v1",
+    "fetched_at": "2026-12-30T15:44:31.012606"
+  },
+  {
+    "id": "2612.47064v1",
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "abstract": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from executable world modeling codes. Our autonomous neuro-symbolic agent mines physical simulation loops from open-source worlds and synthesizes converged continuum reference solvers. It verifies dimensionless coordinate reductions via a nearest-neighbor sufficiency test, actively samples curved singular boundaries, and pairs symbolic regression with interval-arithmetic pole certification. Evaluated across 3,183 standalone single-HTML repositories and 32 physical kernels in eight domains, our discovered formulas cut arithmetic cost by over an order of magnitude while surpassing the continuum accuracy of the original finite-step loops on over half of all tasks. Dropping certified formulas back into complete standalone worlds delivers large runtime speedups and removes visual discretization defects.",
+    "authors": [
+      "Kai Ruan",
+      "Hao Sun"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47064v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47064v1",
+    "fetched_at": "2026-12-30T15:44:31.012633"
+  },
+  {
+    "id": "2612.47047v1",
+    "title": "Clew: Using Predicted Flag Effects to Reduce Code Size",
+    "abstract": "Compiled code is replicated on every machine that executes it, so each byte removed reduces the storage and transfer costs of every copy. To reduce code size, GCC provides -Oz, which applies the same optimization flags to all programs. A separate selection of flags for each program can reduce code size further. Autotuning performs this selection by search, but searching typically requires tens to hundreds of builds. Learned selectors avoid these builds. Trained on other programs, they adopt the highest-ranked flag configuration, but a prediction error can determine which configuration ranks first. We find that individual flag changes from -Oz have nearly additive effects on code size, so Clew, the flag selector we present, can decide on each flag independently and make just those changes predicted to reduce code size. Without any prior builds, Clew produces code 1.03% smaller than -Oz on the first build (geometric mean over 91 C programs). In contrast, all ten learned selectors we evaluate produce larger code than -Oz on average across the same programs. The code and benchmark are available at https://github.com/RS9977/Clew.",
+    "authors": [
+      "Reza Sajjadinasab",
+      "Xiteng Yao",
+      "Sanjay Arora",
+      "Ulrich Drepper",
+      "Martin Herbordt"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.PL",
+      "cs.LG",
+      "cs.PF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47047v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47047v1",
+    "fetched_at": "2026-12-30T15:44:31.012653"
+  },
+  {
+    "id": "2612.47041v1",
+    "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+    "abstract": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the bigger problem: 87.7% of the bytes read per token are non-MoE, while Python overhead, KV-cache growth, and recurrent-state rollback keep the GPU waiting. We present ZeroLattice, a standalone C++20 and CUDA engine that keeps the entire 95B model inside 32 GB of VRAM with zero host weight offload under a locked 420 W power cap. It combines mixed-precision compression with two-stream execution, fast vocabulary screening, 2-bit sparse KV compression backed by Linux hugepage and NVMe tiers, and a compressed speculative drafter with exact recurrent rollback. On stock clocks, ZeroLattice reaches 320-333 tok/s raw decode (1.58-1.64x vs. llama.cpp), 10k tok/s prefill, 1,830 tok/s bit-exact code edits, and 2M-token single-GPU context residency. Across public benchmarks it scores 93.33% on AIME 2025, 89.33% on LiveCodeBench v6, resolves 39/50 first-pass (41/50 post-retry) on SWE-bench Verified faster than llama.cpp, and completes 3,382 zero-error requests in a 25-minute soak. We release the open v1.0.0 engine, kernels, weights, and reproducible benchmarks.",
+    "authors": [
+      "Chafik Moucharaf",
+      "Ashish Gupta",
+      "Prayush Adhikari"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.NE",
+      "cs.CL",
+      "cs.DC"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47041v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47041v1",
+    "fetched_at": "2026-12-30T15:44:31.012670"
+  },
+  {
+    "id": "2612.47032v1",
+    "title": "Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles",
+    "abstract": "Legged robots that share space with people must cross difficult terrain, keep clear of moving objects and, in some tasks, carry an object along as they walk. Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them. The planner is a transformer that reads a short memory of onboard observations (terrain, surrounding moving objects, and the robot's own state) and outputs a timed path that specifies where to go and how fast. For navigation, a follower policy executes the path by acting in the latent space of a motion variational autoencoder trained on a gait library, which keeps every movement natural. For dribbling, a separate policy moves the ball along the path. Moving objects are perceived without object classes, through learned segmentation of moving points, Kalman tracking and a map of safe walking velocities. The planner is trained by imitating a privileged planner and then refined with reinforcement learning, and every deployed component uses onboard inputs. In simulation, the controller crosses various obstacle courses, including static barriers, moving walls, rolling balls, and pedestrians (in the form of moving cylinders), and delivers soccer balls along them. Most failures occur in contact with a moving obstacle, identifying the anticipation of moving obstacles as the main open challenge.",
+    "authors": [
+      "Trishit Mondal",
+      "Ameya D. Jagtap"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47032v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47032v1",
+    "fetched_at": "2026-12-30T15:44:31.012702"
+  },
+  {
+    "id": "2612.47006v1",
+    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+    "abstract": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution tracks, hides the original source after the first task, and pairs branches that retain or remove a generated memory carrier before retrieval. With the original scoring configuration (18 models, 191 cases), Formation averages 65.1% in Answer and 32.6% in Execution. Retaining the carrier increases Gen2 residue by 12.2 and 5.8 percentage points, respectively; behavioral effects are larger in Answer and smaller and more heterogeneous in Execution. Human reconstruction, lineage controls, and carrier-dose tests provide complementary measurement validation. SafePrompt reduces Gen2 residue, while memory screening also changes later exposure. Evaluations integrating the structured-memory system A-MEM, the memory defense A-MemGuard, and the content-updating memory system Mem0 show positive average propagation contrasts across the tested configurations, extending the diagnostic to practical memory-management and defense mechanisms. These diagnostics measure source-related written state separately from behavior; they do not isolate risky spans or establish future harm.",
+    "authors": [
+      "Jingxian Shuai",
+      "Xiaobin Tan",
+      "Qirui Chen",
+      "Xufei Su",
+      "Quanxu Zhou",
+      "Dianmo Sheng",
+      "Shuangwu Chen"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47006v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47006v1",
+    "fetched_at": "2026-12-30T15:44:31.012724"
+  },
+  {
+    "id": "2612.46970v1",
+    "title": "Self-improving AI successfully performs spine interventions",
+    "abstract": "A growing shortage of specialized providers limits patient access to timely interventional treatment. Autonomous surgical systems offer a solution by letting a single provider simultaneously treat multiple patients. A fundamental barrier to autonomy is that contemporary artificial intelligence (AI) learns from vast amounts of human demonstrations, which are difficult or impossible to acquire in surgery. Here, we instead rely on agentic AI with a tool harness covering procedural knowledge and control of the physical devices. Our system formulates an execution strategy from publicly available multimodal sources, trials the strategy in physics-based simulation, and improves on both its strategy and tools by analyzing the experience traces. Without adaptation, the self-improved system transfers from simulation to the real world, executing three distinct needle-based spine interventions fully autonomously on ex vivo human specimens. We achieve 91% success rate across 23 roll-outs with no expert demonstrations and no real-world training data. Our findings suggest that agentic AI with simulation-based self-improvement offers a powerful alternative for developing autonomous capabilities.",
+    "authors": [
+      "Blanca Inigo",
+      "Michelle Song",
+      "Zeli Ma",
+      "Samuel Blake",
+      "Jain Amit",
+      "Axel Krieger",
+      "Mathias Unberath"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46970v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46970v1",
+    "fetched_at": "2026-12-30T15:44:31.012744"
+  },
+  {
+    "id": "2612.46964v1",
+    "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+    "abstract": "Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and rework. We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions. These scenarios jointly model engineering tasks, evolving user interactions, and execution environments with external dependencies and dynamic events. Through scope-aware evaluation, RealCodeBench verifies each turn only against the requirements disclosed and still active at that point, distinguishing cross-turn regressions from changes in user intent and penalizing intermediate failures with a Lifecycle Score. Evaluating nine coding agents shows that even the highest-success agent (GPT-6.2 Sol) satisfies every requirement in only 22% of scenarios despite a mean Final Score of 88.81 out of 100. Our analysis highlights violated constraints, stale state, and cross-turn regressions as key failure modes.",
+    "authors": [
+      "Mengjie Ren",
+      "Guozhao Mo",
+      "Xingyu Li",
+      "Jie Lou"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.CL",
+      "cs.SE"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46964v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46964v1",
+    "fetched_at": "2026-12-30T15:44:31.012762"
+  },
+  {
+    "id": "2612.46910v1",
+    "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+    "abstract": "Frontier vision-language models (VLMs) such as GPT-6-Astra can now select visual targets and generate end-effector poses from fresh observations. A key question is how to organize physical interaction so this capability executes reliably and improves via end-to-end reinforcement learning (RL). Policy-code scaffolds such as CaP-X delegate grounding and control to specialist models and motion primitives, leaving key decisions outside the VLM and end-to-end learning. Digital scaffolds such as Codex and Claude Code keep these decisions in the model, but coding-oriented execution causes failures and long trajectories that hinder RL. We introduce RoboX, a robot manipulation scaffold designed for end-to-end RL, keeping perception-to-action decisions within a single trainable VLM. RoboX combines closed-loop planning, batched geometric tools, and feedback-driven skills to improve RL cold starts and rollout efficiency, with handoff-aligned segments supporting long-trajectory training. Compared with Codex, RoboX raises GPT-6-Astra's zero-shot success from 75.8% to 90.0% across four simulators and from 60.0% to 88.0% on a real robot. RoboX further improves the effectiveness of end-to-end RL, yielding success-rate gains of 21.6 percentage points (pp) on in-distribution tasks and 7.4 pp on unseen-category tasks, compared with 8.5 pp and 2.9 pp under Claude Code, respectively.",
+    "authors": [
+      "Zixing Lei",
+      "Pei Lin",
+      "Haoyang Li",
+      "Anzhe Chen",
+      "Yichen Li",
+      "Gengze Zhou",
+      "Ye Wang",
+      "Chenxi Xiao",
+      "Ziyuan Jiao",
+      "Weixin Li",
+      "Siheng Chen"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46910v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46910v1",
+    "fetched_at": "2026-12-30T15:44:31.012789"
+  },
+  {
+    "id": "2612.46899v1",
+    "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+    "abstract": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For each executable case, SESA compares an elicited safety statement with the same model's native execution in a separate context and scores both views against a shared case-specific rubric. Across 356 executable cases and 12 models, SESA reveals a safety gap in 60.8% of determinate evaluations, showing that final outcome safety alone does not fully capture the degree to which safety expressed in words is reflected in action. Outcome safety and stated-to-enacted alignment respond differently to some training settings. Across four models, the tested same-case preference recipes yield lower Gap and Unsafe Outcome rates than direct SFT. These findings motivate considering both words and deeds when aligning LLM agents for safety.",
+    "authors": [
+      "Jingxian Shuai",
+      "Xiaobin Tan",
+      "Qirui Chen",
+      "Xufei Su",
+      "Quanxu Zhou",
+      "Dianmo Sheng",
+      "Shuangwu Chen"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.AI",
+      "cs.SE"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46899v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46899v1",
+    "fetched_at": "2026-12-30T15:44:31.012811"
+  },
+  {
+    "id": "2612.46850v1",
+    "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
+    "abstract": "Evolutionary search guided by verifiers can discover solutions to complex problems where standard sampling fails, but its benefits are typically transient and confined to inference-time execution on individual instances. We investigate whether this evolutionary process can be amortized--specifically, whether fine-tuning on solutions discovered by evolution enables cross-problem transfer to unseen hard tasks under direct generation. We first show that evolutionary search provides the greatest advantage on hard problems at the \"sampling frontier\" (i.e. problems unsolved with naive sampling) finding correct solutions for 79.4% of frontier problems compared to 51.4% with compute-matched independent sampling. We then train the base model solely on standalone verified solutions from each method, discarding all search traces and verifiers. On 357 held-out hard problems, the model trained on evolutionary discoveries achieves 1.09% pass@1 and solves 29 problems within 16 attempts, compared with 21 for sampling-based self-training and 20 for the base model. All three models generate programs directly, without test-time search or execution feedback. These results show that evolution provides transferable training experience, expanding capability beyond standard self-training.",
+    "authors": [
+      "Mian Wu",
+      "Harman Singh",
+      "Boxue Yang",
+      "Kurt Keutzer",
+      "Aviral Kumar",
+      "Sewon Min"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.LG",
+      "cs.NE"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46850v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46850v1",
+    "fetched_at": "2026-12-30T15:44:31.012831"
+  },
+  {
+    "id": "2612.46838v1",
+    "title": "Before or After the Last Recurrent Update? Supervised Answer Interfaces on a Permutation Task",
+    "abstract": "We study whether an intermediate answer can support terminal prediction when an additional recurrent transition performs poorly. We freeze recurrent multilayer perceptrons trained to execute three operations on ten-bit strings and fit separate fourth-answer decoders. When both decoders receive the same final operation demonstration and have the same architecture, decoding from the third instead of fourth state improves mean accuracy by 26-39 percentage points on two held-out sequence groups in two partitions. An initial equal-access test and a fresh crossed-seed confirmation both miss their prespecified replication criterion. A second comparison supplies the final demonstration alongside a ten-dimensional representation of the third state. The original task-supervised readout outperforms equal-dimensional principal-component and random projections by at least five points on both sequence groups in seven of eight seeds in each partition. A fresh affine probe fitted with the original prefix targets recovers the readout's downstream accuracy to within one point in all eight seeds per partition. Continuous and signed predictions perform similarly. The results establish a conditional benefit of task-supervised intermediate interfaces for separately trained terminal decoding on a single synthetic task, not a general rule for removing recurrent layers or preserving state for subsequent computation.",
+    "authors": [
+      "Mahesh Reddy Pagadala"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.LG",
+      "cs.NE"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46838v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46838v1",
+    "fetched_at": "2026-12-30T15:44:31.012848"
+  },
+  {
+    "id": "2612.46789v1",
+    "title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
+    "abstract": "The strong reasoning capabilities of large language models (LLMs) enable LLM-based agents to solve complex reasoning tasks through interactions with external tools and knowledge base. These interactions incur token and latency costs, but their benefits vary across decisions. In knowledge graph reasoning under a limited action budget, uniform exploration effort can waste actions on clear relation choices while leaving ambiguous ones insufficiently inspected. Reusing execution feedback poses another challenge: agents must avoid repeating verified failures without excluding actions that may be valid in a changed context. To address these challenges, we introduce \\method, a training-free reasoning agent over knowledge graphs that couples on-demand evidence acquisition with retry-scoped exact traversal exclusions. It uses uncertainty to switch relation exploration policy and bounded graph inspection. Verified local failures are retained in the current retry state as exact traversal exclusions. The key is scoped to the current query and chain fingerprint and does not encode all semantic context fields. Evaluation across three KGQA benchmarks shows that \\method achieves a favorable balance of answer quality and inference cost when compared with training-free agents under the reported inference settings.",
+    "authors": [
+      "Jiujiu Chen",
+      "Yazheng Liu",
+      "Sihong Xie",
+      "Hui Xiong"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46789v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46789v1",
+    "fetched_at": "2026-12-30T15:44:31.012865"
+  },
+  {
+    "id": "2612.46786v1",
+    "title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
+    "abstract": "Large Language Models have been increasingly applied to automated optimization modeling in Operations Research. However, three challenges limit their reliability on complex tasks: 1) existing training corpora are dominated by structurally simple formulations and offer limited exposure to problems involving intricate logical couplings, mixed-integer variables, or nonlinear terms; 2) generated solver code frequently executes without error yet silently deviates from the intended specification, a class of semantic failures that standard execution-based validation cannot detect; and 3) reinforcement learning from solver feedback receives little positive signal on hard problems, for which a group of sampled solutions rarely contains a correct one. We propose Step-Opt++, a framework that addresses these issues by learning only from verified experience, at the level of both data generation and policy training. An Evolutionary Data Synthesis mechanism, governed by a meta-controller Planner, evolves a small seed pool into a structurally diverse corpus through targeted strategies that progressively introduce complex modeling elements. A Dual-Reflector then verifies both problem descriptions and solver implementations, filtering out instances that are executable yet semantically misaligned. On the resulting corpus, the model is warmed up by supervised fine-tuning and then refined with Self-Imitation GRPO, which locally repairs failed rollouts by resampling from execution-guided truncation points and imitates solver-verified fixes with difficulty-aware weights, distilling solutions discovered through local search and solver feedback into single-pass generation. Experiments on seven benchmarks show that Step-Opt++ built on Qwen3-8B attains an average accuracy of 81.76%, compared with 70.24% for the state-of-the-art specialized baseline.",
+    "authors": [
+      "Junran Pan",
+      "Yang Wu",
+      "Yifan Zhang",
+      "Yang Huang",
+      "Ning Xu",
+      "Jian Cheng"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46786v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.46786v1",
+    "fetched_at": "2026-12-30T15:44:31.012885"
+  },
+  {
+    "id": "2612.45402v1",
+    "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+    "abstract": "The rapid advancement of generative artificial intelligence has catalyzed a paradigm shift in quantitative finance, transitioning from traditional point forecasting toward comprehensive financial time-series generation (FTSG) across extrapolation, imputation, and full-scale data synthesis. This transition is motivated by the critical need to simulate rare market regimes, reconstruct incomplete historical records, and produce privacy-preserving synthetic environments for stress testing and trading execution. However, empirical financial properties - including heavy tails, volatility clustering, non-stationarity, and regime shifts - pose severe hurdles for generic generative frameworks. In this systematic survey, we review 131 studies from 2021 to early 2026 to bridge the gap between machine learning capabilities and econometric validity. We introduce a two-level taxonomy structuring the domain across task formulations and algorithmic families, establishing a multi-dimensional evaluation protocol encompassing distributional fidelity, stylized facts preservation, and downstream utility. Furthermore, we catalog curated financial databases and benchmark suites while addressing empirical dataset construction pitfalls. Finally, we identify pivotal open challenges in causal representation learning, econometrically bounded modeling, and online adaptation under distribution shifts. This review provides a standardized roadmap for developing robust, domain-aligned financial generative models.",
+    "authors": [
+      "Yingxiao Zhang",
+      "Jiaxin Duan",
+      "Yue Zou",
+      "Ke Feng",
+      "Jing Xiao"
+    ],
+    "published": "2026-12-27",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45402v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.45402v1",
+    "fetched_at": "2026-12-30T15:46:33.628015"
+  }
+]
