@@ -1,0 +1,601 @@
+[
+  {
+    "id": "2612.48842v1",
+    "title": "Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026",
+    "abstract": "Lepto-regression, a regression tree of a variable on itself, splits sample variance into a macro-variance that no tree of a given depth can exceed and a residual lepto-variance. We study the 1-bit lepto ratio, lepto-variance as a share of total variance, in each of 100 fiscal years of daily U.S. market excess returns, 1926-2026. First, the Gaussian lepto ratio is $1-2/π\\approx 36.34\\%$, the optimal-grouping constant of Cox (1957), and for any distribution, and exactly in any sample, the lepto ratio is bounded above by $1-G^2$, where $G$ is Geary's ratio. Second, the annual lepto ratio is a scale-free measure of tail weight, explained by log-kurtosis ($R^2=0.81$) and better by $1-G^2$ ($R^2=0.93$), but not by volatility, skewness or time. Third, standardizing returns by ex-ante GARCH and GJR-GARCH-$t$ volatility removes only 25-31% of the within-year excess over the Gaussian benchmark, against about 61% of the excess of the pooled 58% ratio: across years the ratio mainly reflects volatility differences, within years fat-tailed, jump-like shocks. The standardized ratios match the fitted Student-$t$ ($ν\\approx 6$) on average but reject it in 22 of 100 years, in both directions: tail shape varies over time.",
+    "authors": [
+      "Vassilis Polimenis"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "q-fin.ST",
+      "econ.EM",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48842v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48842v1",
+    "fetched_at": "2026-12-31T15:55:55.661123"
+  },
+  {
+    "id": "2612.48816v1",
+    "title": "Does the Same Rating Curve Fit Guaranteed Bonds? Official Fair Yields and Bank Guarantees in Taiwan",
+    "abstract": "Bonds guaranteed by a bank are usually rated through the guarantor, and the Taipei Exchange values them from the yield curve of that rating. We test whether this curve fits them, using 1,275 New Taiwan dollar bonds and official fair yields since 2022. At issuance, the coupons of senior guaranteed bonds are a median of 23.4 basis points above the official fair yield, against 2.3 for unsecured corporate bonds. With controls for timing and bond terms, the difference is 12.1 basis points. A simple add-on of 18.8 basis points, estimated from issues of 2022 to 2024, would have reduced the mean absolute error for guaranteed bonds from 19.7 to 6.4 basis points in 2025 and from 30.7 to 13.7 in 2026, although the deviation is not stable in every year. The cause remains open. Guaranteed bonds also pay about 10 to 12 basis points more than unsecured corporate bonds of the same rating, but their issuers are much smaller and mostly construction companies. With controls for issuer size, leverage and profitability, the differences are no longer significant. We therefore document a bias in valuation and do not attribute it to the guarantee itself.",
+    "authors": [
+      "Ming-Fong Sie"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.CE",
+      "q-fin.PR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48816v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48816v1",
+    "fetched_at": "2026-12-31T15:55:55.661155"
+  },
+  {
+    "id": "2612.48777v1",
+    "title": "Gaussian Process Covariances for the Prediction Error of Boosted Trees",
+    "abstract": "Gradient-boosted trees do not report how far a prediction may be from the regression function or how errors at different inputs are related. We model the error of a fitted boosted model as a Gaussian process whose mean is the boosted prediction, whose scale comes from held-out residuals after a noise variance is removed, and whose covariance shape is supplied separately. Boosting through fixed trees and then back through them in reverse order is a block symmetric Gauss--Seidel sweep. It is therefore exactly a Gaussian process posterior mean at every input, with explicit prior and posterior covariances. Because CatBoost computes the forward half of this sweep once its splits are chosen, the covariance can be attached to a fitted CatBoost model. For the scale, the cancellation of shared noise known from comparing models by cross-validation, applied to held-out residuals and a noise estimate from trees grown without the response, gives a consistency condition under second moments. In our synthetic, plasmode and real-data experiments, covariances from the fitted CatBoost trees track the error of a single model better than adversarial forest kernels and small ensembles, and about as well as large ensembles at a fraction of the cost. Intervals from a boosting variant built for inference undercover, because its error is mostly bias. No shape captures the systematic part of the error, the noise estimate fails when trees grown without the response cannot represent the regression function, and for intervals on the response a model of the noise variance matters more than the error covariance.",
+    "authors": [
+      "Agus Sudjianto",
+      "Aijun Zhang"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48777v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48777v1",
+    "fetched_at": "2026-12-31T15:55:55.661177"
+  },
+  {
+    "id": "2612.48738v1",
+    "title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
+    "abstract": "We examine whether synthetic training data can help researchers construct economically informative measures from financial text when human-labelled data are scarce, costly to obtain, or proprietary. We develop a generate-tag-consensus procedure that uses generative language models to construct labelled financial text across six classification tasks. Despite differences in sentence-level classification accuracy, our sentiment classifier and the human-supervised benchmark produce highly correlated measures of executive tone across 27,295 earnings calls and yield similar positive coefficients in separate regressions of three-day abnormal returns. On human-labelled synthetic text, our classifiers outperform the available benchmarks for forward-looking statements and four-category ESG classification. Our findings suggest that synthetic supervision offers a practical approach to constructing reproducible measures from financial text through deterministic inference and highlight the importance of validating these measures in their intended empirical applications.",
+    "authors": [
+      "Eghbal Rahimikia",
+      "Kai Zhang",
+      "Ser-Huang Poon"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "q-fin.GN",
+      "cs.CL",
+      "q-fin.ST",
+      "stat.ML"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48738v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48738v1",
+    "fetched_at": "2026-12-31T15:55:55.661196"
+  },
+  {
+    "id": "2612.48194v1",
+    "title": "Swing options under waiting constraints",
+    "abstract": "This paper concerns the theoretical and numerical investigation of swing options with waiting time constraints that depend on exercise decisions. We first establish the existence of an optimal exercise strategy under a Markovian jump-diffusion state process. We then characterise the option value through a coupled partial integro-differential equation and quasi-variational inequality (PIDE--QVI), and prove the existence and the comparison principle of the viscosity solution. Finally, a numerical valuation approach based on the dynamic Chebyshev method is developed, and numerical experiments illustrate how waiting time constraints can shape optimal exercise decisions.",
+    "authors": [
+      "Mustapha Regragui",
+      "Michèle Vanmaele",
+      "Fred Espen Benth"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "q-fin.MF",
+      "math.OC"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48194v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48194v1",
+    "fetched_at": "2026-12-31T15:55:55.661214"
+  },
+  {
+    "id": "2612.48160v1",
+    "title": "The fuzzy core and lifted pricing of defaultable insurance",
+    "abstract": "When an insurer may default, each coalition of policyholders requires a premium saving sufficient to insure its share of the shortfall. Artzner, Coculescu, and Delbaen bound the fuzzy core of the resulting cost game. We prove that their lower bound is exact. Under equal priority a price belongs to the fuzzy core if and only if it values recoveries under a probability measure supporting the unlimited aggregate loss. On a fixed book the same representation characterizes premiums that extend to every finite subdivision. For any measure supporting the capped loss, the first layer maximizes the excess cost of full protection among claims bounded by the insurer's assets. This maximum is zero exactly when the measure also supports the unlimited loss. When the cap merges distinct losses, linear and lifted prices agree for every measurable share exactly when the distortion is linear from zero to the probability of reaching the cap. Both rules can give equilibria on a fixed book. In our example, splitting one policy eliminates the linear equilibrium.",
+    "authors": [
+      "Stephen J. Mildenhall"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48160v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48160v1",
+    "fetched_at": "2026-12-31T15:55:55.661228"
+  },
+  {
+    "id": "2612.47527v1",
+    "title": "The Price of Protection Against Adverse Residual Correlations",
+    "abstract": "Our study concerns a manager who has been asked to protect a minimum-variance portfolio against correlations that prove worse than estimated. Protection means a reduction in worst-case variance, where the worst case keeps each asset's variance and its covariance with an index of the same assets and lets the remaining (residual) correlations turn as adverse as possible. Worst-case variance is defined by an optimisation over correlation matrices, not by a formula. We derive a simple formula that never understates it, give the best possible guarantee of its accuracy and show when a portfolio chosen with it is truly optimal. To our knowledge all three are new. To obtain protection the manager can tighten the limit on total long and short positions (gross tightening) or keep it and change the mix of holdings (reallocation). Either remedy raises the portfolio's estimated variance, and the percentage increase is the price of protection. Reallocation delivers every level of protection that gross tightening can and never at a higher price. It also delivers protection that gross tightening cannot. A small amount of protection typically costs very little under reallocation because the price grows with the square of the amount. Under gross tightening a fund at its limit typically pays in proportion to the amount. In an application to United States equities reallocation halved worst-case variance at four decisions in five and gross tightening at fewer than one in ten. Where reallocation did so, it lowered realised variance by about 30%.",
+    "authors": [
+      "William S. Smyth"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "q-fin.PM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47527v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47527v1",
+    "fetched_at": "2026-12-31T15:55:55.661243"
+  },
+  {
+    "id": "2612.47514v1",
+    "title": "Interest-rate sensitivities of extrapolated discount curves",
+    "abstract": "Insurers and pension funds face future cash flows arising far beyond the maturities at which fixed-income instruments are liquidly traded. To value these cash flows, the discount curve must be extrapolated. We characterise an extrapolation method as a rule that maps the market curve to its continuation for arbitrarily long maturities. For any such method, we derive closed-form first- and second-order sensitivities of extrapolated discount factors to market-curve shocks. The first-order sensitivity of a long-dated cash flow grows linearly with maturity when shocks affect the long rate, but is bounded for methods that converge to an ultimate forward rate. We describe flat-rate methods which freeze a forward, swap, or spot rate, respectively, and study methods prescribing convergence to a fixed rate, including Smith--Wilson and the new EIOPA LLFR method. On euro swap data, the present value of a cash flow due in 60 years varies by up to 15 per cent across methods and prescribing convergence roughly halves the parallel duration. The amount of 20-year bonds needed to hedge sensitivity to forwards just below the extrapolation point varies fivefold.",
+    "authors": [
+      "Damir Filipovic",
+      "Joshua Hayes",
+      "Tsunehiro Tsujimoto"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "q-fin.CP",
+      "q-fin.MF",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47514v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47514v1",
+    "fetched_at": "2026-12-31T15:55:55.661261"
+  },
+  {
+    "id": "2612.47398v1",
+    "title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
+    "abstract": "Adding a reference document to the prompt is a common way to fix a language model's errors on technical calculations. We ask what such a document must contain to help. We separate two causes of error: a knowledge gap, where the model does not know the method, and a practice gap, where several valid methods exist and the answer depends on which one a trading desk uses in practice, a choice the question never states. We test claude-opus-5 and gemini-3.1-flash-lite on 65 option-valuation questions covering volatility surfaces, lattice pricing and higher-order Greeks. Each question is asked twice, with and without one inserted document, and graded against a reference answer fixed before any model call.   The two models need different things from the document. It closes Flash-Lite's knowledge gaps on the Greek questions, which Opus already answers correctly without it. It closes Opus's practice gaps on the surface and lattice questions, where Opus knows the method but not which convention to use; on the lattice questions Flash-Lite stays wrong either way. Opus's lattice failures are refusals: it finds the gap in the question and names the standard fix, but applies it only once the document states the convention. We also find that a model's own numerical self-check catches a missing formula but often misses a misread question. As models get stronger, what they need from a document shifts from methods to conventions.",
+    "authors": [
+      "Abhinav Arora",
+      "Nandan Seth",
+      "Min Heo",
+      "Neisarg Dave"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "q-fin.ST",
+      "cs.AI",
+      "cs.CL",
+      "q-fin.CP",
+      "q-fin.MF"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47398v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47398v1",
+    "fetched_at": "2026-12-31T15:55:55.661282"
+  },
+  {
+    "id": "2612.47386v1",
+    "title": "A Hilbert space perspective on the virtue of complexity in return prediction",
+    "abstract": "Recently, complex models have been applied successfully to return prediction and the construction of trading strategies, with the Sharpe ratio increasing with model complexity. Kelly, Malamud and Zhou (2024) analyse this \\emph{virtue of complexity} through a sequence of finite-dimensional models, and empirically demonstrate the success of trading strategies based on random Fourier features. We show that their theoretical framework has structural limitations. It assumes stochastic coefficients independent of the signals, and a specific scaling of the coefficients and signals with the number of parameters. We prove that, with an additional linear nesting condition, the systematic components of the finite-dimensional models cannot converge in probability, putting in doubt their interpretation as increasingly rich approximations of a true returns model. When we assume an infinite-dimensional model consistent with random feature and kernel methods, we prove that the Sharpe ratios of timing strategies based on ridge regression approximations converge in probability to the supremum of the Sharpe ratios of all linear timing strategies with coefficients in any space over which we minimise in the ridge regression. The result is exact for Gaussian signals and asymptotic in the low signal-to-noise ratio limit. In line with the standard theory of Tikhonov regularisation, and in contrast to the non-vanishing shrinkage of Kelly, Malamud and Zhou (2024), we require the shrinkage to vanish sufficiently slowly as the sample and parameter counts go to infinity, and the parameter count can grow arbitrarily quickly in the sample count. Numerical experiments support our theoretical results.",
+    "authors": [
+      "Philipp Doersek"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "q-fin.PM",
+      "math.PR",
+      "math.ST",
+      "q-fin.ST"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47386v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47386v1",
+    "fetched_at": "2026-12-31T15:55:55.661297"
+  },
+  {
+    "id": "2612.46405v2",
+    "title": "Evaluation of post hoc explanations: fusing fidelity, concentration and robustness",
+    "abstract": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelity to the true explanation, concentration (an explainability measure) and robustness on one rank-based scale, as areas under rank graduation curves (AURGA, AURGE and AURGR), and compares all weightings of the three by a mean-variance efficient frontier, as in Markowitz portfolio theory. The frontier shows, for any weighting a user may choose, which methods are worth considering and which are dominated, and fidelity, measured against a known truth, shows what the truth-free criteria reward. We apply the proposal to credit scoring, a high-risk use of artificial intelligence. Simulated loan portfolios with correlated predictors, look-alike features, nonlinear effects and interactions provide exact explanations; six models, from scorecards to gradient boosting and a neural network, are explained with seven methods: interventional and conditional SHAP, KernelSHAP, LIME, permutation importance, Shapley-Lorenz values and Rank Graduation Explainability. The three criteria are only weakly related. Interventional SHAP is the most faithful method and is efficient when fidelity weighs most; concentration favours methods whose explanations are more concentrated than the true ones; LIME is the most robust and is efficient for 75% of the weightings; KernelSHAP is never efficient. These conclusions hold for noise of 0.2 to 5 standard deviations, although LIME's share grows with the noise. On public credit-card data, where only concentration and robustness can be measured, LIME and Shapley-Lorenz values lead the frontier.",
+    "authors": [
+      "Mehdi Borjkhani",
+      "Hadi Borjkhani",
+      "Paolo Giudici"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "q-fin.RM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46405v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.46405v2",
+    "fetched_at": "2026-12-31T15:55:55.661381"
+  },
+  {
+    "id": "2612.46322v2",
+    "title": "Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis",
+    "abstract": "The multifractal spectrum obtained from the Legendre transform in the measure-based formalism is concave and single-branched. In multifractal detrended fluctuation analysis (MFDFA), however, the spectrum can fold back on itself and become multibranched, since the generalized Hurst exponent is estimated over a finite range of scales. We examine how this behavior arises from changes in the distribution of local fluctuations with scale, using the cumulants of their logarithm. The scale dependence of the first few cumulants can account for turning points near the maximum of the spectrum. For a binomial cascade and a homogeneous self-affine time series, the cumulants vary linearly with the logarithm of scale, and the spectra are single-branched. In contrast, for a heterogeneous time series containing regions with different Hurst exponents, the cumulants vary nonlinearly with the logarithm of the scale. In addition, the spectrum becomes multibranched. Multibranch spectra are also observed in one-minute returns of the Nifty Bank index for windows containing periods of enhanced volatility. The corresponding low-order cumulant approximation reasonably reproduces the folded portions of these spectra.",
+    "authors": [
+      "Vivek Vaghela",
+      "Mukesh Tiwari"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "q-fin.ST",
+      "cond-mat.stat-mech"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.46322v2",
+    "arxiv_url": "https://arxiv.org/abs/2612.46322v2",
+    "fetched_at": "2026-12-31T15:55:55.661396"
+  },
+  {
+    "id": "2612.48568v1",
+    "title": "What a Clustering Quote Is Worth: A Resolution Floor and a Sampling Certificate for Label-Free Selection",
+    "abstract": "Label-free selection asks which analysis to return for an unlabelled corpus. This paper prices an answer rather than a method: a selector commits to a partition, an adversary picks a ground from the same answer class, and the value is $1-R^{\\ast}(Π_X)$, computable in $O(m^2)$ and degenerate exactly when a uniformly correct selector exists. The price rests on three results. A chance-corrected agreement is a Hamming statement read through three normalisers; when they do not coincide, the excess of the adjusted-Rand (ARI) maximin over the midpoint cap for one comparison in ARI coordinates is at most $3-2\\sqrt2$, an algebraic identity at every finite $n$ rather than a scan. The constant $0.172$ is a one-sided rounded cover of that excess, not an ordering-preservation threshold: two readings differing by less than it are not guaranteed to be separated, and a larger difference may still be correction rather than signal. Thinning a ground set to $s$ of $m$ obeys an exact finite-sample law, so a price can be quoted with a quantile rather than an order; the resulting certificate is optimal among those reading only the marginals and, on 372 real rows, has a mean cover of $0.4091$ against a mean realised exceedance frequency of $0.2056$. Under a one-factor model, a shared variance component gives an effective library size $1/(2ρ)$ that enlargement cannot raise, where $ρ$ is a protocol property that no single library identifies. Three reporting rules follow, and a reproduction package regenerates every printed number.",
+    "authors": [
+      "Long Zhang"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48568v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48568v1",
+    "fetched_at": "2026-12-31T15:56:02.527831"
+  },
+  {
+    "id": "2612.48890v1",
+    "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+    "abstract": "Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the representations of hidden particles from visible ones; because the targets come from the model itself, the prediction task and targets decide what the encoder learns. Here we dissect this behaviour on jets and introduce HEP-JEPA2. Starting from the HEP-JEPA task applied to single particles, we vary one choice at a time and probe what the encoder and teacher retain. We query hidden particles by momentum rank rather than position, deepen the predictor, and mask Cambridge/Aachen subtrees; for the targets, we combine each particle's input features with teacher embeddings at every depth across hidden and visible particles. Together, these changes raise the JetClass frozen linear probe from 66.3% to 80.2%. The resulting encoders save over an order of magnitude of labels and improve background rejection over training from scratch in quark/gluon tagging and in fast and full-simulation ATLAS top tagging. Fine-tuned with all labels and generator-level masses, the deepest model matches the best published supervised tagger on JetClass. On the LHC Olympics anomaly-detection benchmark, a fine-tuned encoder yields the largest signal enhancement once sufficient signal is present, while frozen features with boosted trees remain effective below that. Probing across depth shows that early blocks keep particle-level detail while deep blocks encode prong roles and jet class, illustrating how task and target design can guide label-free pretraining for collider physics. Project website: https://hep-jepa.github.io/",
+    "authors": [
+      "Cyrin Neeraj",
+      "Jai Bardhan",
+      "Abhiram Tilak",
+      "Subhadip Mitra"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "hep-ph",
+      "cs.LG",
+      "hep-ex"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48890v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48890v1",
+    "fetched_at": "2026-12-31T15:56:09.773169"
+  },
+  {
+    "id": "2612.48106v1",
+    "title": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
+    "abstract": "Anomaly and novelty detectors are often deployed in settings where accidental input perturbations can have costly consequences. This becomes even more challenging when the perturbations are intentional and of a \"worst-case\" nature. We develop worst-case robustness certification for Deep Large-Margin Support Vector Data Description (DLM-SVDD), which scores an input by its squared distance from a learned center in a kernel feature space. We certify the existing DLM-SVDD scoring and decision rule, and we add a training objective that targets the certified AUROC and gives a small further gain. To the best of our knowledge, our work is the first deterministic robustness certification of a sphere-based detector for semi-supervised anomaly detection, where a small number of labeled anomalies are used during training. In particular, by combining the geometry behind the decision-making of DLM-SVDD with a certified bound on how much the input representation can move under input perturbations, we compute, for each input, a radius within which its prediction is guaranteed to remain unchanged. We also extend the guarantee from individual predictions to the overall ranking of normal and anomalous samples, and analyze how tight the certificates are. Experiments on Fashion-MNIST, CIFAR-10, and CIFAR-100 show that certified DLM-SVDD gives higher certified AUROC than the certified one-class detector OCSDF and a semi-supervised variant of it on CIFAR-10 and CIFAR-100, and matches the semi-supervised variant on Fashion-MNIST. Certified DLM-SVDD also gives higher certified AUROC than post-hoc median smoothing on all three datasets.",
+    "authors": [
+      "Alireza Dastmalchi Saei",
+      "Mohammad Mahmoody"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.LG",
+      "cs.CR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48106v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48106v1",
+    "fetched_at": "2026-12-31T15:56:09.773197"
+  },
+  {
+    "id": "2612.47530v1",
+    "title": "Where Does Neural Ocean Emulator Error Live? A Depth-Resolved Decomposition",
+    "abstract": "Neural ocean emulators can generate large ensembles for climate studies at a fraction of the cost of numerical models, but their skill degrades with depth over multi-year rollouts. Prior work on the Samudra emulators identifies two failure modes, variance collapse and imprinting artifacts, without quantifying their relative contribution to total error. We apply the Murphy (1988) decomposition, which partitions MSE exactly into bias, amplitude, and correlation terms, to 8.2-year rollouts of Samudra 1 (two input configurations, five seeds each) and Samudra 2 (one checkpoint) at each of 19 depth levels. We evaluate temporal anomalies with each field's own climatology removed so that the amplitude term isolates temporal variance. Below the thermocline, correlation with the reference drops to $ρ\\in [-0.01, 0.37]$ and the correlation term accounts for 81 to 100 percent of MSE at 375, 1050, and 3100 m (55 and 68 percent at 6000 m for thermo+dyn and v2): the emulators produce variability of roughly the right magnitude, but it does not track the reference. The amplitude term is secondary, and whether the emulator appears under- or over-dispersed depends on spatial weighting. At 3100 m the tracer-only model's pooled $σ_f/σ_o$ is 0.76, suggesting under-dispersion, yet in seed 1, 67 percent of ocean area is locally over-dispersed. Velocity inputs improve skill between 375 and 1050 m but degrade it below, raising $σ_f/σ_o$ to 3.3 at 6000 m. The Samudra 2 loss reweighting over-disperses at every depth below 105 m without a consistent gain in correlation. Per-cell mean bias accounts for 34 to 76 percent of MSE relative to the reference climatology, comparable to the correlation term.",
+    "authors": [
+      "Manjaree Binjolkar",
+      "Mayuree Binjolkar"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.LG",
+      "physics.ao-ph"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47530v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47530v1",
+    "fetched_at": "2026-12-31T15:56:09.773213"
+  },
+  {
+    "id": "2612.47423v1",
+    "title": "Hardness Is Not Enough: What Contrastive Error Audits Identify",
+    "abstract": "Contrastive error auditors rank pool items by their resemblance to synthetic corruptions, and harder, more plausible corruptions are generally preferred. We prove that no criterion computed from population testing difficulty can certify how well such an auditor ranks real errors. With the pool, error prevalence, representation and real error process held fixed, two corruptions can share the complete binary testing region, and hence the optimal ROC curve, every binary Bayes risk and every $f$-divergence, while their optimal scores rank the real errors optimally and in exact reverse. This holds on every atomless pool with a nonconstant error posterior, at every continuous difficulty level, and an exact criterion decides it on finite pools. Fidelity, in contrast, is sufficient: audit regret is bounded by the ranking discrepancy, at most total variation, between the corruption and the error distribution plus the contrastive AUC shortfall. Representative error labels support selection among independently fixed auditors. Crossed detector interventions, including a prespecified replication, show error-dependent corruption preferences. For two detectors on FB15k-237, these persist at every tested anomaly ratio and in every seed. Image experiments show the dependence at matched measured difficulty. Across human-error studies, harder corruptions audit worse in some and better in others. Synthetic corruptions should therefore be justified against the target error process and evaluated on held-out target errors beside controls fitted with the same labels.",
+    "authors": [
+      "Dimitrios Diakoloukas",
+      "Kyparissis Kyparissis",
+      "Theodoros Tsampouris",
+      "Dimitrios-Nikitas Nastos",
+      "Andreas L. Symeonidis"
+    ],
+    "published": "2026-12-29",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47423v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.47423v1",
+    "fetched_at": "2026-12-31T15:56:09.773233"
+  },
+  {
+    "id": "2612.49157v1",
+    "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "abstract": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.",
+    "authors": [
+      "Xuchuan Chen",
+      "Zekun Qi",
+      "Yintianrun Zhang",
+      "Ruixi Yu",
+      "Dairu Liu",
+      "Luyang Niu",
+      "Yuxuan Wan",
+      "Weiheng Liu",
+      "Zekai Li",
+      "Chenghuai Lin",
+      "Yingsheng Zhang",
+      "Zhuo Cao",
+      "He Wang",
+      "Li Yi"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.49157v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.49157v1",
+    "fetched_at": "2026-12-31T15:56:40.654798"
+  },
+  {
+    "id": "2612.49156v1",
+    "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+    "abstract": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA adapts to new subjects without any weight updates. Given a few calibration trials pairing neural activity with movement, an in-context estimator infers a functional descriptor independently for each unit or channel. A temporal decoder then performs population functional inversion, combining incoming neural activity with the calibration context to predict continuous movement in a single forward pass. Pretrained solely on macaque motor-execution recordings and simulated trajectories, PANEA transferred directly to unseen macaques, novel effectors and clinical human motor imagery. Across all nine offline velocity benchmarks, it ranked first with ten calibration trials and widened its lead under 75% channel loss. Crucially, calibration takes under 2s, orders of magnitude faster than fine-tuning competing neural decoders. PANEA also generalized to unobserved movement directions and reoriented the output coordinate frame using calibration labels alone. Without explicit supervision, the inferred descriptors combined with linear probing reproduced the directional tuning of actual neural responses across species, while population states aligned macaques and humans in a shared low-dimensional subspace. By replacing parameter optimization with in-context inference, PANEA offers a data-efficient, fine-tuning-free framework for generalizable motor decoding.",
+    "authors": [
+      "Mu Nan",
+      "Changmin Chen",
+      "Chenghan Xie",
+      "Yujie Sun",
+      "Yiheng Zhang",
+      "Chunfeng Song",
+      "Michael Häusser",
+      "Zhiguo Zhang",
+      "He Cui",
+      "Andrew F. Luo"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "q-bio.NC",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.49156v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.49156v1",
+    "fetched_at": "2026-12-31T15:56:40.654837"
+  },
+  {
+    "id": "2612.49058v1",
+    "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
+    "abstract": "Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's template from its number-masked text, induces an exact-arithmetic program from the released solved instances, ships only components that reproduce every released gold value, and checks components on unlabelled draws against reference programs for the stated calculation. Unreleased templates receive programs transcribed with AI assistance and reviewed by the author, and audit cases built on public data-quality rules are answered by executing those rules. In the FinReason Cup at IEEE BigData 2026, the pipeline matches every final answer and reasoning step of the in-sample practice split and 580 leaderboard cases whose gold is withheld, and official Task 1 test scoring ranks it fourth of 27, tied for the most correct final answers. Its XBRL rule engine scores 96.62% on the Task 3 test set under the official judge, ranking fifth of 23. The stated-calculation check also exposes a limit of program induction: exact agreement with released instances can conceal a formula that contradicts the stated calculation. The check identified 38 of 290 templates whose selected formula fit a coincidence that held in the released instances but not in evaluation draws; a separate held-out rebuild missed 76 of its own 86 coincidence-fitted components. Benchmarks that release solved instances should sample them as freely as their evaluation draws and publish a recovery baseline.",
+    "authors": [
+      "Aditi Patodiya"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.SE",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.49058v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.49058v1",
+    "fetched_at": "2026-12-31T15:56:40.654853"
+  },
+  {
+    "id": "2612.49047v1",
+    "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+    "abstract": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates submitted policies in direct relative competition across seven games in four genres and 124,568 matches, avoiding the ceiling saturation of static benchmarks and pushing evaluation beyond fixed-specification coding tasks such as SWE-bench. GPT-6.3 Astra ranks first in all seven games it entered, with development-stage wins against Hokoff DRL agents and a 353-line Honor of Kings policy executing 600 official matches at zero online API cost. Joint code and action-log audits expose silent zero-exception defects such as 80,640 empty-board finishes and identify four failure modes where valid code still loses: semantic grounding, priority ordering, cross-rule coupling, and evidence-driven iteration. Finally, replaying 16 Battlegrounds policies against a shared reference table (Base-H) reverses 12 of 64 cross-cohort comparisons, including both cohort champions. Together, offline code-space optimization, white-box auditing, and calibrated relative arenas chart an inspectable, non-saturating path for complex decision-making. Policies, prompts, and replays are available at https://zgca-ai-game.cn/",
+    "authors": [
+      "Chuyu Ma",
+      "Shangzhe Ning",
+      "Weiyu Ma",
+      "Zikang Li",
+      "Xinyu Cui",
+      "Jian Zhao"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.49047v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.49047v1",
+    "fetched_at": "2026-12-31T15:56:40.654874"
+  },
+  {
+    "id": "2612.49009v1",
+    "title": "Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective",
+    "abstract": "Assistive and rehabilitative robots are evolving from executing pre-programmed motions toward becoming cooperative partners that share physical space, physical load, and decision authority with humans. However, their architectures remain compartmentalized, with perception, planning, control, safety, and learning modules operating largely independently. We argue that this fragmentation is a fundamental barrier to safe, adaptive, and trustworthy cooperation. We propose Cross-Layer Cooperative Intelligence (CLCI), a knowledge-centred architecture in which heterogeneous knowledge continuously flows across the control hierarchy, connecting high-level reasoning about human intent and task semantics with cooperative planning, physical actuation, and feedback. We identify eleven cooperative capabilities, six categories of knowledge, and a lifecycle encompassing knowledge acquisition, representation, fusion, reasoning, verification, updating, and sharing. We further introduce a three-state mathematical formulation in which physical, knowledge, and cooperation states jointly govern control actions. The framework also considers the rehabilitation autonomy continuum, ethical and regulatory requirements, and long-term deployment of continuously adapting robotic systems. Finally, we outline a ten-year research roadmap and grand challenges, positioning cross-layer knowledge flow as a fundamental design principle for the next generation of assistive and rehabilitative robots.",
+    "authors": [
+      "Sheikh Waqas Akhtar"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.49009v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.49009v1",
+    "fetched_at": "2026-12-31T15:56:40.654888"
+  },
+  {
+    "id": "2612.48998v1",
+    "title": "In-Place Updating of Neural Network Weights in NOR Flash Memory Without Erase Operations",
+    "abstract": "Neural networks deployed on microcontrollers often need to be updated to remain accurate for new users and new classes. However, a program operation in NOR flash can only clear bits, whereas setting a bit requires a complete 4 KB block to be erased. Installing a retrained network usually means erasing almost every block of the previous version. In this paper, we propose InPlace, a training method in which the server knows the bytes stored on the device and restricts training to weight values that can be reached by clearing bits. At most 10% of the weights change per update. In addition, a small set of auxiliary parameters is retrained and written to blank flash. We evaluate InPlace in simulation on networks with 22,848 to 277,920 weights, with replay of earlier data for all methods. No weight block has to be erased, although the auxiliary parameters still require an occasional erase in a separate area. On the largest network, the mean accuracy over the last 5 of 17 successive updates differs from that of an unconstrained full update by -0.07 percentage points (95% confidence interval -0.21 to +0.06). On the smaller networks, InPlace is 0.8 to 1.1 points less accurate. An alternative without weight erases rounds a freely trained update to reachable values and then retrains the auxiliary parameters. On all data seen so far, it differs from InPlace by at most 0.5 points. Its download is 9% to 49% larger if all weights may change. On an ESP32, the installer recovered from 889 incomplete writes, 244 incomplete erases and repeated power loss without an incorrect model. After each of 24 updates, a digit recognition network with 52,608 weights was executed from the updated flash. All 2,880 predictions matched those of the server, and decoding the weights increased the inference time by 7%. Without replay, the accuracy of InPlace falls behind that of the full update over 50 updates.",
+    "authors": [
+      "S. M. Mahbub Uddin Ahmed"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.LG",
+      "cs.AR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48998v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48998v1",
+    "fetched_at": "2026-12-31T15:56:40.654903"
+  },
+  {
+    "id": "2612.48987v1",
+    "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+    "abstract": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments. Expanding verifiable capabilities is therefore central to agent training data.   We present LOOM, a general-purpose data system for verifiable tasks that decouples execution environments, synthesis steps, and task definitions so agents can build environments, generate tasks, and verify them at scale. The environment pipeline turns each GitHub repository into a Super Docker image restoring multiple revisions; once validated offline, one image supports many tasks. All task types share one synthesis and verification process. Agents encode a target capability or benchmark in a versioned evaluation adapter specifying the deliverable, verification conditions, and quality requirements. Existing adapters scan new repositories for tasks, and adding a capability requires only a new adapter.   We instantiate LOOM for repository-level software engineering with ten adapters, including bug repair, feature development, refactoring, dependency migration, and test engineering. Across 1,000 paired repositories, Super Docker raised 24-month continuous offline build coverage from 32.0% to 82.1% over latest-commit images. We delivered 1,284 verifiable tasks from 358 repositories across nine languages at an estimated DeepSeek V4.1 Flash API cost of USD 0.067 per repository recipe and USD 1.51 per task (USD 1.57 with solver trials), and designed LoomBench, a multilingual benchmark holding out repository families across all ten capabilities.",
+    "authors": [
+      "Weijun Zeng",
+      "Jiani Li"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.SE",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48987v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48987v1",
+    "fetched_at": "2026-12-31T15:56:40.654921"
+  },
+  {
+    "id": "2612.48948v1",
+    "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+    "abstract": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (BFCL) and $τ$-bench, randomizing when a look happens and varying what it shows. A look helps before the first error and far less after it, but finding the wrong calls is not enough. On BFCL, a look that adds no information at exactly those calls raises task success by 3 points, whereas replacing them with correct ones raises it by 39. When the environment would reject a call, showing its error message in advance helps, but when a wrong call would run without error, none of the deployable cues we tested helps reliably across models. A check built from these findings raises Qwen3-8B's BFCL success from 18.1% to 39.3%. Without any modification, the same check also raises the official score on ToolSandbox and on two of the three $τ^2$-bench domains, although the gain on retail is not reliable. This suggests that tools should explain their rejections and allow trial runs, and that checks should be judged by where they look and what they show.",
+    "authors": [
+      "Yiming Liu",
+      "Ziyue Zhang",
+      "Kepeng Zhou",
+      "Xin Yu",
+      "Chongle Pan",
+      "Jie Cao"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.SE"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48948v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48948v1",
+    "fetched_at": "2026-12-31T15:56:40.654944"
+  },
+  {
+    "id": "2612.48936v1",
+    "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+    "abstract": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance. Building on multiparty session types (MPST), which provide rigorous guarantees of communication safety and progress, ProtoGuard uses an LLM to draft a global protocol, checks and refines it for formal validity, and derives role-specific contracts. These contracts govern execution through agent prompts, deterministic monitoring, pre-delivery gating, and protocol-aware scheduling. Runtime enforcement preserves the validated protocol's guarantees by construction without constraining task-specific agent decisions. We evaluate protocol-governed execution on diverse multi-agent benchmarks and LLMs. Across benchmark-model settings, macro-averaged goal completion rate (GCR) increases from 4.1% under the skills-only baseline (role-specific instructions without protocol support) to 98.9% under the full configuration, while runtime enforcement eliminates delivered protocol violations. Mean execution time decreases from 249.6 s to 47.6 s, and runtime token cost per trial run falls by 91.5%. Three external workflow baselines achieve at most 22.6% GCR. These results demonstrate that validated and enforced interaction protocols can improve the correctness, safety, and efficiency of LLM-agent coordination, suggesting formally validated specifications as a principled execution layer for stochastic LLM agents.",
+    "authors": [
+      "Tzu-Chun Chen",
+      "Sibtain Hamayun",
+      "Ping Hou",
+      "Yang Li",
+      "Trang Thi Nguyen",
+      "Nobuko Yoshida"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.AI",
+      "cs.MA"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48936v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48936v1",
+    "fetched_at": "2026-12-31T15:56:40.654966"
+  },
+  {
+    "id": "2612.48887v1",
+    "title": "What Must an Agent Remember to Undo Its Work?",
+    "abstract": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples. To undo an edit, it replays the later requests using those alternatives and returns a repair only if every replay yields the same workbook. On 32 held-out histories generated by a large language model, this rule produced 19 exact repairs, compared with 5 when each later edit required a unique operation. Both rules used the same confirmed edits and simulated user replies and deferred the remaining cases. A collaborator can thus take back one decision without reconstructing the intent behind every edit that followed.",
+    "authors": [
+      "Tianyi Huang",
+      "Christopher Gao",
+      "Suri Li",
+      "Derek Li",
+      "Jason Li"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48887v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48887v1",
+    "fetched_at": "2026-12-31T15:56:40.654986"
+  },
+  {
+    "id": "2612.48856v1",
+    "title": "FidOpt: A frictionless research exchange for biomedical imaging",
+    "abstract": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on image registration and synthesis at MICCAI 2024 and 2025, we found only eight that use even one dataset with the same split as another paper on the same task. Results produce more doubt than trust. Progress built from previous results is severely impaired. While code and data are now commonly shared, reproducibility is elusive in practice. Recent developments in empirical machine learning owe their pace to the opposite, which Donoho calls a frictionless research exchange: shared data, code that re-executes, and challenges with a public leaderboard. We present FidOpt, an AI agent-enabled dynamic benchmark built to be that exchange for biomedical image analysis. FidOpt puts the three practices in one place: a corpus built once from public datasets, every method is an application at a pinned version that anyone can run again, and challenges that do not close, with one scorer and public leaderboards. It takes the whole evaluation off a researcher's hands, or an agent's, and keeps scoring the same for everyone. An exchange that a field optimizes against has to be trusted: AI systems learn a task as easily as it can be verified, the verifier's law, and a measure made a target is exploited wherever it is wrong, Goodhart's law. FidOpt therefore holds ten rules, under which trust rests on execution, not on secrecy, and the measure can be improved as well as the methods. At release it holds 355 public datasets with 6,786 test cases, and 74 methods and published variants. This paper sets out the vision and the rules. Website: https://fidopt.io",
+    "authors": [
+      "Valentin Boussot",
+      "Matthew McCormick"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48856v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48856v1",
+    "fetched_at": "2026-12-31T15:56:40.655001"
+  },
+  {
+    "id": "2612.48821v1",
+    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "abstract": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
+    "authors": [
+      "Yuhan Guo",
+      "Pengfei Wang",
+      "Qiankun Shi",
+      "Feng Ji",
+      "Wang Qi",
+      "Yidong He",
+      "Sicong Xie",
+      "Guannan Zhang",
+      "Xin Jin",
+      "Wenjun Zeng"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48821v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48821v1",
+    "fetched_at": "2026-12-31T15:56:40.655028"
+  },
+  {
+    "id": "2612.48750v1",
+    "title": "BVV-TKN: Corpus-Free Synthesis of Specialized Multilingual BPE Tokenizers",
+    "abstract": "Published language model tokenizers encode structural information acquired during large-scale vocabulary construction. We investigate whether this information can be reused to synthesize multilingual byte-level Byte Pair Encoding (BPE) tokenizers without access to the original training corpora or additional frequency-based tokenizer training.   We analyze 19 published tokenizer artifacts representing 13 distinct canonical byte vocabularies. Their union contains 591,902 unique byte sequences, whereas only 37,405 occur in every examined vocabulary. We show that vocabulary aggregation can eliminate intermediate sequences required for binary byte-level construction and evaluate a deterministic UTF-8 prerequisite recovery procedure.   We introduce BVV-ASM, a budget-constrained synthesis method combining normalized cross-tokenizer rank evidence, event-driven dependency scheduling, and optional script-balanced vocabulary allocation.   A specialized tokenizer containing 130,816 ordinary entries achieves 4.678 macro bytes per token on held-out Russian, English, and Chinese Wikipedia documents, compared with 4.505 for the strongest evaluated source tokenizer. This corresponds to a 3.68\\% reduction in normalized token cost.   Relative to unbalanced synthesis, specialization reduces target-language token cost by 7.95\\% while increasing cost by 2.08\\% across forty additional languages.   We additionally construct an executable 581,816-entry BPE tokenizer from a recovered inventory of 585,741 entries, realizing 99.33\\% of its candidate vocabulary. On the primary test set, ordered BPE exceeds the exact same-vocabulary minimum token count by 1.20\\%.   These results demonstrate the feasibility of reusing published tokenizer structure for specialized vocabulary synthesis.",
+    "authors": [
+      "Andrey Bochkov"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48750v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48750v1",
+    "fetched_at": "2026-12-31T15:56:40.655047"
+  },
+  {
+    "id": "2612.48746v1",
+    "title": "CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models",
+    "abstract": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed. CoT now touches many areas of contemporary research beyond prompting, from advanced test-time inference and model tuning to interpretability, yet much of this work treats CoT traces in task-specific ways, without a shared formal account of what they are or how they compose and support inference. We argue that probabilistic programs -- ordinary programs extended with stochastic choices and probabilistic conditioning -- provide a natural framework for modeling CoT reasoning. To demonstrate this, we derive Copper, a small discrete probabilistic programming language for CoT in which reasoning steps are stochastic choices, branches encode dependencies, trace likelihoods score executions, and answers are return values. Even with a minimal reachability-based semantics, Copper enables a first-principles analysis of trace likelihood, exposing why likelihood alone can be a misleading model of reasoning. Motivated by this limitation, we add differentiable operators for composing scores and feedback over CoT traces. The resulting framework links several uses of CoT -- scoring, evidence aggregation, feedback propagation, model tuning, and step-level sensitivity analysis -- within a single probabilistic program. Through case studies, we show how this approach yields novel test-time inference strategies and new analysis techniques, offering a promising direction for programming-language-based approaches to language-model reasoning.",
+    "authors": [
+      "Kyle Richardson",
+      "Yu Feng",
+      "Poorva Garg",
+      "Junyan Cheng",
+      "Guy Van den Broeck",
+      "Dan Roth"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48746v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48746v1",
+    "fetched_at": "2026-12-31T15:56:40.655067"
+  },
+  {
+    "id": "2612.48022v1",
+    "title": "Benchmarking and Distilling an LLM-Built 10-K Knowledge Graph",
+    "abstract": "Knowledge graphs of SEC 10-K filings are increasingly built by large language model (LLM) pipelines that are costly to run and have so far been judged only by rules and other LLMs. We build the first span-level benchmark for FinReflectKG, an open LLM-built graph of S&P 500 filings: we align its triples back to exact text spans and test on 49 companies never seen in training. Only 52% of the teacher's triples can be aligned to a span of the text they were extracted from; in a sample of the rest, about half are still supported in other words, while the others are wrong, reversed, or extracted from chunks with no content. We then distil the aligned triples into a compact extractor. Zero-shot, compact joint encoders do not reproduce the graph (at most 2.9 strict triple F1); fine-tuned on 76K passages, the multi-task encoder GLiFormer reaches 31.0 against 28.0 for the span-pair model GLiNER-Relex, still 1.6-2.2 points ahead at the same learning rate (paired bootstrap), in linking entities rather than finding them. Training on whole 1K-token chunks does not help: the teacher labels long inputs too sparsely, and the model learns to abstain. Because every 10-K score measures agreement with the teacher's aligned triples, not correctness, we also check the extractor against human labels on five public financial benchmarks. Merging separately trained adapters after training cannot keep both skills; training one LoRA adapter on the benchmarks while replaying 20% of the 10-K data can. Over three seeds, the 501M-parameter model stays above a GLiNER-Relex trained only for 10-K (30.2 vs. 28.8), exceeds the best published results on FIRE entities (86.9 vs. 85.4) and, on a slightly smaller released test set, KPI-EDGAR (29.0 vs. 22.7) with every seed, and matches it on FIN. We release the model weights in two precisions.",
+    "authors": [
+      "Andrii Shatokhin"
+    ],
+    "published": "2026-12-30",
+    "categories": [
+      "cs.CL"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.48022v1",
+    "arxiv_url": "https://arxiv.org/abs/2612.48022v1",
+    "fetched_at": "2026-12-31T15:57:34.279453"
+  }
+]
